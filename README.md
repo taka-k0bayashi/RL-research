@@ -58,6 +58,16 @@ uv run --project lab train --config experiments/cartpole_pixels_actor_critic.tom
 
 `episodes_per_update` 個の環境を並列実行し、1回のバッチ推論を共有します。
 
+## CarRacing
+
+Gymnasium の `CarRacing-v3` を、連続3次元行動（ステアリング、アクセル、
+ブレーキ）のActor-Criticで学習します。RGB画像をグレースケール84×84へ変換し、
+Pixel CartPoleと同じ4フレーム入力としてCNN方策に渡します。
+
+```powershell
+uv run --project lab train --config experiments/car_racing_actor_critic.toml
+```
+
 ## 方策蒸留
 
 学習済みのベクトル方策を教師として、Pixel CNNへ蒸留します。
@@ -88,6 +98,7 @@ lab/src/rl_lab/
 │  └─ distillation.py                 # 方策蒸留
 ├─ envs/
 │  ├─ base.py                         # 環境アダプターのProtocol
+│  ├─ car_racing.py                    # Gymnasium CarRacing
 │  ├─ cartpole.py                     # 状態入力CartPole
 │  ├─ cartpole_pixels.py              # Pixel入力CartPole
 │  └─ point_maze.py                   # Point Maze (連続行動)

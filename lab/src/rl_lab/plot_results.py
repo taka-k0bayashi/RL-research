@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 from pathlib import Path
 
 import matplotlib
@@ -25,9 +26,18 @@ def load_scores(path: Path) -> np.ndarray:
         )
 
 
+def load_environment_name(run_dir: Path) -> str:
+    config_path = run_dir / "config.json"
+    if not config_path.is_file():
+        return "environment"
+    with config_path.open(encoding="utf-8") as file:
+        return str(json.load(file).get("environment", "environment"))
+
+
 def plot_learning_curves(run_dir: Path, window: int) -> Path:
     figure, axis = plt.subplots(figsize=(10, 6))
     found = False
+    environment = load_environment_name(run_dir)
 
     for model_dir in sorted(path for path in run_dir.iterdir() if path.is_dir()):
         metric_files = sorted(model_dir.glob("seed-*/metrics.csv"))
@@ -45,8 +55,8 @@ def plot_learning_curves(run_dir: Path, window: int) -> Path:
         line = axis.plot(episodes, mean, label=f"{model_dir.name}: mean ± 1 SD")[0]
         axis.fill_between(
             episodes,
-            np.clip(mean - deviation, 0, 500),
-            np.clip(mean + deviation, 0, 500),
+            mean - deviation,
+            mean + deviation,
             color=line.get_color(),
             alpha=0.18,
         )
@@ -56,11 +66,14 @@ def plot_learning_curves(run_dir: Path, window: int) -> Path:
         plt.close(figure)
         raise FileNotFoundError(f"No metrics.csv files under {run_dir}")
 
-    axis.axhline(475, color="black", linestyle="--", linewidth=1, label="solved: 475")
-    axis.set(title=f"CartPole learning curves ({window}-episode moving average)")
+    if environment in {"cartpole", "cartpole_pixels"}:
+        axis.axhline(
+            475, color="black", linestyle="--", linewidth=1, label="solved: 475"
+        )
+        axis.set_ylim(0, 510)
+    axis.set(title=f"{environment} learning curves ({window}-episode moving average)")
     axis.set_xlabel("Training episode")
     axis.set_ylabel("Episode return across seeds")
-    axis.set_ylim(0, 510)
     axis.grid(alpha=0.25)
     axis.legend()
     figure.tight_layout()
@@ -77,19 +90,18 @@ def plot_evaluation(run_dir: Path) -> Path:
     names = [row["model"] for row in rows]
     means = [float(row["mean_evaluation_return"]) for row in rows]
     deviations = [float(row["std_evaluation_return"]) for row in rows]
-    error_bars = np.array(
-        [
-            [min(mean, deviation) for mean, deviation in zip(means, deviations)],
-            [min(500 - mean, deviation) for mean, deviation in zip(means, deviations)],
-        ]
-    )
+    error_bars = np.array([deviations, deviations])
+    environment = load_environment_name(run_dir)
     figure, axis = plt.subplots(figsize=(8, 5))
     axis.bar(names, means, yerr=error_bars, capsize=5)
-    axis.axhline(475, color="black", linestyle="--", linewidth=1, label="solved: 475")
-    axis.set(title="CartPole evaluation by policy model (mean ± 1 SD)")
+    if environment in {"cartpole", "cartpole_pixels"}:
+        axis.axhline(
+            475, color="black", linestyle="--", linewidth=1, label="solved: 475"
+        )
+        axis.set_ylim(0, 525)
+    axis.set(title=f"{environment} evaluation by policy model (mean ± 1 SD)")
     axis.set_xlabel("Policy model")
     axis.set_ylabel("Mean evaluation return across seeds")
-    axis.set_ylim(0, 525)
     axis.grid(axis="y", alpha=0.25)
     axis.legend()
     figure.tight_layout()
