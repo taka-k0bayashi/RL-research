@@ -6,3 +6,4 @@
 - [Risky Progress：解析可能なモデルでの条件付き勾配診断](risky_progress/README.md)
 - [Risky Progress：結合方策の長期学習と勾配干渉](risky_progress/exact_learning/README.md)
 - [Risky Progress：反復学習・制約化・補助減衰・多ステップの統合報告](risky_progress/LEARNING_RESULTS.md)
+- [Risky Progress：Natural GradientとFisher射影による方策空間での比較](risky_progress/natural_gradient/README.md)

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/analysis.json": "3b7e120d13d0d9b5db12b964d71bc3aa38a81262e7c38f1d5c81dac52ef2a544",
+    "data/historical_controls.csv": "c78364def6062618ca13b4cae2fcb486630d7e6c3ff5d21aa031a783b77d728d",
+    "data/invariance.csv": "ef07b0cb99ec3fe70c733cdc5b76432eccbe8fa07a323d7ea42f37d960f56f39",
+    "data/kl_schedule.csv": "dbb047401550227e212ff2c24e901a4e0411b12cfe3255a97a6c6156ea6da2f0",
+    "data/learning.csv.gz": "148bb44b1a8f3bf4c04efd0467a938ea8177948a4af86a893c02687f0b8be86c",
+    "data/method_equivalence.csv": "bf8aec437239c3a01b16667e512685e46165ddcb720183e1a4fd7e8bf820165e",
+    "data/p3_optimum.json": "910f24a414107fd3e7ff2e2fff81641fa6c226be499f3fbe2e3ec5bf782f9913",
+    "data/p3_prior_constraint_reference.csv": "c036d9b797b69d654f9f3d4e1d7a9d12d816dab9e4218c0f96c420f3bc6d5dcb",
+    "data/run.json": "0c708727b22b3bf67e7b1ecfc1dae2f235e321f2e8dcdd32093802d8e0aaa19b",
+    "data/summary.csv": "71eaed87549ab18072033af44a7d83fea01b470f13f2c868ecbf5116ab963507",
+    "figures/fixed_rate.png": "066398d6145d0c07c14db5765a923711c1dae6c1406eae0a20f011f27c534747",
+    "figures/kl_matching.png": "9ac9cca94269296164826d5d8cdcb56c2b31742f6b7f165adaea7ce6d2ab306c",
+    "figures/matched_kl.png": "4cb4ee385a625ec065f48cc880c5738f1701b2f01b6dce605177a68573b45667"
+  }
+}

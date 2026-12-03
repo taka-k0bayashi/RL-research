@@ -1,0 +1,71 @@
+{
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 1,
+  "actual_updates": 5000,
+  "calculation_seconds": 37.43589959992096,
+  "elapsed_seconds": 52.51767189987004,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "config": {
+    "updates": 5000,
+    "learning_rate": 0.1,
+    "penalty": 5.0,
+    "initial_a": 0.0,
+    "initial_b": 0.0,
+    "success_objective": 0.95,
+    "success_failure": 0.05,
+    "methods": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+    ],
+    "protocols": [
+      "fixed_rate",
+      "matched_kl"
+    ],
+    "kl_ceiling": 1e-05,
+    "canonical_increment_cap": 0.1,
+    "stationary_tolerance": 1e-12,
+    "minimum_attainable_kl": 1e-12,
+    "policies": [
+      {
+        "name": "P0",
+        "coupling": 0.0,
+        "freeze_b": false
+      },
+      {
+        "name": "P1",
+        "coupling": 1.0,
+        "freeze_b": false
+      },
+      {
+        "name": "P2",
+        "coupling": 3.0,
+        "freeze_b": false
+      },
+      {
+        "name": "P3",
+        "coupling": 3.0,
+        "freeze_b": true
+      }
+    ]
+  },
+  "maximum_relative_kl_matching_error": {
+    "fixed_rate": 0.0,
+    "matched_kl": 8.151587836390835e-10
+  },
+  "fisher_regularization": null,
+  "kl_protocol": "Shared attainable realized KL=min(ceiling,minimum KL at canonical cap); stationary and attainable-KL<1e-12 policies inactive and logged",
+  "input_sha256": {
+    "studies/reward_design/risky_progress/natural_gradient/run_experiment.py": "fc7794db2a46177ddf9f4ed92342707d54db53e3838e053f7a5107278cd62433",
+    "studies/reward_design/risky_progress/natural_gradient/verify_results.py": "b62cfdad8d2ee473ec677a6738044f793fe624245bb50bc6e6dd9a0cb36b7f8e",
+    "studies/reward_design/risky_progress/natural_gradient/config.toml": "d644c44d67cffcca0fc9cc2f1ccbb7fdbc4eb28532732d53e913f6893597d0af",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "historical_controls_verified": 12,
+  "method_equivalences_checked": 24,
+  "maximum_shared_realized_kl_span": 1.2691579150722804e-09,
+  "initial_failed_run": "runs/risky-natural-initial-numerical-failure",
+  "second_failed_run": "runs/risky-natural-nonmodal-kl-failure",
+  "initial_run_is_not_in_primary_comparison": true,
+  "primary_budget_iterations": 280000,
+  "primary_effective_updates": 219071,
+  "p3_constraint_multiplier_at_own_optimum": 1.59050831891151,
+  "correction": "Canonical policy coordinates authoritative; KL of actual representable updates; KL-saturated conditions logged separately; exact algebra for equivalent natural directions",
+  "analysis_source_sha256": "73f19b718e461dc12ef8bd28d7ef86f62dd86d610b5bfb3bf6229310edca7aaf"
+}

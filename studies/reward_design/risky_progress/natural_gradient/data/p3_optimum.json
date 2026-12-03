@@ -1,0 +1,13 @@
+{
+  "delta": 0.05,
+  "theta_a": -1.3917148191287863,
+  "theta_b": 0.0,
+  "bracket": [
+    -1.3917148191287863,
+    -1.391714819128786
+  ],
+  "objective": 0.33454900102028007,
+  "skill": 0.850545062614104,
+  "failure_rate": 0.049999999999999996,
+  "argument": "G strictly increases with a; C=G*Q strictly increases since Q increases with a for k=3. The unique C=delta root is globally optimal within P3."
+}
