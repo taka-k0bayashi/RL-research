@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "finished_at": "2026-12-02T10:31:14.798578+00:00",
+  "sha256": {
+    "RESULTS.md": "27445a23cc013bf81b7f047ad05a0ebac9ebb4aab0d1ea445569234b2616c491",
+    "data\\calibration.json": "d7170d22226e696e9089abdb36e36a7f54b0428808d7b16fe0f5dca63c541426",
+    "data\\comparison.csv": "8f99e64558597f071aaede973894f559dfdb67b6652940e54fde6013e5c46c9c",
+    "data\\configs.json": "a296e03b07128ed5d144e8315757f1383a58bbd23c1ef22047c82e81a45921ca",
+    "data\\device-transition.json": "a4f4584ea67c4b03ab4ff7960bd992d767941f474a5a7bbcc5305f4b5dd07488",
+    "data\\evaluation_curves.csv": "cafb9ef397dbc52fe474033a40cf6ba4ddaac781afc1834ba7bfb0c6a2a70782",
+    "data\\final_evaluations.csv": "07972ce7e17a1329e51cb39d0bc9e6a0b0f5921c48a42707e86c925b297318b9",
+    "data\\signal_availability.csv": "53ad537bf0d5a17781ad4cc779246f3e78051d99fc4aa89e6378988ee10a6402",
+    "data\\training_diagnostics.csv": "7dd67d51af2239aa71ac00cb3a0482c61031b8572a1c0b78b5bf415c0f386050",
+    "data\\training_episodes.csv.gz": "00d820f227ce934700149b108772037e5feea6de29b13280ae1ff618b005ce79",
+    "data\\training_summary.csv": "d3e7f60cef76651962d132bb461ec5ad73af7282988c076dea477eb98be3c4bd",
+    "figures\\learning_curves.png": "9e0549412211594f4c3fb6a2db7172893303e8f73921652c728e611dac14ec53"
+  },
+  "layout_update": "2026-12-03: Research-question organization and presentation; measurement data unchanged."
+}

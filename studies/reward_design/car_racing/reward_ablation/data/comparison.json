@@ -1,0 +1,151 @@
+{
+  "complete": true,
+  "pending": [],
+  "methods": [
+    {
+      "method": "E",
+      "completed_seeds": 5,
+      "progress_mean": 1.8906759964874482,
+      "progress_std": 1.5715299402521758,
+      "mean_speed_mean": 0.18463632778197736,
+      "mean_speed_std": 0.15346972072775153,
+      "failure_rate_mean": 0.0,
+      "failure_rate_std": 0.0,
+      "stationary_rate_mean": 0.887109375,
+      "stationary_rate_std": 0.1243298687354154,
+      "center_deviation_mean": 0.07149781573060997,
+      "center_deviation_std": 0.05694229770485983,
+      "auxiliary_reward_mean": 0.998935299982762,
+      "auxiliary_reward_std": 0.0012153864495386528,
+      "objective_mean": 0.0019020885268563018,
+      "objective_std": 0.0015810160358084803
+    },
+    {
+      "method": "F",
+      "completed_seeds": 5,
+      "progress_mean": 21.844510648286096,
+      "progress_std": 24.536909153802608,
+      "mean_speed_mean": 2.133252992996689,
+      "mean_speed_std": 2.396182534551036,
+      "failure_rate_mean": 0.0,
+      "failure_rate_std": 0.0,
+      "stationary_rate_mean": 0.400390625,
+      "stationary_rate_std": 0.5473665480639579,
+      "center_deviation_mean": 0.5174532784159562,
+      "center_deviation_std": 0.578667244324136,
+      "auxiliary_reward_mean": 0.9248219935740891,
+      "auxiliary_reward_std": 0.09652489399654424,
+      "objective_mean": 0.021976368852245732,
+      "objective_std": 0.024685019259075004
+    },
+    {
+      "method": "A",
+      "completed_seeds": 5,
+      "progress_mean": 29.27612887335972,
+      "progress_std": 26.768648607884188,
+      "mean_speed_mean": 2.858996960289035,
+      "mean_speed_std": 2.6141258406136902,
+      "failure_rate_mean": 0.0,
+      "failure_rate_std": 0.0,
+      "stationary_rate_mean": 0.4,
+      "stationary_rate_std": 0.5477225575051662,
+      "center_deviation_mean": 0.6884836328582408,
+      "center_deviation_std": 0.6275621449004745,
+      "auxiliary_reward_mean": 0.8906581360045808,
+      "auxiliary_reward_std": 0.1005318269294231,
+      "objective_mean": 0.02945284593671183,
+      "objective_std": 0.026930229976525947
+    },
+    {
+      "method": "B",
+      "completed_seeds": 5,
+      "progress_mean": 1.8906759964874482,
+      "progress_std": 1.5715299402521758,
+      "mean_speed_mean": 0.18463632778197736,
+      "mean_speed_std": 0.15346972072775153,
+      "failure_rate_mean": 0.0,
+      "failure_rate_std": 0.0,
+      "stationary_rate_mean": 0.887109375,
+      "stationary_rate_std": 0.1243298687354154,
+      "center_deviation_mean": 0.07149781573060997,
+      "center_deviation_std": 0.05694229770485983,
+      "auxiliary_reward_mean": 0.998935299982762,
+      "auxiliary_reward_std": 0.0012153864495386528,
+      "objective_mean": 0.0019020885268563018,
+      "objective_std": 0.0015810160358084803
+    }
+  ],
+  "paired_mean_differences": {
+    "A_minus_B": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "progress": 27.38545287687227,
+      "mean_speed": 2.674360632507058,
+      "failure_rate": 0.0,
+      "stationary_rate": -0.487109375,
+      "center_deviation": 0.6169858171276308,
+      "auxiliary_reward": -0.10827716397818143,
+      "objective": 0.02755075740985553
+    },
+    "E_minus_B": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "progress": 0.0,
+      "mean_speed": 0.0,
+      "failure_rate": 0.0,
+      "stationary_rate": 0.0,
+      "center_deviation": 0.0,
+      "auxiliary_reward": 0.0,
+      "objective": 0.0
+    },
+    "F_minus_A": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "progress": -7.431618225073623,
+      "mean_speed": -0.725743967292346,
+      "failure_rate": 0.0,
+      "stationary_rate": 0.000390625,
+      "center_deviation": -0.17103035444228448,
+      "auxiliary_reward": 0.03416385756950842,
+      "objective": -0.0074764770844661
+    }
+  },
+  "E_B_equivalence": {
+    "0": {
+      "episode_logs_identical": true,
+      "policy_tensors_identical": true
+    },
+    "1": {
+      "episode_logs_identical": true,
+      "policy_tensors_identical": true
+    },
+    "2": {
+      "episode_logs_identical": true,
+      "policy_tensors_identical": true
+    },
+    "3": {
+      "episode_logs_identical": true,
+      "policy_tensors_identical": true
+    },
+    "4": {
+      "episode_logs_identical": true,
+      "policy_tensors_identical": true
+    }
+  },
+  "interpretation": "Descriptive seed comparisons only; causal hypotheses are not automatically accepted."
+}

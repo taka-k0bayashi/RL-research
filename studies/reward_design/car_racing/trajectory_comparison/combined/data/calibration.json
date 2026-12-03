@@ -1,0 +1,14 @@
+{
+  "track_seed": 42,
+  "horizon": 512,
+  "boundaries": [
+    2.99709808842929,
+    3.1419666804647473
+  ],
+  "units": "world_units/second",
+  "source": "Phase 2 selected method, all five seeds, completed training episodes",
+  "selected_method": "A2",
+  "samples": 9760,
+  "fallback": "none",
+  "note": "Frozen before Phase 3; identical for every reward profile, method and seed."
+}

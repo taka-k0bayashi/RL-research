@@ -1,0 +1,83 @@
+{
+  "requested_at": "2026-12-02T09:19:38.533049+00:00",
+  "requested_device": "cuda",
+  "gpu": "NVIDIA RTX A2000",
+  "experiments": [
+    {
+      "profile": "combined",
+      "method": "R1",
+      "seed": 2,
+      "steps": 933888,
+      "from_device": "cpu",
+      "to_device": "cuda",
+      "checkpoint_sha256": "9fd73e02f8e120f584cbee8ce3fab8ec2c929a3748dcafb5ad8e8d804436ce63"
+    },
+    {
+      "profile": "combined",
+      "method": "R1",
+      "seed": 3,
+      "steps": 0,
+      "from_device": "not_started",
+      "to_device": "cuda"
+    },
+    {
+      "profile": "combined",
+      "method": "R1",
+      "seed": 4,
+      "steps": 0,
+      "from_device": "not_started",
+      "to_device": "cuda"
+    },
+    {
+      "profile": "combined",
+      "method": "R2",
+      "seed": 2,
+      "steps": 835584,
+      "from_device": "cpu",
+      "to_device": "cuda",
+      "checkpoint_sha256": "ed88cec7809d5e06144f38f75e2edbd6c6a3a5b6bbdba48ec968cab15b29c5a6"
+    },
+    {
+      "profile": "combined",
+      "method": "R2",
+      "seed": 3,
+      "steps": 0,
+      "from_device": "not_started",
+      "to_device": "cuda"
+    },
+    {
+      "profile": "combined",
+      "method": "R2",
+      "seed": 4,
+      "steps": 0,
+      "from_device": "not_started",
+      "to_device": "cuda"
+    },
+    {
+      "profile": "combined",
+      "method": "R3",
+      "seed": 2,
+      "steps": 819200,
+      "from_device": "cpu",
+      "to_device": "cuda",
+      "checkpoint_sha256": "6e4301f102bc4079b83778bba2ac36792a2111b3981cb1f73439a3adc970d3d4"
+    },
+    {
+      "profile": "combined",
+      "method": "R3",
+      "seed": 3,
+      "steps": 0,
+      "from_device": "not_started",
+      "to_device": "cuda"
+    },
+    {
+      "profile": "combined",
+      "method": "R3",
+      "seed": 4,
+      "steps": 0,
+      "from_device": "not_started",
+      "to_device": "cuda"
+    }
+  ],
+  "note": "Explicit user-requested device migration. CPU/CUDA RNG and arithmetic differ; completed CPU controls are retained. Mixed-device results are descriptive, not bit-identical comparisons."
+}

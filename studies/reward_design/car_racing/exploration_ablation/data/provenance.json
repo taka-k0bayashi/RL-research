@@ -1,0 +1,33 @@
+{
+  "python": "3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)]",
+  "packages": {
+    "torch": "2.14.0+cu130",
+    "numpy": "2.5.3",
+    "gymnasium": "1.2.0",
+    "Box2D": "2.3.10"
+  },
+  "source_sha256": {
+    "lab/src/rl_lab/algorithms/car_racing_ppo.py": "aea7d8c5d48d72a9812188359d95d43741d49f22db135993d6e5ff43a982d4ff",
+    "lab/src/rl_lab/algorithms/car_racing_trajectory.py": "c501713f26bffe03130c764d42fb02aca5e14a05164532fe6717884315f06d78",
+    "lab/src/rl_lab/car_racing_research.py": "7762ff442ce25d62ebce1e973ccf086e8a17eb35dd25502b6650d3bcf726b042",
+    "lab/src/rl_lab/envs/car_racing_state.py": "756fb86d88fb4399cac8a2c36978bb04b817cb9fef1180520ae434a2c9a7de57",
+    "studies/reward_design/run_car_racing_remaining.py": "81969afafc5dbd7bd39e06b3b823e640adb17bee9c996582a87e1202a8129b3f"
+  },
+  "reference_A_sha256": {
+    "seed-0/checkpoint.pt": "42fc4169b09a2243512b4e0b0d95d0bc72f469d14e756460c7f343b3d02b52e4",
+    "seed-0/summary.json": "c0bf919defa307671eb864fd54ffb00be988782ace21a6ce54a53a6b782511d2",
+    "seed-0/episodes.csv": "7dde76d11e92515d98abf936eca1e5e52650e20789c6ae5543cfdbcf41df2402",
+    "seed-1/checkpoint.pt": "5191571b5bb26d2cfff4a822af019b05fb5d0ded70274bd868ed1563b2078697",
+    "seed-1/summary.json": "7205b153f8973450d4c0a60142476f51957ce45c142931500166ab5edfab875a",
+    "seed-1/episodes.csv": "645b2281621c2c8b91ff8f8fe5ebe3fe295ac6da1f16556203ba2999cd5d6f14",
+    "seed-2/checkpoint.pt": "667750e545f26b7b715efa052b716247dfdc73b269a2d202bcc11aa166d52dfb",
+    "seed-2/summary.json": "4ed7f8f5a22dee960ad4af464104e119e0af2d9c152a33bb5c4be2848731dc2a",
+    "seed-2/episodes.csv": "a84785b6ffefbb07aede3f043e0d241d254d624f2ca32fccdcae72660a8cc600",
+    "seed-3/checkpoint.pt": "90ae711e2d588c3b818ff1e28e9a45920605016c7e7acd85f120ef30bef84f14",
+    "seed-3/summary.json": "d1b254adda4369266cb35fc2ddf9cb882a4d0aa4222c964397443d2d5816ecd8",
+    "seed-3/episodes.csv": "218eea366286164881db602fac14df4a3229904f9f4a775c76a01a073c2f4a78",
+    "seed-4/checkpoint.pt": "91b3f32ac6634caa2c89f65abb5c6907f9216f7721a4c3c05edb02ae95f3441d",
+    "seed-4/summary.json": "b4d27091e35e76a3a97a8daf1f66e67cb46f8427ff92e9d92a8974c6f552342d",
+    "seed-4/episodes.csv": "d4826b636ffdcbbab1e19871a92a2001d3479b1e1ae91795ed38ac4efd940e13"
+  }
+}

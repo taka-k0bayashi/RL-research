@@ -1,0 +1,2 @@
+method,seeds,progress,progress_std,mean_speed,mean_speed_std,failure_rate,failure_rate_std,stationary_rate,stationary_rate_std,center_deviation,center_deviation_std,auxiliary_reward,auxiliary_reward_std,training_failures
+RG,5,52.74333060952157,3.582887912151519,7.097124944067865,3.3299952252816967,0.4,0.5477225575051662,0.0,0.0,1.3617952498621375,0.28199372837656017,0.6391780564892424,0.22812542451532516,336

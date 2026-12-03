@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "source_run": "runs\\car-racing-phase1",
+  "sha256": {
+    "audit_metadata.json": "be29355066c88fb3638068590146074c4fb300014ceb0bc8896b3b2912c0cf86",
+    "calibration.json": "1d029864a2f25f5512763744e4e9344a641b2d4aac51d1cd920d1eab7c3d200a",
+    "checkpoint_action_snapshots.csv": "72e6935312496b039c2791ed4a1923deca1b0677c555cb489f39cb7de9d5551b",
+    "checkpoint_rollouts.csv": "07cd2b14bc74e9f060ea1072eb458ed5280d1e6d32ae7a8dbb95a3442639c9b1",
+    "comparison.csv": "359edb8c8f40b700f43e1936cfd4af363b31a375a6fddb725b18139ba61d5e97",
+    "comparison.json": "97d57aa1938a7b2cf8dc37a82bd640ea35853ffa4cfa2ec44d34bcaa5def6d27",
+    "config.json": "8994be1c5193359cadbcb20f08709d7e9a3791db10470061d4795d2900d1880c",
+    "evaluation_curves.csv": "816266d7b0f22231794d6671ded931de0b1d37c052c9b2f895c27d92f8c495a7",
+    "final_evaluations.csv": "188fc86a569fe74efc06cfc6b225f4f2b25b16bff3bf17c571ce6b2bf663c410",
+    "references.json": "dd3abe30eaf9c0be4ba282e2e869c27c25015a434597ff9b76eb6c90fdeefe24",
+    "reward_scale.csv": "09deff11f6d8b49e9a60d4caa6ad8115519a783a97407e35d592317d088047d5",
+    "training_diagnostics.csv": "1ba97442061855e8ab76fdee7e815b6823d3ea99b9d7839f5c40f69c58c7d202",
+    "training_episodes.csv.gz": "10e681b9019ce33b6d28a6839f0a5d2e15fd7eefca161dabb29be2906cf738f4",
+    "training_summary.csv": "2eda1030f238bdfa13780ae23c56c4f3dadbf9171e743a4ebcc305ed9019baa1"
+  }
+}

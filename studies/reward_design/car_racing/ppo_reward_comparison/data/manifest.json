@@ -1,0 +1,21 @@
+{
+  "source_run": "car-racing-B-seed0",
+  "completed_runs": 20,
+  "total_training_steps": 20000000,
+  "B_C_identical_episode_logs_by_seed": {
+    "0": true,
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true
+  },
+  "note": "CSV evidence exported from the completed run; checkpoints and TensorBoard events remain in runs/.",
+  "sha256": {
+    "calibration.json": "1d029864a2f25f5512763744e4e9344a641b2d4aac51d1cd920d1eab7c3d200a",
+    "config.json": "9a462382314880519499d22b6c4dc2ff0506b259a2a0dc53836f5c594e6cd768",
+    "evaluation_curves.csv": "160dcf1d0951ac00af8d9ca287411b8c5a9b653d00bd07e805e913b5ee87eac0",
+    "final_evaluations.csv": "ccb519edd72a2fb47d569101295a520174075f08e30a3b1d4294c9f6874317cb",
+    "training_episodes.csv.gz": "635ad8d0dfdb417059c52cb5be8385dd2912f926c73903c03dbe9ee8d48eebe7",
+    "training_summary.csv": "4621743d88f9fe55ef5a2c5fc04d0144352c8112472ccc586b693a30cdd4ec75"
+  }
+}

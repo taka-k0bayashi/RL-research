@@ -1,0 +1,9 @@
+profile,method,low_episodes,medium_episodes,high_episodes,cohorts,mixed_group_cohorts
+exclusion,R0,0,0,9760,305,0
+exclusion,R1,0,0,9760,305,0
+exclusion,R2,0,0,9760,305,0
+exclusion,R3,0,0,9760,305,0
+combined,R0,0,22,9738,305,10
+combined,R1,5789,625,3346,305,77
+combined,R2,5062,1103,3595,305,124
+combined,R3,32,342,9386,305,58

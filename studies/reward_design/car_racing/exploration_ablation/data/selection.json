@@ -1,0 +1,41 @@
+{
+  "selected": "A2",
+  "qualification_passed": true,
+  "rule": "rank passing_seeds, minimum_progress, mean_progress descending; stationary_rate and method ascending",
+  "per_seed_criterion": "progress >= 20 world units AND stationary_rate <= 0.2",
+  "ranking": [
+    {
+      "method": "A2",
+      "passing_seeds": 5,
+      "all_seeds_pass": true,
+      "minimum_progress": 49.67240794578777,
+      "mean_progress": 49.67669729053009,
+      "mean_stationary_rate": 0.0
+    },
+    {
+      "method": "A",
+      "passing_seeds": 3,
+      "all_seeds_pass": false,
+      "minimum_progress": 0.0,
+      "mean_progress": 29.27612887335972,
+      "mean_stationary_rate": 0.4
+    },
+    {
+      "method": "A1",
+      "passing_seeds": 2,
+      "all_seeds_pass": false,
+      "minimum_progress": 0.0,
+      "mean_progress": 66.82639475950023,
+      "mean_stationary_rate": 0.586328125
+    },
+    {
+      "method": "A3",
+      "passing_seeds": 1,
+      "all_seeds_pass": false,
+      "minimum_progress": -4.85682278394961e-07,
+      "mean_progress": 16.54881798511956,
+      "mean_stationary_rate": 0.7004728132387708
+    }
+  ],
+  "interpretation": "If not all five seeds pass, Phase 3 remains exploratory; no learning-ability claim."
+}

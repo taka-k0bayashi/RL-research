@@ -1,0 +1,6 @@
+method,seed,steps,episodes,failures,budget_cutoff_episodes
+RG,0,1000000,1984,89.0,28
+RG,1,1000000,1984,51.0,28
+RG,2,1000000,1984,54.0,31
+RG,3,1000000,1984,52.0,32
+RG,4,1000000,1984,90.0,32

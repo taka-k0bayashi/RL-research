@@ -1,0 +1,26 @@
+{
+  "kind": "post_hoc_audit",
+  "audit_date": "2026-12-03",
+  "training": false,
+  "device": "cpu",
+  "episodes_per_initial_policy": 1,
+  "track_seed": 42,
+  "horizon": 512,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "source_sha256": {
+    "lab/src/rl_lab/algorithms/car_racing_ppo.py": "aea7d8c5d48d72a9812188359d95d43741d49f22db135993d6e5ff43a982d4ff",
+    "lab/src/rl_lab/car_racing_research.py": "7762ff442ce25d62ebce1e973ccf086e8a17eb35dd25502b6650d3bcf726b042",
+    "lab/src/rl_lab/envs/car_racing_state.py": "756fb86d88fb4399cac8a2c36978bb04b817cb9fef1180520ae434a2c9a7de57"
+  },
+  "initial_progress_mean": 49.67810549545586,
+  "initial_progress_std": 0.00034094171105159563,
+  "final_progress_mean": 49.67669729053009,
+  "mean_progress_change": -0.0014082049257694961,
+  "interpretation": "Threshold qualification is also passed by untrained policies. This does not demonstrate improved driving skill; parameters did change."
+}

@@ -1,0 +1,34 @@
+{
+  "complete": true,
+  "finished_at": "2026-12-02T09:19:38.437463+00:00",
+  "documentation_update": "2026-12-03: README hash refreshed for the documented user-requested CUDA transition. Training data and RESULTS.md hashes are unchanged.",
+  "sha256": {
+    "README.md": "64af70a7a133e9a93214c11dfb285d3d07a9422f9367ab2490cc8a76ebb28ae7",
+    "RESULTS.md": "63ec18cf7b32e228144bd8bf5bd4c164e381f26f4b7c08ff0ed33c12d260ae41",
+    "data\\calibration.json": "1d029864a2f25f5512763744e4e9344a641b2d4aac51d1cd920d1eab7c3d200a",
+    "data\\comparison.csv": "66c1defe6f951f55819d9ede0c0a4c8777a134f8c0e409a6e6c19ec68bf9a163",
+    "data\\configs.json": "cf0a8722f1ec1de92a8007b3bfccb8034db4d342c9df0b194abd309a128e9051",
+    "data\\evaluation_curves.csv": "3db98b1580e46be83b33d2b3ae9d124a9ae13405e665c77f905ec0f414ebe7df",
+    "data\\final_evaluations.csv": "01b9bb76c6618b4ad2dc083aebc3d64e038a356b662227c3f28125fba1a6bc15",
+    "data\\provenance.json": "837e69fc4fad37d815c7e48e5c7bde1b73958fecadb028809b7359d35feb9bc2",
+    "data\\selection.json": "7f69d207af2cd4c3a430f063469561f3baa31413b0c51557d774f4a8ec8282ae",
+    "data\\training_diagnostics.csv": "0ae66f0fd39e8755c8197226336fe92cbce8dc1ae6a222fed1b19470620982b4",
+    "data\\training_episodes.csv.gz": "a9157dd5d7a579e0c22095db260d004eaf2d52eb31cface26ef0386b35c093f2",
+    "data\\training_summary.csv": "eb2533087b71c8c04aa0f718737ffbc71106a340bd2162934308c7dcfef8f8fb",
+    "figures\\learning_curves.png": "f64b9c49e8933d3a0f22f2b4b1151860971f3b9c1f2f66e5678e65ed2ed6842d",
+    "data\\initial_policy_audit.csv": "9874082de90fbe4befd4cf089075a2d19457259fc2acde8ff4c871f6ebf3ad02",
+    "audit_initial_policy.py": "bfa02227fb3d929e81cbc89fa56f6bc5d49c3a7816a88a5c0d9c3600de82d5f0",
+    "data\\initial_policy_audit.json": "e40bb803dc226cb182f541038e6eceb390fa144ca20a3cc054cc7c84143742b6"
+  },
+  "post_hoc_audit": {
+    "date": "2026-12-03",
+    "description": "Added initial-policy comparison and speed-band occupancy; no retraining or modification of final training evaluations.",
+    "updated_artifacts": [
+      "RESULTS.md",
+      "audit_initial_policy.py",
+      "data/initial_policy_audit.csv",
+      "data/initial_policy_audit.json"
+    ]
+  },
+  "layout_update": "2026-12-03: Research-question organization and presentation; measurement data unchanged."
+}

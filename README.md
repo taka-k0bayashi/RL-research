@@ -1,125 +1,143 @@
 # RL Research
 
-強化学習アルゴリズムを、小さく再現可能な実験として検証するためのリポジトリです。
+強化学習アルゴリズムと報酬設計を、小さく再現可能な実験として検証するための
+リポジトリです。Python / PyTorch / Gymnasiumを使用します。
 
-## セットアップとテスト
+このREADMEには構成と使い方を記載します。研究の目的・実験条件・結果・考察は
+[studies](studies/README.md) を参照してください。
+
+## セットアップ
+
+Python 3.11〜3.13とuvを使用します。MiniHackはLinux/macOSのみ対応しています。
 
 ```powershell
 uv sync --project lab
 uv run --project lab python -m unittest discover -s lab/tests
 ```
 
-CUDA対応GPUが利用可能な場合、学習は自動的にGPUを使用します。
+通常の `train` はCUDAが利用可能ならGPUを使います。状態入力CarRacingのPPOは
+実験設定の `device` を使います（初期設定はCPU）。
 
-## CartPole
+## 構成
 
-4次元の状態を入力する方策をREINFORCEまたはActor-Criticで学習します。
+```text
+experiments/               # 学習設定（TOML）
+lab/
+  src/rl_lab/
+    algorithms/            # REINFORCE、Actor-Critic、PPO、蒸留
+    envs/                  # Gymnasium環境と観測・報酬アダプター
+    models/                # 方策モデル
+    train.py               # 共通の学習CLI
+    car_racing_research.py # 状態入力CarRacingの実験CLI
+    distill_cartpole.py    # 蒸留CLI
+    plot_results.py        # 共通学習結果の可視化
+  tests/
+studies/                   # 研究報告・保存データ・図の再生成スクリプト
+runs/                      # ローカルの学習ログ・モデル（Git管理対象外）
+```
+
+## 共通の学習CLI
+
+実験設定を選んで実行します。
+
+| 環境 | 設定例 |
+| --- | --- |
+| CartPole（状態入力） | `experiments/cartpole_reinforce.toml`、`experiments/cartpole_actor_critic.toml` |
+| CartPole（画像入力） | `experiments/cartpole_pixels_reinforce.toml`、`experiments/cartpole_pixels_actor_critic.toml` |
+| CarRacing（画像入力） | `experiments/car_racing_actor_critic.toml` |
+| Point Maze | `experiments/point_maze_actor_critic.toml` |
+| MiniHack Room | `experiments/minihack_room_5x5_actor_critic.toml` |
 
 ```powershell
-uv run --project lab train --config experiments/cartpole_reinforce.toml
 uv run --project lab train --config experiments/cartpole_actor_critic.toml
 uv run --project lab plot-results runs/<run-directory>
 ```
 
-利用できるモデルは `linear`、`mlp_32`、`mlp_64x64`、
-`transformer_d32_h4_ff64` です。Transformer名の `d32` は埋め込み次元、
-`h4` はAttentionヘッド数、`ff64` はFeedforward層の幅を表します。
-
-現在のREINFORCE設定はTransformerを3,000エピソード、Actor-Critic設定は
-4モデルを30,000エピソード、それぞれ3つのseedで学習します。
-
-モデルや学習率を一時的に上書きできます。
+モデルは `linear`、`mlp_32`、`mlp_64x64`、`transformer_d32_h4_ff64`、
+画像入力用の `cnn_16x32_fc128`、`cnn_16x32_fc512x128` が利用できます。
+モデルや学習率を上書きする例です。
 
 ```powershell
 uv run --project lab train --config experiments/cartpole_actor_critic.toml `
-    --models transformer_d32_h4_ff64 --learning-rate 0.0003
+    --models mlp_32 --learning-rate 0.0003
 ```
 
-学習曲線、確定した設定、モデル、評価結果、比較CSVとグラフは `runs/` に
-保存されます。`Ctrl+C` を1回押すと、その時点の結果と
-再開用チェックポイントを保存します。
+結果は `runs/<run-directory>/` に保存します。`Ctrl+C`で結果と再開用
+チェックポイントを保存できます。
 
 ```powershell
-uv run --project lab train `
-    --config experiments/cartpole_actor_critic.toml `
+uv run --project lab train --config experiments/cartpole_actor_critic.toml `
     --resume runs/<run-directory>/<model>/seed-<seed>/checkpoint.pt
 ```
 
-## Pixel CartPole
+## 状態入力CarRacingのPPO実験
 
-4枚のグレースケール84×84フレームを入力するCNN方策を学習します。
-`cnn_16x32_fc128` と `cnn_16x32_fc512x128` が利用でき、現在の実験設定は
-`cnn_16x32_fc128` を使用します。
-
-```powershell
-uv run --project lab train --config experiments/cartpole_pixels_reinforce.toml
-uv run --project lab train --config experiments/cartpole_pixels_actor_critic.toml
-```
-
-`episodes_per_update` 個の環境を並列実行し、1回のバッチ推論を共有します。
-
-## CarRacing
-
-Gymnasium の `CarRacing-v3` を、連続3次元行動（ステアリング、アクセル、
-ブレーキ）のActor-Criticで学習します。RGB画像をグレースケール84×84へ変換し、
-Pixel CartPoleと同じ4フレーム入力としてCNN方策に渡します。
+共通CLIとは別に、報酬成分を分離して比較する専用CLIを使用します。
+実験条件は `experiments/car_racing_research.toml`、手法と報酬の定義は
+[研究報告](studies/reward_design/car_racing/ppo_reward_comparison/README.md) を参照してください。
 
 ```powershell
-uv run --project lab train --config experiments/car_racing_actor_critic.toml
+# 共通の速度帯を予備走行から作成
+uv run --project lab python -m rl_lab.car_racing_research calibrate
+
+# 設定ファイルに指定した手法とseedを順次学習
+uv run --project lab python -m rl_lab.car_racing_research train
+
+# 手法・seed・経験数を限定する場合
+uv run --project lab python -m rl_lab.car_racing_research train `
+    --methods B --seeds 0 --total-steps 1000000
+
+# 完了済みの実験を再利用し、未完了の実験を続行
+uv run --project lab python -m rl_lab.car_racing_research train --continue-suite `
+    --output runs/<run-directory> --calibration runs/<run-directory>/calibration.json
+
+# 単一のチェックポイントから再開
+uv run --project lab python -m rl_lab.car_racing_research train `
+    --checkpoint runs/<run-directory>/B/seed-0/checkpoint.pt `
+    --output runs/<run-directory> --calibration runs/<run-directory>/calibration.json
+
+# 保存した方策を描画して確認
+uv run --project lab python -m rl_lab.car_racing_research evaluate `
+    --checkpoint runs/<run-directory>/B/seed-0/checkpoint.pt --render
+
+# 比較グラフを生成
+uv run --project lab python -m rl_lab.car_racing_research plot --output runs/<run-directory>
+
+# 学習ログをブラウザーで確認（通常 http://localhost:6006/）
+uv run --project lab python -m tensorboard.main --logdir runs/<run-directory>
+
+# 既存A/Bを再利用して報酬の対照実験E/Fを順次実行し、完了後に研究報告を生成
+uv run --project lab python studies/reward_design/car_racing/reward_ablation/run_reward_ablation.py
+
+# 操作方式・探索設定の比較の比較、設定選択、軌跡単位の相対評価比較の比較、研究報告の保存まで順次実行・再開
+uv run --project lab python studies/reward_design/car_racing/run_remaining.py --device cuda
+
+# CUDAへ変更した既存runをGPUで再開
+uv run --project lab python studies/reward_design/car_racing/run_remaining.py --device cuda
 ```
 
-## 方策蒸留
+確定した設定・校正データは実行ディレクトリ直下に、チェックポイント・エピソード別
+CSV・評価CSV・TensorBoardログは `<method>/seed-<seed>/` に保存します。
+各実験の完了時に `comparison.csv`、`comparison.json`、`comparison.png` を更新します。
+チェックポイントは更新完了ごとに保存し、中断後は最後に完了した更新から再開します。
 
-学習済みのベクトル方策を教師として、Pixel CNNへ蒸留します。
+## CartPoleの方策蒸留
+
+学習済みの状態入力方策を教師として、画像入力CNNまたは状態入力Transformerへ
+蒸留できます。
 
 ```powershell
 uv run --project lab distill-cartpole `
-    --teacher runs/<run-directory>/mlp_32/seed-42/model.pt `
-    --teacher-model mlp_32
-```
+    --teacher runs/<run-directory>/mlp_32/seed-42/model.pt --teacher-model mlp_32
 
-同じ教師から状態入力のTransformerへ蒸留する場合：
-
-```powershell
 uv run --project lab distill-cartpole `
-    --teacher runs/<run-directory>/mlp_32/seed-42/model.pt `
-    --teacher-model mlp_32 `
-    --student-model transformer_d32_h4_ff64 `
-    --student-observation state
+    --teacher runs/<run-directory>/mlp_32/seed-42/model.pt --teacher-model mlp_32 `
+    --student-model transformer_d32_h4_ff64 --student-observation state
 ```
 
-## Structure
+## 研究資料
 
-```text
-lab/src/rl_lab/
-├─ algorithms/
-│  ├─ reinforce.py                    # REINFORCE
-│  ├─ actor_critic.py                 # Actor-Criticと評価
-│  └─ distillation.py                 # 方策蒸留
-├─ envs/
-│  ├─ base.py                         # 環境アダプターのProtocol
-│  ├─ car_racing.py                    # Gymnasium CarRacing
-│  ├─ cartpole.py                     # 状態入力CartPole
-│  ├─ cartpole_pixels.py              # Pixel入力CartPole
-│  └─ point_maze.py                   # Point Maze (連続行動)
-├─ models/
-│  ├─ linear.py
-│  ├─ mlp_32.py
-│  ├─ mlp_64x64.py
-│  ├─ transformer_d32_h4_ff64.py
-│  ├─ cnn_16x32_fc128.py
-│  └─ cnn_16x32_fc512x128.py
-├─ train.py                           # 設定、実行、集計
-├─ distill_cartpole.py                # 蒸留CLI
-└─ plot_results.py                    # 結果の可視化
-```
-
-## Point Maze
-
-`gymnasium-robotics` の `PointMaze_UMaze-v3` を、ガウス方策のActor-Criticで学習します。
-観測は位置・速度とゴール座標の6次元、行動は2次元の連続値です。報酬はスパースで、
-ゴール到達でエピソードが終了するため、returnはそのまま成功率になります。
-
-```powershell
-uv run --project lab train --config experiments/point_maze_actor_critic.toml
-```
+- [研究一覧](studies/README.md)
+- [CarRacing：報酬設計と条件付き相対評価の統合研究報告](studies/reward_design/car_racing/README.md)
+- [標準手法の再現](studies/baselines/README.md)
+- [論文の再現](studies/papers/README.md)

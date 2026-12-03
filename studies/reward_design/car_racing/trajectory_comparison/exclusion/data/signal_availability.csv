@@ -1,0 +1,5 @@
+method,updated_cohorts,cohorts_with_failure_signal,cohorts_with_auxiliary_signal,mean_neighbor_distance,mean_singleton_fraction
+R0,305,10,305,0.0,0.0
+R1,305,10,305,0.18152850410786764,0.0
+R2,305,10,305,0.18152850410786764,0.0
+R3,305,12,305,0.048120411866784535,0.0

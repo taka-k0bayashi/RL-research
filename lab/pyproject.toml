@@ -15,10 +15,12 @@ dependencies = [
     "pillow>=10",
     "setuptools<81; sys_platform != 'win32'",
     "torch>=2.0",
+    "tensorboard>=2.18",
 ]
 
 [project.scripts]
 train = "rl_lab.train:main"
+car-racing-research = "rl_lab.car_racing_research:main"
 distill-cartpole = "rl_lab.distill_cartpole:main"
 plot-results = "rl_lab.plot_results:main"
 

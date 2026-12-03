@@ -1,0 +1,35 @@
+{
+  "RG": {
+    "methods": [
+      "RG"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "sigma": 2.0,
+    "stationary_threshold": 0.5,
+    "alpha": 0.0,
+    "penalty": 0.0,
+    "total_steps": 1000000,
+    "num_envs": 32,
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "epochs": 1,
+    "minibatch_size": 256,
+    "evaluate_episodes": 8,
+    "evaluate_every": 10,
+    "device": "cpu",
+    "diagnostics": true,
+    "action_dim": 3,
+    "entropy_coef": 0.01,
+    "learner": "trajectory",
+    "neighbors": 7
+  }
+}

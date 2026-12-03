@@ -1,0 +1,9 @@
+{
+  "source_run": "runs\\car-racing-B-seed0",
+  "snapshot_state": "fixed course initial observation",
+  "snapshot_samples": 8192,
+  "snapshot_generator_seed": 20261202,
+  "stochastic_rollout_seed": "10000 + training seed (reset for each policy)",
+  "stochastic_episodes_per_policy": 4,
+  "note": "Final checkpoint audit only. Historical KL, advantages, gradients and entropy trajectories cannot be reconstructed."
+}

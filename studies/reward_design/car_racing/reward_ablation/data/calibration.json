@@ -1,0 +1,348 @@
+{
+  "boundaries": [
+    3.155854388409687,
+    15.241507662628191
+  ],
+  "units": "world_units/second",
+  "track_seed": 42,
+  "horizon": 512,
+  "probe_seed": 12345,
+  "episodes": [
+    {
+      "mean_speed": -0.0006912596475117105,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.3051185481749161,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.0812227071564795,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.862535907228582,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.81332106651269,
+      "length": 137,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 35.99926099563002,
+      "length": 82,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0007902659223513187,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.3051184533150628,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.081226650707714,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.8625874361152785,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.920147559796824,
+      "length": 138,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 37.17593573978425,
+      "length": 95,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0013176248644053423,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.3051193161031538,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.081224830271624,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.862630996127332,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.92014755979689,
+      "length": 138,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 50.61967242357002,
+      "length": 121,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0009095793926217066,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.305118785324444,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.081222754586499,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.86253964917982,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.892733995290186,
+      "length": 137,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 45.25945465103855,
+      "length": 106,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0010024219590454297,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.3051190224739717,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.081226905956753,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.862538965808638,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 47.24493800710986,
+      "length": 138,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 36.16705499682888,
+      "length": 82,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0006321856456992236,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.305118746944195,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.081222488106457,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.862615818600957,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.739489425111394,
+      "length": 136,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 37.59702423208353,
+      "length": 87,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0012487665634164369,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.3051193635330915,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.081221900847987,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.862625303934159,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.70639950300623,
+      "length": 137,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 39.89919555189438,
+      "length": 93,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": -0.0012278246800945247,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.0,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 1.3051183584552484,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.15,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.0812253045707845,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.35,
+      "brake": 0.5
+    },
+    {
+      "mean_speed": 4.862554162129418,
+      "length": 512,
+      "failure": 0.0,
+      "gas": 0.5,
+      "brake": 0.2
+    },
+    {
+      "mean_speed": 46.71981213018204,
+      "length": 137,
+      "failure": 1.0,
+      "gas": 0.5,
+      "brake": 0.0
+    },
+    {
+      "mean_speed": 44.25488994011827,
+      "length": 106,
+      "failure": 1.0,
+      "gas": 1.0,
+      "brake": 0.0
+    }
+  ]
+}

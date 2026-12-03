@@ -1,0 +1,134 @@
+{
+  "A": {
+    "methods": [
+      "A"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "sigma": 2.0,
+    "stationary_threshold": 0.5,
+    "alpha": 2.0,
+    "penalty": 5.0,
+    "total_steps": 1000000,
+    "num_envs": 32,
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "epochs": 10,
+    "minibatch_size": 256,
+    "evaluate_episodes": 8,
+    "evaluate_every": 10,
+    "device": "cpu",
+    "diagnostics": true,
+    "action_dim": 3,
+    "entropy_coef": 0.0,
+    "learner": "ppo",
+    "neighbors": 7
+  },
+  "A1": {
+    "methods": [
+      "A1"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "sigma": 2.0,
+    "stationary_threshold": 0.5,
+    "alpha": 2.0,
+    "penalty": 5.0,
+    "total_steps": 1000000,
+    "num_envs": 32,
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "epochs": 10,
+    "minibatch_size": 256,
+    "evaluate_episodes": 8,
+    "evaluate_every": 10,
+    "device": "cpu",
+    "diagnostics": true,
+    "action_dim": 2,
+    "entropy_coef": 0.0,
+    "learner": "ppo",
+    "neighbors": 7
+  },
+  "A2": {
+    "methods": [
+      "A2"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "sigma": 2.0,
+    "stationary_threshold": 0.5,
+    "alpha": 2.0,
+    "penalty": 5.0,
+    "total_steps": 1000000,
+    "num_envs": 32,
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "epochs": 10,
+    "minibatch_size": 256,
+    "evaluate_episodes": 8,
+    "evaluate_every": 10,
+    "device": "cpu",
+    "diagnostics": true,
+    "action_dim": 3,
+    "entropy_coef": 0.01,
+    "learner": "ppo",
+    "neighbors": 7
+  },
+  "A3": {
+    "methods": [
+      "A3"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "sigma": 2.0,
+    "stationary_threshold": 0.5,
+    "alpha": 2.0,
+    "penalty": 5.0,
+    "total_steps": 1000000,
+    "num_envs": 32,
+    "learning_rate": 0.0003,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "epochs": 10,
+    "minibatch_size": 256,
+    "evaluate_episodes": 8,
+    "evaluate_every": 10,
+    "device": "cpu",
+    "diagnostics": true,
+    "action_dim": 2,
+    "entropy_coef": 0.01,
+    "learner": "ppo",
+    "neighbors": 7
+  }
+}
