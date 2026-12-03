@@ -1,0 +1,20 @@
+{
+  "complete": true,
+  "learning_jobs": 4,
+  "new_learning_steps": 400000,
+  "pilot_learning_steps_separate": 32768,
+  "learning_seeds": [
+    0
+  ],
+  "short_trajectory_control_jobs": 5,
+  "short_trajectory_steps_separate": 81920,
+  "all_additional_learning_steps": 514688,
+  "device": "cuda:0",
+  "gradient_episodes": 128,
+  "scope": "Bounded checks of all supplied review points; scientific hypotheses are not automatically supported.",
+  "limitations": [
+    "One learning seed and 100k steps per condition, not a replicated final comparison.",
+    "Successful objective-only curve learning has not been assumed.",
+    "Long conditional-learning comparison requires first establishing learnability."
+  ]
+}

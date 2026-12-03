@@ -1,0 +1,9 @@
+{
+  "source": "runs\\car-racing-curve-controls-100k\\ppo_G_seed0\\episodes.csv",
+  "sha256": "49928e345b7829d25ab377ef6d5b5781e30ee71958f450b9b50b02658677d21e",
+  "boundaries": [
+    2.2037085363706663,
+    2.3569281047622543
+  ],
+  "conditioning": "same S0 for all LOO controls; R2 adds speed bins, R3 uses K7"
+}

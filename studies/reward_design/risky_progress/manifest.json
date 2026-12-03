@@ -1,0 +1,17 @@
+{
+  "study": "Risky Progress exact gradient diagnostic",
+  "training": false,
+  "sha256": {
+    "data/car_racing_log_by_seed.csv": "41370a42ec5a3d1d493a494e8e407ecc35ea66fa3755e4c5d4e72c4c53837144",
+    "data/car_racing_log_summary.csv": "0ad2f6db55d888cabb7741618ee4ecf5ab9f6b7e8cb7b0476ad04716b04cc650",
+    "data/estimator_covariance.csv": "1eee45d0bed1c71f9f54ab2a56306ad6a03d46fb2f1f1984e75b66b5095d74bb",
+    "data/estimator_summary.csv": "04976b051e0e83dc23a3b6e1906d2975a27d4edf9db401d810222d563a3b86e1",
+    "data/exact_gradients.csv": "7b0f4cc1fd57f6a2fb94ca268d8c5852af102f6e58b1878e1afd388ec1aa8273",
+    "data/gradient_samples.csv": "ee4856176af136c516ef85ead658c19a92d24d1a3aa4307b7362df0209ed342d",
+    "data/one_step_exact.csv": "18c4d3c95203b5506de32ee08c6f3bfdea22cb328d94d1272455c0a4f2e0c54a",
+    "data/paired_differences.csv": "74a0e19b44b20413e45a7665479f9e0ba973e425cfd71bedd8f26c6b8d2ab670",
+    "data/run.json": "1ae462f4391a30add9f7f3192c5f5e2fe3171d97d10572e8d716d3134734dc15",
+    "figures/gradient_diagnostics.png": "86acd1c697b19ae2ea5029f860fc0791f0b4cc245c915b7665c28ba009f4a936",
+    "data/coupled_policy.json": "a4a87c78d8415714ee4284a9b16b1aef71a3790cfaa9a9587f894cae3db77262"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "rho": 0.99,
+  "likelihood": "history-conditional, previous mean differentiable",
+  "sources": {
+    "studies/reward_design/car_racing/curve_learning/run_correlated.py": "b5c0d988865d4a9af81cb2a6f0638399051c799396e66bf32dd2e3bbdc62cb28",
+    "lab/src/rl_lab/algorithms/correlated_car_policy.py": "7aabc02da994e782094fe4fe3d2e7ae61445aa63adc470f6c16f720b18d6af86"
+  }
+}

@@ -1,0 +1,5 @@
+exploration,method,seed,path,sha256,bytes,actor_change_L2
+iid,G,0,runs/car-racing-curve-controls-100k/ppo_G_seed0/checkpoint.pt,b6faa1cde039908ffe86243ddcfdfd34201c147281f0064cf29f3ab470a26065,152181,0.6073515685283537
+iid,F,0,runs/car-racing-curve-controls-100k/ppo_F_seed0/checkpoint.pt,1dfb5cd1ccc68dfead2e7db23d83867769f5b425732653bfefcf908a84d5d870,152181,0.9762991381112675
+AR099,G,0,runs/car-racing-correlated-100k-G/checkpoint.pt,9133a4da796cbbee84586345ca58ba009a5a249aa7b1e30235a9bf2cd2396e3c,152181,1.4525045421315115
+AR099,F,0,runs/car-racing-correlated-100k-F/checkpoint.pt,60365344ba3cbbf2aa57624eb0e571c2b14df2661eccac1d4084d17c3e2979e1,152181,2.195824476864512

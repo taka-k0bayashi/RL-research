@@ -1,0 +1,40 @@
+{
+  "protocol": {
+    "seed": 0,
+    "learner": "ppo",
+    "method": "F",
+    "penalty": 5.0,
+    "num_envs": 32,
+    "epochs": 10,
+    "minibatch": 1024,
+    "entropy": 0.01,
+    "boundaries": [
+      1.0,
+      5.0
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "objective_distance": 100.0,
+    "alpha": 0.0,
+    "train_starts": [
+      0.125,
+      0.875
+    ],
+    "evaluation_starts": [
+      0.125,
+      0.875
+    ],
+    "learning_rate": 0.0003,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "action_dim": 3
+  },
+  "source_sha256": {
+    "studies/reward_design/car_racing/curve_learning/run_learning.py": "59d89ebfe366af162b19d992acf13d74afefff6d9d20b2f410d1f98f068f6dcb",
+    "studies/reward_design/car_racing/diagnostics/run_audit.py": "4b051016570fd05c322fc5872137b4ed0f5b979dcc48b832865cc1cd0ba24963",
+    "lab/src/rl_lab/algorithms/car_racing_ppo.py": "aea7d8c5d48d72a9812188359d95d43741d49f22db135993d6e5ff43a982d4ff",
+    "lab/src/rl_lab/algorithms/car_racing_trajectory.py": "c501713f26bffe03130c764d42fb02aca5e14a05164532fe6717884315f06d78",
+    "lab/src/rl_lab/envs/car_racing_state.py": "756fb86d88fb4399cac8a2c36978bb04b817cb9fef1180520ae434a2c9a7de57"
+  }
+}

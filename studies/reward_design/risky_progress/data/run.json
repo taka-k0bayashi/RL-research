@@ -1,0 +1,70 @@
+{
+  "experiment": "Risky Progress exact gradient diagnostic",
+  "training": false,
+  "device": "CPU NumPy float64; no NN or optimizer training",
+  "seed": 20261203,
+  "batches": 4096,
+  "episodes_per_batch": 32,
+  "penalty": 5.0,
+  "neighbors": 7,
+  "speeds": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "skills": [
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0
+  ],
+  "speed_probabilities": [
+    0.2,
+    0.2,
+    0.2,
+    0.2,
+    0.2
+  ],
+  "skill_probabilities": [
+    0.01,
+    0.04000000000000001,
+    0.8999999999999999,
+    0.04000000000000001,
+    0.01
+  ],
+  "initial_metrics": {
+    "progress": 0.5,
+    "failure_rate": 0.13740000000000002,
+    "expected_reward": -0.18700000000000008
+  },
+  "deterministic_u0_speed_slope": -0.3250000000000002,
+  "deterministic_u1_speed_slope": 0.9,
+  "finite_sample_details": {
+    "singleton_fraction": 0.0008697509765625,
+    "knn_distance_mean": 0.04846981593540737
+  },
+  "first_car_racing_R0_seed0": {
+    "steps": "16384",
+    "actor_grad_norm": "78.94063197034679",
+    "advantage_mean": "1.7556587816807154",
+    "advantage_std": "0.024080416753166703",
+    "policy_kl": "0.0001571672037243843"
+  },
+  "source_sha256": {
+    "studies/reward_design/risky_progress/run_diagnostics.py": "564d2353d52970c9e099c4b35ae593f71ed0311e06658738d30ff0d626b2228f",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6",
+    "studies/reward_design/car_racing/trajectory_comparison/combined/data/training_diagnostics.csv": "f09407e283dac065c1555151bebacbae7bf3c3d151abc16b06d3002e5f0d64a0"
+  },
+  "numpy_version": "2.5.3",
+  "elapsed_seconds": 0.7151623000390828,
+  "limitations": [
+    "No CarRacing rollouts or parameter updates were executed.",
+    "R2/R3 references are population conditional gradients, not claims of finite-sample unbiasedness.",
+    "R2 singleton signals are zero; KNN may compare different speeds.",
+    "Conditional correction changes the expected gradient of the original reward.",
+    "CarRacing log norms cannot establish gradient variance or causal learning failure."
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "complete": true,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A2000",
+  "allocated_bytes": 17269760,
+  "steps": 100000,
+  "updates": 9,
+  "actor_change_L2_this_execution": 1.4525045421315115,
+  "elapsed_seconds": 168.1145064001903,
+  "protocol": {
+    "seed": 0,
+    "learner": "ppo",
+    "method": "G",
+    "penalty": 5.0,
+    "num_envs": 32,
+    "epochs": 10,
+    "minibatch": 1024,
+    "entropy": 0.01,
+    "boundaries": [
+      1.0,
+      5.0
+    ],
+    "track_seed": 42,
+    "horizon": 512,
+    "objective_distance": 100.0,
+    "alpha": 0.0,
+    "train_starts": [
+      0.125,
+      0.875
+    ],
+    "evaluation_starts": [
+      0.125,
+      0.875
+    ],
+    "learning_rate": 0.0003,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "action_dim": 3
+  },
+  "source_sha256": {
+    "studies/reward_design/car_racing/curve_learning/run_learning.py": "59d89ebfe366af162b19d992acf13d74afefff6d9d20b2f410d1f98f068f6dcb",
+    "studies/reward_design/car_racing/diagnostics/run_audit.py": "4b051016570fd05c322fc5872137b4ed0f5b979dcc48b832865cc1cd0ba24963",
+    "lab/src/rl_lab/algorithms/car_racing_ppo.py": "aea7d8c5d48d72a9812188359d95d43741d49f22db135993d6e5ff43a982d4ff",
+    "lab/src/rl_lab/algorithms/car_racing_trajectory.py": "c501713f26bffe03130c764d42fb02aca5e14a05164532fe6717884315f06d78",
+    "lab/src/rl_lab/envs/car_racing_state.py": "756fb86d88fb4399cac8a2c36978bb04b817cb9fef1180520ae434a2c9a7de57",
+    "studies/reward_design/car_racing/curve_learning/run_correlated.py": "b5c0d988865d4a9af81cb2a6f0638399051c799396e66bf32dd2e3bbdc62cb28",
+    "lab/src/rl_lab/algorithms/correlated_car_policy.py": "7aabc02da994e782094fe4fe3d2e7ae61445aa63adc470f6c16f720b18d6af86"
+  },
+  "final": [
+    {
+      "evaluation": "final",
+      "start": 0.125,
+      "progress": 1.7616052843281977,
+      "objective": 0.017616052843281955,
+      "auxiliary": 0.9999993608803117,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.873046875,
+      "mean_speed": 0.17203176604767556,
+      "center_deviation": 0.0017226748324390062,
+      "mean_gas": 0.1460990011692047,
+      "mean_brake": 0.873583197593689,
+      "gas_brake_overlap": 1.0
+    },
+    {
+      "evaluation": "final",
+      "start": 0.875,
+      "progress": 1.9317028673958703,
+      "objective": 0.01931702867395871,
+      "auxiliary": 0.9998481256381541,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.837890625,
+      "mean_speed": 0.18864285814412796,
+      "center_deviation": 0.026593143453626567,
+      "mean_gas": 0.14752653241157532,
+      "mean_brake": 0.8729335069656372,
+      "gas_brake_overlap": 1.0
+    }
+  ],
+  "holdout": [
+    {
+      "evaluation": "holdout",
+      "start": 0.25,
+      "progress": 49.80525968165466,
+      "objective": 0.49805259681654873,
+      "auxiliary": 0.9999997127429425,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.0,
+      "mean_speed": 4.863794890786588,
+      "center_deviation": 0.0012882858519496687,
+      "mean_gas": 0.7951223850250244,
+      "mean_brake": 0.21425074338912964,
+      "gas_brake_overlap": 1.0
+    },
+    {
+      "evaluation": "holdout",
+      "start": 0.375,
+      "progress": 49.80224897787093,
+      "objective": 0.49802248977870966,
+      "auxiliary": 0.9952291069575726,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.0,
+      "mean_speed": 4.863500876745208,
+      "center_deviation": 0.1616603907904814,
+      "mean_gas": 0.7845453023910522,
+      "mean_brake": 0.225264310836792,
+      "gas_brake_overlap": 1.0
+    },
+    {
+      "evaluation": "holdout",
+      "start": 0.5,
+      "progress": 52.95797503119985,
+      "objective": 0.5295797503119994,
+      "auxiliary": 0.9412493037650335,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.0,
+      "mean_speed": 5.171677249140611,
+      "center_deviation": 0.5995805726497446,
+      "mean_gas": 0.8216509819030762,
+      "mean_brake": 0.18722283840179443,
+      "gas_brake_overlap": 1.0
+    },
+    {
+      "evaluation": "holdout",
+      "start": 0.625,
+      "progress": 45.567191497839076,
+      "objective": 0.45567191497839094,
+      "auxiliary": 0.9995059197283007,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.0,
+      "mean_speed": 4.449921044710847,
+      "center_deviation": 0.05141458380229326,
+      "mean_gas": 0.6299211978912354,
+      "mean_brake": 0.3890160322189331,
+      "gas_brake_overlap": 1.0
+    },
+    {
+      "evaluation": "holdout",
+      "start": 0.75,
+      "progress": 82.97158445139598,
+      "objective": 0.8297158445139611,
+      "auxiliary": 0.976750826175283,
+      "failure": 0.0,
+      "length": 512,
+      "stationary_rate": 0.0,
+      "mean_speed": 8.102693794081638,
+      "center_deviation": 0.3081873273468941,
+      "mean_gas": 0.8201717138290405,
+      "mean_brake": 0.18463623523712158,
+      "gas_brake_overlap": 1.0
+    }
+  ],
+  "training_failures": 115.0,
+  "cutoff_episodes": 32,
+  "last_diagnostics": {
+    "steps": 100000,
+    "iteration": 9,
+    "policy_kl": 0.0009508959058223354,
+    "clip_fraction": 0.0035784703213721514,
+    "actor_grad_norm": 0.02045926990824005,
+    "advantage_std": 0.14459341764450073
+  },
+  "exploration_rho": 0.99
+}

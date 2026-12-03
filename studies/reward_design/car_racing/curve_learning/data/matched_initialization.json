@@ -1,0 +1,8 @@
+{
+  "all_four_initial_evaluations_equal": true,
+  "seed": 0,
+  "starts": [
+    0.125,
+    0.875
+  ]
+}

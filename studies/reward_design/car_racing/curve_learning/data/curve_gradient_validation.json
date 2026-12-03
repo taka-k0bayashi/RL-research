@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "cohorts": 4,
+  "episodes": 128,
+  "device": "cuda:0",
+  "frozen_policy": "runs\\car-racing-correlated-100k-F\\checkpoint.pt",
+  "frozen_checkpoint_sha256": "60365344ba3cbbf2aa57624eb0e571c2b14df2661eccac1d4084d17c3e2979e1",
+  "calibration_source": "runs\\car-racing-curve-controls-100k\\ppo_G_seed0\\episodes.csv",
+  "calibration_sha256": "49928e345b7829d25ab377ef6d5b5781e30ee71958f450b9b50b02658677d21e",
+  "speed_boundaries": [
+    2.2037085363706663,
+    2.3569281047622543
+  ],
+  "condition_on_start": true,
+  "failure_episodes": 0.0,
+  "source_sha256": "19f7912bd20512477bef9b395cb260cb601011a8a79b2a82e8d611354d56cc49",
+  "original_policy_unchanged": true,
+  "updates_on_clones_only": true
+}

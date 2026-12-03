@@ -1,0 +1,20 @@
+{
+  "comparisons": [
+    {
+      "method": "R1",
+      "all_tensors_equal_G": true,
+      "episode_bytes_equal_G": true
+    },
+    {
+      "method": "R2",
+      "all_tensors_equal_G": true,
+      "episode_bytes_equal_G": true
+    },
+    {
+      "method": "R3",
+      "all_tensors_equal_G": true,
+      "episode_bytes_equal_G": true
+    }
+  ],
+  "scope": "Short curve trajectory controls; all completed episodes failed, corrected failure signals were zero"
+}

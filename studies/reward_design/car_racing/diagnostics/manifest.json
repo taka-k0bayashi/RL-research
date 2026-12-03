@@ -1,0 +1,29 @@
+{
+  "complete": true,
+  "training": false,
+  "sha256": {
+    "data/baseline_sensitive_cosines.csv": "bc1519810bec9db19a9ea958de9a3ccb47723113bb380a5539b2b801a68cc84e",
+    "data/centered_objective_comparison.csv": "8253d58fbe7dfd945f7be908d522aa3b8e42f3b658b28984dd681de6b0c6eeb7",
+    "data/constant_control_sensitivity.csv": "b5fc091b13479431674aee84270b603f5ce7ca2aa5c80c9d421e10e70911c178",
+    "data/environment_probes.csv": "dc6aa10c088707459b53ddf7cbd32cf862791c6d5fcc02fafce9361d60328899",
+    "data/frozen_policy_episodes.csv": "b60bbde674d067075ca686d9f15b1c9c3d14c656b1586809fc5cc2441fc811f9",
+    "data/G_LOO_vectors.npy": "6293ededa88ec60d4854a8009663d9ac5f218fe154b1f0e524a8bc3e0c193e5b",
+    "data/gradient_components.csv": "403da63e27a314c914234a2d5d9231f7df047c44442847a15a7cdb206eb110a9",
+    "data/gradient_variance.csv": "7be92c77ba1beb35b9d5def7d36a2271146f91244765540b0bbb385ad5948a1f",
+    "data/gradient_vectors.npz": "bada8015a4c34cc5921c1285a758405f5133159e7fe1c33c81f77d1f6fb6cf8d",
+    "data/multi_start_summary.csv": "ba8f00605417563f48338ed925910d5355aeeec396006d4763874973bcdae718",
+    "data/one_step_cuda.csv": "2c9da528d0552c49ce68f525e9e46186a5cab623be4db042a058b1a2932cf414",
+    "data/paths.npz": "0d4d0c1c03d135e011785be18442e25ae8be21f6d8efaedf400e63a68bff40e8",
+    "data/policy_change.json": "9a3e6d0b3ce16b020fd80e9270bbf20095efa6f242541b9c9a874dbd1fdf6f9f",
+    "data/R0_decomposition.csv": "1a0304b501318888a2fb0828f14c5449fc77d3fd82d6ceec4354842bec3d390b",
+    "data/reset_checks.csv": "93cb34c8d3050e1c4920d945c506961b6fc6caf7ceef6d47e64e43bb63e56d5a",
+    "data/reward_rescaling.csv": "376b75f53114451f160ae836ac5b98c364ac5bfb3284185614856124ee1c88e0",
+    "data/reward_rescaling_summary.csv": "ae37ed7a2eaa0ae30195f9c10ae9cfa90b4e6377e138bacc15e4e618ffc82407",
+    "data/run.json": "0baa542d77ec9a3379c36bca17300619bfa1e3b07e60254f1cb6eaac1c894c76",
+    "data/start_geometry.csv": "f9484b573082cd6dcfd9949c0086c349fefd660b53cb5acc3126041b71c7569b",
+    "data/supplemental_provenance.json": "9b074a48014ffa9c448d3117d0600895bd1cec942591772df34dfe626349a822",
+    "data/trajectory_scores.npz": "305f53ab73b939ffdd104edf7eb99b63e3c3d90de2d57ff58e382c86c966c7a5",
+    "data/validation.json": "31d49a651a5d44194a4774ec0915d6e085510ae3cddfb69282ce6a6a2075c6ae",
+    "figures/audit_comparison.png": "519bc13c6e6b32949928cc180c905e1960f14c43f51a5b5cfa391a6cf8e33e25"
+  }
+}

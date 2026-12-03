@@ -1,0 +1,22 @@
+{
+  "model": "v in five fixed values, u=1-2v, pi(v) proportional to exp(theta*v)",
+  "objective_gradient": 0.125,
+  "ordinary_gradient": -0.47703125,
+  "conditional_gradient": 0.125,
+  "conditional_failure_gradient": 0.0,
+  "ordinary_gradient_finite_difference": -0.477031250001314,
+  "before": {
+    "progress": 0.5,
+    "skill": 2.7755575615628914e-17,
+    "failure_rate": 0.31625000000000003,
+    "reward": -1.08125
+  },
+  "after_conditional_step": {
+    "progress": 0.5015624933878965,
+    "skill": -0.003124986775793148,
+    "failure_rate": 0.31775632807596993,
+    "reward": -1.087219146991953
+  },
+  "interpretation": "Correction removes every failure gradient when speed determines skill. It can increase speed while reducing skill and increasing failures. The independent-policy separation is not general.",
+  "source_sha256": "5f8e0fef1116a7a5ee44ead4d7c21dbb20c06e2025eb025b40d7809d66eea1bc"
+}

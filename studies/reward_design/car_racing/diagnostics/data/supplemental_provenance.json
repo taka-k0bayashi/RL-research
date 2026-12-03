@@ -1,0 +1,16 @@
+{
+  "packages": {
+    "gymnasium": "1.2.0",
+    "Box2D": "2.3.10",
+    "torch": "2.14.0+cu130",
+    "numpy": "2.5.3"
+  },
+  "analysis_source_sha256": {
+    "summarize_audit.py": "a3a4ec1cb8acaf4181c17bfbd2f825562fe42dab43897dc2431f83ebbb568c02",
+    "check_policy_sensitivity.py": "2d163c3f5fa18d30d690e732090665c3b66ba2dcd1cd64d2e920fc188ecb9b10"
+  },
+  "gymnasium_physics_source_sha256": {
+    "car_racing.py": "d0d8c61ba32101d480b46c416b6a0854614efd6f7180aba1276ac0ec4e7f3662",
+    "car_dynamics.py": "1d47cc6405871a3ff268b79f0f1b44a2b796873c1a05b8036cd44220cd8de703"
+  }
+}

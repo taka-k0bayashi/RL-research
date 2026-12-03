@@ -1,0 +1,30 @@
+{
+  "verified": [
+    {
+      "seed": 0,
+      "episode_bytes_equal": true,
+      "all_policy_tensors_equal": true
+    },
+    {
+      "seed": 1,
+      "episode_bytes_equal": true,
+      "all_policy_tensors_equal": true
+    },
+    {
+      "seed": 2,
+      "episode_bytes_equal": true,
+      "all_policy_tensors_equal": true
+    },
+    {
+      "seed": 3,
+      "episode_bytes_equal": true,
+      "all_policy_tensors_equal": true
+    },
+    {
+      "seed": 4,
+      "episode_bytes_equal": true,
+      "all_policy_tensors_equal": true
+    }
+  ],
+  "scope": "Historical B versus E, all five seeds; no training"
+}

@@ -1,0 +1,14 @@
+{
+  "initialization_seed": 0,
+  "frozen_checkpoint": "combined/R0/seed-0/final",
+  "observation_source": "initial deterministic policy, original start, 512-step maximum",
+  "observations": 512,
+  "actor_parameter_change_L2": 0.21353760361671448,
+  "gaussian_KL_initial_to_final_mean": 0.010308489203453064,
+  "mean_absolute_action_change": [
+    0.03836816921830177,
+    0.03868929669260979,
+    0.004910069517791271
+  ],
+  "source_sha256": "2d163c3f5fa18d30d690e732090665c3b66ba2dcd1cd64d2e920fc188ecb9b10"
+}

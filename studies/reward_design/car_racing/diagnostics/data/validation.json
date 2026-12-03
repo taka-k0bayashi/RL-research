@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "cohorts": 4,
+  "gradient_episodes": 128,
+  "failure_episodes": 0.0,
+  "reset_invariant_rows": 80,
+  "reward_scale_identity_checked": true,
+  "frozen_source_inputs_unchanged": true
+}

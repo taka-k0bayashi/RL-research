@@ -1,0 +1,41 @@
+{
+  "complete": true,
+  "training": false,
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A2000",
+  "allocated_bytes": 17177600,
+  "elapsed_seconds": 98.42928639985621,
+  "starts": 8,
+  "cohorts": 4,
+  "cohort_size": 32,
+  "environment_rows": 104,
+  "gradient_episodes": 128,
+  "frozen_policy": "combined/R0/seed-0/final",
+  "parameter_order": [
+    "0.weight",
+    "0.bias",
+    "2.weight",
+    "2.bias",
+    "4.weight",
+    "4.bias",
+    "log_std"
+  ],
+  "track_length": 994.0000004165337,
+  "source_sha256": {
+    "studies/reward_design/car_racing/diagnostics/run_audit.py": "4b051016570fd05c322fc5872137b4ed0f5b979dcc48b832865cc1cd0ba24963",
+    "runs/car-racing-remaining/phase2/jobs/A2/A2/seed-0/checkpoint.pt": "ac93d6de9cf3dad954b4de935de8e4a84e9817e55ae2934aa04c7c79d1883863",
+    "runs/car-racing-remaining/phase3/combined/jobs/R0/R0/seed-0/checkpoint.pt": "7622dee92ced1b7ba86f393f876dc5e7c1d7c8bb9e5fc0942d241ed6c992fbf2",
+    "lab/src/rl_lab/envs/car_racing_state.py": "756fb86d88fb4399cac8a2c36978bb04b817cb9fef1180520ae434a2c9a7de57",
+    "lab/src/rl_lab/algorithms/car_racing_ppo.py": "aea7d8c5d48d72a9812188359d95d43741d49f22db135993d6e5ff43a982d4ff",
+    "lab/src/rl_lab/algorithms/car_racing_trajectory.py": "c501713f26bffe03130c764d42fb02aca5e14a05164532fe6717884315f06d78"
+  },
+  "one_step_clone_updates": 4,
+  "torch_version": "2.14.0+cu130",
+  "numpy_version": "2.5.3",
+  "limitations": [
+    "One frozen policy and four small cohorts do not establish a general variance explanation.",
+    "New start resets are diagnostic-only, not integrated into training.",
+    "No optimizer state is reused; one-step reward-gradient clones use equal parameter norms.",
+    "Temporal exploration comparison is one seed per start, not a trained-policy comparison."
+  ]
+}
