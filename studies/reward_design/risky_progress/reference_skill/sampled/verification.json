@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "conditions": 25,
+  "iterations_per_condition": 5000,
+  "budget_iterations": 125000,
+  "total_observations": 32000000,
+  "observations_per_condition": 1280000,
+  "saved_states": 125025,
+  "transitions_replayed": 0,
+  "replay_seed": null,
+  "effective_updates": 121922,
+  "maximum_actual_kl": 0.0009999999999999998
+}

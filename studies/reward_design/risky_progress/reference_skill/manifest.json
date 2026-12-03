@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/conditional_skill.csv.gz": "c4d00a1b4e2ba0d3574dd4c53a5c7d8f04eedaf433d8452c91efc71c73ffd8e1",
+    "data/finite_sample_decision.json": "8a88e0680ac76579337c70e4a816609992911b0ab402dfaa68297cc954ff8c74",
+    "data/learning.csv.gz": "8aafd2da6a10499c63e584dfe7e21bdc5fc4da9ec0c2e0877709637d6af192b8",
+    "data/run.json": "123b794c6c4f06460846148690c35f2979660db1fa077df89c393f407be0cf35",
+    "data/states.npz": "fc2304a047cde28341d98e901df2621c2a6b4ffced862875d94f6b34822773da",
+    "data/summary.csv": "86cd87ec04b9785b4a9ee3b1ffe0ed1618b6870efd2531a234a2bc29a34bbc98",
+    "figures/conditional_skill.png": "54c19cae649b641aedc63378a4ae57a8fdd1e4cfa5b83272cd0b6634714e0a54",
+    "figures/learning.png": "00ad6d9135ebf2c75b86015752109aa3ef0a4a543fcffd039a3f0bfc0b2bdc2f",
+    "data/skill_snapshots.csv": "7aac0aecf6f80d347acada2e5cb6b6714d159bed03dd3eb270d3a6ae768df4d7",
+    "data/skill_acquisition.csv": "96a7c7bf55d44a438c646a61c4940f37b490dcac2a2093b059da16377ac60114",
+    "data/occupancy_audit.json": "89cdc90da94a14e28f366ded902fa47b9f2967b2b6b8e81d41eca6350c11d6a7",
+    "data/analysis.json": "3a896122aea7afc9d6f1412a0288891c8a00e0c2be3cb96580c2d72ecf646375",
+    "figures/speed_comparison.png": "34549681e0e509997314721908467a718b08999dd31f82bce243864bbbef1386",
+    "figures/execution_vs_skill.png": "66fc1eae8a98647886f883ef4dd4cf93a1e129c344e10cb5b7f5454254519316"
+  }
+}

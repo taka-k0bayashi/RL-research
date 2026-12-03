@@ -1,6 +1,10 @@
 # Risky Progress：条件付き補正はどの勾配を除くか
 
-最新の追加比較：[期待値と分布の保護](distribution_protection/README.md)（36条件）と
+最新の追加比較：[実行時の安全性と基準分布での技能](reference_skill/README.md)（正確勾配5条件）と
+[総経験数を揃えた有限標本比較](reference_skill/sampled/README.md)（25条件）。
+速度ごとに異なる制御が必要なv3で、現在の安全な行動選択と、未選択速度の技能を分離しました。
+
+先行する追加比較：[期待値と分布の保護](distribution_protection/README.md)（36条件）と
 [制約付き最適化・回復更新](safety_comparison/README.md)（8条件）。
 非線形の失敗確率と自由な速度分布で条件付き補正とFisher射影を区別し、CPO型更新を安全性の対照に加えました。
 

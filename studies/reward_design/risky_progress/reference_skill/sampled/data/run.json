@@ -1,0 +1,49 @@
+{
+  "config": {
+    "methods": [
+      "V0",
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "updates": 5000,
+    "slot_size": 64,
+    "slots_per_iteration": 4,
+    "observations_per_iteration": 256,
+    "penalty": 5.0,
+    "nominal_rate": 0.1,
+    "delta": 0.05,
+    "kl_ceiling": 0.001,
+    "skill_budget_fraction": 0.5,
+    "success_objective": 0.95,
+    "success_skill_cost": 0.05,
+    "evaluation_tolerance": 1e-10,
+    "exploratory": true,
+    "followup_basis": "V4 improved reference capability, including unchosen speed .75; prespecified exact-stage joint-efficiency gate remained false",
+    "assessment_rule": "fresh 64 observations per candidate, accept <=3 failures; statistical cost check is not a true safety guarantee"
+  },
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 1,
+  "calculation_seconds": 46.92273889994249,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "oracle_only_for_reporting": true,
+  "input_sha256": {
+    "studies/reward_design/risky_progress/reference_skill/sampled/run_experiment.py": "bf2d0c1a56fdcb8ad31f8b7d2362e89c98248c99733cebc68aa8dda331039b5a",
+    "studies/reward_design/risky_progress/reference_skill/sampled/config.toml": "518c6a42bc4d6269ab291ad4af24ce74ebb5c17b9691491086f20b8cd0233ace",
+    "lab/src/rl_lab/algorithms/risky_progress_skill_sampled.py": "5b2ecb9467fcb53ecb57df66554922e2dc9dcf9e7a33fc204b92414d8731598e",
+    "lab/src/rl_lab/algorithms/risky_progress_skill.py": "5e121571f640c52d5f0b60eba2f7daf3aae043815fa71f933affb5fd25594bad",
+    "lab/src/rl_lab/algorithms/risky_progress_distribution.py": "16cbaa74d79ddc38fbb74d5e1219de7dfb5feef2c350188daf54a1641f676831",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  }
+}

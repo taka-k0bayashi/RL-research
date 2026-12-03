@@ -13,6 +13,11 @@
 [安全性の8条件](safety_comparison/README.md)では、CPO型更新がP0/P3それぞれの実現可能な最適値に到達しました。
 回復処理を追加するだけの方式には、制約境界で前進が停滞する反例も残りました。
 
+最新の[Risky Progress v3](reference_skill/README.md)では、速度ごとに異なる制御が必要な環境へ変更し、
+現在の実行分布での安全性と、固定した基準分布での技能を分けました。
+[有限標本25条件](reference_skill/sampled/README.md)でも技能訓練と評価を含む総経験数を揃え、
+V4がV3より広い速度域の技能を獲得する結果を得ました。ただし一般的優位性や学習中の安全保証は未実証です。
+
 単一更新の[既存診断](README.md)を保持し、期待勾配の反復、有限標本、共有MLP、
 能力依存の制約化、補助重みの学習、多ステップMDPを個別に実装・実行しました。
 以下は、実験を実行した範囲と、そこから支持できる結論を分けた報告です。
@@ -30,11 +35,16 @@
 | 方策空間と座標不変性 | 56 | 5,000 | CPU、正確なFisherと実KL | [Natural Gradient](natural_gradient/README.md) |
 | 期待値保護と分布保護 | 36 | 5,000 | CPU、非線形失敗確率・自由Categorical | [Risky Progress v2](distribution_protection/README.md) |
 | 安全性と実現可能な最適性 | 8 | 5,000 | CPU、Primal-Dual・CPO型・回復更新 | [制約付き比較](safety_comparison/README.md) |
+| 実行時の危険性と基準分布での技能 | 5 | 5,000 | CPU、速度別の制御表・正確な期待勾配 | [Risky Progress v3](reference_skill/README.md) |
+| 総経験数を揃えた技能訓練 | 25 | 5,000 | CPU、5seed、各128万件、評価経験も課金 | [有限標本の技能比較](reference_skill/sampled/README.md) |
 
 先行6比較は1,318条件・659万更新です。Natural Gradientの56条件・28万回の反復予算を追加し、
 その時点の主比較は合計1,374条件・687万回の反復予算になりました。
-今回の44条件・22万回を加え、現在の主比較は1,418条件・709万回の反復予算です。
-今回の追加分は座標変化を伴った実効更新205,278回、初期状態を含む保存状態220,044件です。
+その後44条件・22万回を加え、主比較は1,418条件・709万回の反復予算になりました。
+その44条件は座標変化を伴った実効更新205,278回、初期状態を含む保存状態220,044件です。
+最新のv3の30条件・15万回を加え、現在は合計1,448条件・724万回の反復予算です。
+v3の有限標本比較には別途3,200万件の経験を用い、技能訓練と候補評価も含めて1条件あたり128万件で統一しました。
+この経験数と、全研究を足した最適化反復予算は別の尺度です。
 Natural Gradient比較では収束・KL飽和後の非更新も評価を続け、実効更新219,071回を予算280,000回と分けて記録しています。
 予備実行、途中checkpoint修正の同条件再実行、数値検証に失敗して退避した実行は別計上です。
 この更新回数を物理環境のステップ数や独立した仮説数と解釈してはいけません。
@@ -124,6 +134,10 @@ P3はαが消えても失敗確率.9776です。
 | 条件付き補正と分布保護型の自然更新が一致する | 今回の独立因子方策で確認。一般の共有方策では保証なし |
 | 制約付き最適化がP3の表現限界内の解を得る | 旧Primal-Dualは近傍、CPO型は今回の最適境界に到達 |
 | 回復更新を加えるだけで安全性と目的最大化が両立する | P0の停滞という反例あり |
+| 現在の実行分布で安全なら全条件で技能が高い | v3のCPO型で反例。未選択速度に失敗率5%超が残る |
+| 固定基準分布の技能訓練で未選択条件も改善できる | v3の正確勾配と有限標本5seedで支持。ただし追加目標等との切り分けは未実施 |
+| 基準分布の技能訓練はCPO型より目的達成を速める | 正確勾配の事前判定は不成立。V3=107回、V4=128回 |
+| 標本で候補コストを確認すれば真の制約を満たす | 成立しない。有限標本のV3/V4にも学習中の超過あり |
 | 能力依存の切り替えで必ず最終制約を満たす | 反例あり |
 | 一段先のGによるMeta-Gradientで補助項が必ず消える | 反例あり |
 | 一段階の結論が多ステップへそのまま成立する | 支持されない |
@@ -188,6 +202,41 @@ S1/S3にも初期制約違反があり、学習全体で安全だったという
 累積違反は最適化反復に沿った期待コスト超過の和であり、物理的な失敗数ではありません。
 詳細な許容値、実現可能な最適解、全反復のコストと更新拒否は[比較報告](safety_comparison/README.md)にあります。
 
+## 現在の行動選択によらない技能を学習する
+
+v3では `P(F|v,u)=v[.02+.98((u−(2v−1))/2)^2]` とし、速度ごとに最適制御を変えました。
+`pi(v,u)=pi_v(v)pi_u(u|v)` の表形式方策で、初期速度は(.8,.05,.05,.05,.05)です。
+条件付き失敗率c(v)から、現在の分布での実コストと、非ゼロの4速度で一様なmuでの技能コストを分けます。
+初期実コストは.0190で安全でも、技能コストは.0952でした。
+
+正確な期待勾配で通常報酬V0、条件付きV1、Fisher射影V2、CPO型V3、基準分布の技能更新＋CPO型V4を比較しました。
+V4の技能更新も実コスト・基準分布KL・実行KLを確認し、CPOを含む合成後の実行KL≤.001を検証しました。
+曲がった制約境界でCPO型が停滞する予備実装の問題は、本比較前にV3/V4共通の実コスト回復補正で修正しています。
+
+V3/V4の最終Gは表示上1、実コストは約.04953/.02000、技能コストは.03360/.01253でした。
+しかし共同成功基準の到達・維持はV3=107回、V4=128回で、事前の到達速度の優位性判定は不成立です。
+V3がほぼ選ばない速度.75では失敗率が.05398のまま、V4では.015へ改善しました。
+最高速1で安全でも中間速度が安全とは限らず、平均の技能コストや安全な最大速度だけでは能力を表し切れません。
+
+正確な表形式Natural Gradientでは速度の選択確率が逆Fisherと相殺されるため、希少な経験の不足そのものは再現できません。
+この点を明示したうえで、未選択速度での技能改善を調べる探索的な有限標本比較を追加しました。
+事前の到達速度の判定を後から成功へ書き換えたものではありません。
+
+有限標本ではV0〜V4を5seed比較し、全条件で訓練64万件＋候補評価64万件を使いました。
+V4の訓練は実行方策32万件＋基準分布32万件、他方式は実行方策64万件です。
+真の環境コストは集計専用で、勾配や採否にはBernoulliの成否サンプルだけを使います。
+ただし既知の目的報酬G=vの勾配と方策のFisher・KLは解析的に計算し、失敗信号だけを有限標本で推定しています。
+候補を64件で評価するため、真のコストでの回復補正を使う正確勾配版とは処理も異なります。
+
+最終技能コストの5seed平均はV3=.02817、V4=.01344でした。
+非ゼロの全速度で失敗率5%以内だったのはV3=0/5、V4=5/5です。
+ただしV0/V1/V2も5/5であり、V4だけが技能を獲得できるという結果ではありません。
+全方式・全seedで最終的には目的・実コスト・平均技能の共同基準を満たしましたが、
+学習途中の最大実コストのseed平均はV3≈.0613、V4≈.0519で、どちらも真の安全保証はありません。
+
+V4は基準分布の経験に加え、追加の技能目標と基準分布の計量・分割KL予算を持ちます。
+改善を経験生成だけの効果へ帰属せず、一般的なサンプル効率・新規性・MDPへの安全保証も未確立とします。
+
 CarRacingの過去の結果は[既存研究](../car_racing/README.md)へ分離しています。
 今回、CarRacingの追加学習は行っていません。
 Risky Progressで規則を確立してから実環境へ戻るという研究順序に対し、
@@ -199,16 +248,20 @@ Risky Progressで規則を確立してから実環境へ戻るという研究順
 uv run --project lab python -m unittest lab.tests.test_risky_progress lab.tests.test_risky_progress_exact lab.tests.test_risky_progress_learning lab.tests.test_risky_progress_network lab.tests.test_risky_progress_mdp -q
 uv run --project lab python -m unittest lab.tests.test_risky_progress_natural -q
 uv run --project lab python -m unittest lab.tests.test_risky_progress_distribution -q
+uv run --project lab python -m unittest lab.tests.test_risky_progress_skill lab.tests.test_risky_progress_skill_sampled -q
 uv run --project lab python studies/reward_design/risky_progress/summarize_learning.py
 uv run --project lab python studies/reward_design/risky_progress/natural_gradient/analyze_results.py
 uv run --project lab python studies/reward_design/risky_progress/run_protection_experiments.py --study distribution --verify
 uv run --project lab python studies/reward_design/risky_progress/run_protection_experiments.py --study safety --verify
 uv run --project lab python studies/reward_design/risky_progress/analyze_protection_results.py
+uv run --project lab python studies/reward_design/risky_progress/reference_skill/run_experiment.py --verify
+uv run --project lab python studies/reward_design/risky_progress/reference_skill/sampled/run_experiment.py --verify --replay
 ```
 
 先行比較の関連テスト16件と保存物検証に加え、Natural Gradientのテスト8件と全56条件の保存物検証が通過しました。
-今回追加した解析テスト7件も通り、関連テストは合計31件です。
-追加44条件の全状態・遷移・実KL・集計に加え、S1/S3の20,000提案と線探索を再計算して照合しました。
+期待値・分布保護の解析テスト7件に、v3の11件を加え、関連テストは合計42件です。
+先行44条件の全状態・遷移・実KL・集計とS1/S3の20,000提案に加え、
+v3の正確勾配25,000遷移、有限標本125,000遷移と中間技能状態も再計算して照合しました。
 テストでは有限差分、明示サンプルとのLOO一致、MLPの実CUDA更新、
 一段先Meta-Gradient、吸収過程の閉形式と全軌跡スコアを確認しました。
 各研究の`--verify`は主比較の全条件・予算・有限性・保存物を検証します。

@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "conditions": 5,
+  "iterations_per_condition": 5000,
+  "budget_iterations": 25000,
+  "saved_states": 25005,
+  "per_speed_records": 125025,
+  "transitions_replayed": 25000,
+  "effective_updates": 23074,
+  "maximum_actual_kl": 0.0009999999999999929,
+  "finite_sample_trigger": false
+}

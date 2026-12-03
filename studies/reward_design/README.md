@@ -9,3 +9,5 @@
 - [Risky Progress：Natural GradientとFisher射影による方策空間での比較](risky_progress/natural_gradient/README.md)
 - [Risky Progress v2：期待値の保護と分布の保護](risky_progress/distribution_protection/README.md)
 - [Risky Progress：制約付き最適化と回復更新](risky_progress/safety_comparison/README.md)
+- [Risky Progress v3：実行時の安全性と基準分布での技能](risky_progress/reference_skill/README.md)
+- [Risky Progress v3：総経験数を揃えた有限標本の技能比較](risky_progress/reference_skill/sampled/README.md)

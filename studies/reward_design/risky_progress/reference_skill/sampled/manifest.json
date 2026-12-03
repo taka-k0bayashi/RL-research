@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/aggregate.csv": "aa244f0284fbe2ce9aa1df19c7c63e181ddad6f2481a3d5ced85b9bb8f31e544",
+    "data/learning.csv.gz": "14745c5fa9a1ff3cc59985df0660bcc7c45919ecd3f8e9a90b7559229d727a9b",
+    "data/run.json": "0058a251532c109a06b89a4c0f687a9b15c517b4e7f1038136794ed400138141",
+    "data/states.npz": "81eef677362fdfaf3e94a940fc8b6734c0257a4a7a8279c4ae4deba62f01a840",
+    "data/summary.csv": "8e941753366f5f22e01cb62fdb9d23d1bff656400803a8340462812405bb94e6",
+    "figures/conditional_skill.png": "d55593d158447fd767f2c81a9d3ea9eaeaaffd1d710eb33009130fa09187a86b",
+    "figures/learning.png": "7dcb6b7ba5938c64006ddb61a63aed6b73f42fcd8fc912fba517f27c54e4067e",
+    "data/final_skill.csv": "7543d6ff4a78853749721e8872223ee0c3f9e8c7b415a96d6d2024705db97356",
+    "data/replay_checks.json": "fafb28db9d2805763d531598e90527d3a5cb9fc98121b77f689e2a4a3582787d",
+    "data/analysis.json": "02588ecad53dc061419be859d8047dc4760450737f64e001ad2df7de85eabe93",
+    "figures/final_skill.png": "92e064fe872874772c0b8f8ab6cfb17f4050bc10b536b043fb4c0c0f8b94f7bf"
+  }
+}

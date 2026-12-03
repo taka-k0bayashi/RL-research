@@ -1,0 +1,72 @@
+{
+  "config": {
+    "methods": [
+      "V0",
+      "V1",
+      "V2",
+      "V3",
+      "V4"
+    ],
+    "updates": 5000,
+    "initial_velocity": [
+      0.8,
+      0.05,
+      0.05,
+      0.05,
+      0.05
+    ],
+    "initial_control": [
+      0.01,
+      0.04,
+      0.9,
+      0.04,
+      0.01
+    ],
+    "reference_distribution": [
+      0.0,
+      0.25,
+      0.25,
+      0.25,
+      0.25
+    ],
+    "penalty": 5.0,
+    "nominal_rate": 0.1,
+    "delta": 0.05,
+    "kl_ceiling": 0.001,
+    "skill_budget_fraction": 0.5,
+    "success_objective": 0.95,
+    "success_skill_cost": 0.05,
+    "evaluation_tolerance": 1e-10,
+    "finite_sample_trigger": "V4 maintains joint success sooner than V3 and cumulative actual violation does not increase beyond evaluation tolerance"
+  },
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 1,
+  "calculation_seconds": 10.527484899852425,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "exact_oracle": true,
+  "expected_cost_evaluations_not_sampled_experience": true,
+  "fisher_regularization": null,
+  "metric_names": [
+    "actual_kl",
+    "skill_execution_kl",
+    "skill_reference_kl",
+    "cpo_local_kl",
+    "skill_accepted",
+    "skill_rate",
+    "cpo_accepted",
+    "recovery",
+    "backtracks",
+    "update_scale",
+    "cost_restorations"
+  ],
+  "input_sha256": {
+    "studies/reward_design/risky_progress/reference_skill/run_experiment.py": "7829592682bf70c15be180e5657b9a44d35454844b9a6a7620e03512c372b2f2",
+    "studies/reward_design/risky_progress/reference_skill/config.toml": "2549d66f2f4d25ca63837644d042fd9a010677115b3d6a9b5d3906b7cbac55d2",
+    "lab/src/rl_lab/algorithms/risky_progress_skill.py": "5e121571f640c52d5f0b60eba2f7daf3aae043815fa71f933affb5fd25594bad",
+    "lab/src/rl_lab/algorithms/risky_progress_distribution.py": "16cbaa74d79ddc38fbb74d5e1219de7dfb5feef2c350188daf54a1641f676831",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  }
+}

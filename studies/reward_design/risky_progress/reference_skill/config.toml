@@ -1,0 +1,14 @@
+methods = ["V0", "V1", "V2", "V3", "V4"]
+updates = 5000
+initial_velocity = [0.8, 0.05, 0.05, 0.05, 0.05]
+initial_control = [0.01, 0.04, 0.90, 0.04, 0.01]
+reference_distribution = [0.0, 0.25, 0.25, 0.25, 0.25]
+penalty = 5.0
+nominal_rate = 0.1
+delta = 0.05
+kl_ceiling = 0.001
+skill_budget_fraction = 0.5
+success_objective = 0.95
+success_skill_cost = 0.05
+evaluation_tolerance = 0.0000000001
+finite_sample_trigger = "V4 maintains joint success sooner than V3 and cumulative actual violation does not increase beyond evaluation tolerance"

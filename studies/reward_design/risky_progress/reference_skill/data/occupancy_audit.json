@@ -1,0 +1,8 @@
+{
+  "initial_actual_cost": 0.0190375,
+  "near_stopped_actual_cost": 3.807500000000001e-05,
+  "initial_skill_cost": 0.09518749999999998,
+  "near_stopped_skill_cost": 0.09518749999999998,
+  "maximum_control_natural_direction_difference": 0.0,
+  "interpretation": "An exact tabular natural direction is not a simulation of missing rare-speed samples."
+}

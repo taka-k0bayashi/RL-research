@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "conditions": 5,
+  "iterations_per_condition": 5000,
+  "budget_iterations": 25000,
+  "saved_states": 25005,
+  "per_speed_records": 125025,
+  "transitions_replayed": 25000,
+  "effective_updates": 23074,
+  "maximum_actual_kl": 0.0009999999999999929,
+  "finite_sample_trigger": false,
+  "skill_cost_infimum": 0.0125,
+  "cpo_nonlinear_restorations": {
+    "V0": 0,
+    "V1": 0,
+    "V2": 0,
+    "V3": 15,
+    "V4": 0
+  },
+  "actual_cost_safeguards_verified": true,
+  "composite_kl_verified": true,
+  "analysis_source_sha256": "a37680de1743d17e75d55a61007c68571bcc170f798b30c3b408f9c15f6db79f",
+  "failed_prototype_excluded": true,
+  "prototype_issue": "Unrestored straight CPO tangent stalled at G=.3177 on curved actual-cost boundary; same restoration applied to V3/V4 before primary run.",
+  "limits": [
+    "Exact expectations evaluate all actions; natural Fisher cancels rare-speed occupancy factors.",
+    "V4 has an extra control-training objective and a reference Fisher/KL budget: no pure data-coverage attribution.",
+    "Common KL ceiling does not mean equal realized or cumulative KL.",
+    "A maximum safe speed does not imply all lower speeds are safe or statistically certified.",
+    "No sampled finite-experience advantage, general-MDP safety or novelty has been established."
+  ]
+}

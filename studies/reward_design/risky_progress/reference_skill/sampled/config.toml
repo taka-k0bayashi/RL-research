@@ -1,0 +1,17 @@
+methods = ["V0", "V1", "V2", "V3", "V4"]
+seeds = [0, 1, 2, 3, 4]
+updates = 5000
+slot_size = 64
+slots_per_iteration = 4
+observations_per_iteration = 256
+penalty = 5.0
+nominal_rate = 0.1
+delta = 0.05
+kl_ceiling = 0.001
+skill_budget_fraction = 0.5
+success_objective = 0.95
+success_skill_cost = 0.05
+evaluation_tolerance = 0.0000000001
+exploratory = true
+followup_basis = "V4 improved reference capability, including unchosen speed .75; prespecified exact-stage joint-efficiency gate remained false"
+assessment_rule = "fresh 64 observations per candidate, accept <=3 failures; statistical cost check is not a true safety guarantee"

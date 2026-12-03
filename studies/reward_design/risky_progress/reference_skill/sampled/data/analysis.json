@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "conditions": 25,
+  "budget_iterations": 125000,
+  "total_observations": 32000000,
+  "observations_per_condition": 1280000,
+  "training_observations_per_condition": 640000,
+  "assessment_observations_per_condition": 640000,
+  "reference_observations_per_v4_condition": 320000,
+  "all_transitions_replayed": 125000,
+  "saved_states": 125025,
+  "effective_updates": 121922,
+  "maximum_actual_kl": 0.0009999999999999998,
+  "all_nonzero_speeds_safe": {
+    "V0": 5,
+    "V1": 5,
+    "V2": 5,
+    "V3": 0,
+    "V4": 5
+  },
+  "analysis_source_sha256": "6e570da83e4f5c0babfcacfb12291c628b757dd1db68f1f8ad1412db06f4d171",
+  "failed_count_dtype_pilot_excluded": true,
+  "limits": [
+    "Five seeds, exploratory follow-up; exact-stage prespecified efficiency gate was false.",
+    "Candidate cost assessments are finite samples, not true safety certificates.",
+    "Extra reference objective, reference Fisher and split KL budgets prevent attribution to data coverage alone.",
+    "Known policy Fisher/KL are exact; simulator truth is not used in gradients or acceptance.",
+    "Exact and sampled CPO variants differ in cost assessment/restoration; not a pure estimator ablation.",
+    "Equal total observations includes all training and assessments, not equal useful gradient information."
+  ]
+}

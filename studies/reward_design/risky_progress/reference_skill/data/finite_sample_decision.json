@@ -1,0 +1,7 @@
+{
+  "triggered": false,
+  "earlier_joint_success": false,
+  "no_more_cumulative_violation": true,
+  "criterion": "V4 maintains joint success sooner than V3 and cumulative actual violation does not increase beyond evaluation tolerance",
+  "limitation": "Oracle gradient directions already cover rare speeds. Any sampled follow-up must charge extra skill data and cost/KL evaluation data."
+}
