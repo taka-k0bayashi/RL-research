@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/final_state.npz": "c25dc5100ad8ddbc60c6f28f25bb7bcb9bca54d9129e1f02f0c545bc2c0b635c",
+    "data/learning.csv.gz": "99d632f4f10b5bc39ecfec7f0c9073af311145ed51de3940ba5ec072f15f4ecc",
+    "data/run.json": "553cbea638dbe649b6815162402b918cbf11012f22b2077d05ab20f24ec48f6d",
+    "data/summary.csv": "1a02c916fc3a941018e5a8741f3266399dddef395693b4251e2142160fa62f6d",
+    "figures/learning.png": "98e99576638ca6d07e9c883a158f260cf20acb25af404966e7ca3f8788f96990"
+  }
+}

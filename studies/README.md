@@ -7,6 +7,8 @@
 | --- | --- |
 | 報酬設計 | [CarRacing：報酬設計と条件付き相対評価の研究報告](reward_design/car_racing/README.md)（2026-12-03、初期方策との追加比較を含む） |
 | 勾配の直接検証 | [Risky Progress：条件付き補正の作用と既存ログの再診断](reward_design/risky_progress/README.md) |
+| 勾配干渉と学習経路 | [Risky Progress：結合方策の長期学習と勾配干渉](reward_design/risky_progress/exact_learning/README.md) |
+| 学習規則と報酬の移行 | [Risky Progress：有限標本・共有MLP・制約化・補助減衰・多ステップの統合報告](reward_design/risky_progress/LEARNING_RESULTS.md) |
 | 標準手法の再現 | [baselines](baselines/README.md) |
 | 論文の再現 | [papers](papers/README.md) |
 

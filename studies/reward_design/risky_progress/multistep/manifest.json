@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/learning.csv.gz": "00d858f775623df2b87f33e4b8aca28b94152bf4500b86c1a347d9f7808d7c4b",
+    "data/run.json": "bfe2d86f0d6cab2874f7bdcd0d1df4e39f55b06dbf29abebbadf002478d2ed26",
+    "data/summary.csv": "bad62821d878f6f2969a823cd93ecf84cb8dc724150538e0387ed6644e3da74d",
+    "figures/learning.png": "52e62b99041c6e977a91394f908a2c672f02d5985779791bd5d672293434bca7"
+  }
+}

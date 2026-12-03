@@ -1,0 +1,18 @@
+{
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 1,
+  "elapsed_seconds": 6.162386700045317,
+  "horizon": 4,
+  "updates": 5000,
+  "learning_rate": 0.1,
+  "penalty": 5.0,
+  "success_objective": 0.95,
+  "success_failure": 0.1,
+  "conditioning": "realized cumulative progress after absorption; not a pre-action baseline",
+  "exact_method": "Dynamic program over alive/dead, cumulative progress, probability-weighted trajectory score",
+  "input_sha256": {
+    "studies\\reward_design\\risky_progress\\multistep\\run_experiment.py": "4fe031862a8e9cc3e543fe8bab8b2bcf858bcd8ed19e831d9054b4c71b3b2054",
+    "lab\\src\\rl_lab\\envs\\risky_progress_mdp.py": "5a5ef45ea1470ed9e1ca60fadcabb2765b4ea6a5d982c2f30fc34c9d13d4832c",
+    "lab\\src\\rl_lab\\algorithms\\risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9"
+  }
+}

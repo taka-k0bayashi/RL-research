@@ -1,0 +1,6 @@
+{
+  "step": 5000,
+  "target": 5000,
+  "device": "cuda:0",
+  "elapsed_seconds": 86.17026349995285
+}

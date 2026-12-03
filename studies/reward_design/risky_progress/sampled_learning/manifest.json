@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/aggregate.csv": "eb8c96c1a92e4f18390a471612e3cd173e8938259ea3574a1dea3de9398f50c6",
+    "data/de_comparison.csv": "b9f2b2dee608cdb115602a65eedef2402809c8e32ebf5299bd8c151988060b04",
+    "data/learning.csv.gz": "87f5f120d795e76468fb1091b1ccf45c18e486b227c2444946418ebfd0c800be",
+    "data/reexecution.json": "2db53098e1bae2694e657601f9ecff74c4ede0a2a2ad10efbced36cc40de3570",
+    "data/run.json": "c9db13f818eaf4c2f5596b6097e04db9bdf05932431af5c7c8a447f07944931e",
+    "data/summary.csv": "f7b32a2988126a3ec680cd406e57bf660a0071f0c5c55d1098cac750a2049793",
+    "data/validation.json": "0aa29019d4355d600497384fc7cfddd6b9c7e28f84531aba35e8186f98dddafd",
+    "figures/failure_rate.png": "ee98fb38c07f38dd94443639ac660511dc2e9a257b15ce0bc23f9fbc54688c8c",
+    "figures/objective.png": "d57c80af89dcd7b6bd60007b93730cf2c7c6c36958b1041da78ca68711921a89",
+    "figures/skill.png": "6e598426b8dd8d896bc0cb35bca0f9854e5de23828eefc08c60b0dc3768d83f4"
+  }
+}

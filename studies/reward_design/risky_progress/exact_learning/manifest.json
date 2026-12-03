@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/learning.csv.gz": "afee3684c1bf5007baa8a211ab4b4d12efa685a4d0b6ad59ebd1276e3bf231d5",
+    "data/run.json": "1940cb007990703c39751e01d54adb83ac12f8ad67f26cfd5866bc0ed25f46e1",
+    "data/summary.csv": "ddabbb9dda5c0e8f70a55812c637ecd089e2a8c0b2bae628a5d17bfa8ed2a0b3",
+    "data/validation.json": "325da207c4546580c47d15232774d8264814ebdbd72576301a4c0d8fc6fe5d1a",
+    "figures/learning_curves.png": "3984a241ec4c2f1de71009451ca40b9998a38cb62e75b5a987b6eee8cd27a08f"
+  }
+}

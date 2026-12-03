@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "conditions": 1200,
+  "updates_per_condition": 5000,
+  "total_updates": 6000000,
+  "seeds": 20,
+  "batches": [
+    32,
+    128,
+    512
+  ],
+  "sampled_episodes": 1344000000,
+  "curve_rows": 121200
+}

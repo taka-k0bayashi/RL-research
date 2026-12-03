@@ -1,0 +1,57 @@
+{
+  "device": "CPU / NumPy",
+  "parallelism": 1,
+  "optimizer": "SGD ascent",
+  "exact_enumeration_outcomes": 50,
+  "random_sampling": false,
+  "config": {
+    "updates": 5000,
+    "learning_rate": 0.1,
+    "penalty": 5.0,
+    "initial_a": 0.0,
+    "initial_b": 0.0,
+    "success_objective": 0.95,
+    "success_failure": 0.05,
+    "methods": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "policies": [
+      {
+        "name": "P0",
+        "coupling": 0.0,
+        "freeze_b": false
+      },
+      {
+        "name": "P1",
+        "coupling": 1.0,
+        "freeze_b": false
+      },
+      {
+        "name": "P2",
+        "coupling": 3.0,
+        "freeze_b": false
+      },
+      {
+        "name": "P3",
+        "coupling": 3.0,
+        "freeze_b": true
+      }
+    ]
+  },
+  "actual_updates": 5000,
+  "calculation_seconds": 20.43796239979565,
+  "elapsed_seconds": 29.307461599819362,
+  "python": "3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "input_sha256": {
+    "studies\\reward_design\\risky_progress\\exact_learning\\run_experiment.py": "f23dd5f27ec805ee65629127e938f858a8ad4604937be2bfa7a7ee0f861671b0",
+    "studies\\reward_design\\risky_progress\\exact_learning\\config.toml": "034d93dab144f0596eb87f2c6f2d81c55cc60853afc992152b8ebeeabb59ee60",
+    "lab\\src\\rl_lab\\algorithms\\risky_progress_exact.py": "27b882b31ac089e47a10a4c0010095071349141c27dc89f219a2e99913280599",
+    "lab\\src\\rl_lab\\envs\\risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  }
+}

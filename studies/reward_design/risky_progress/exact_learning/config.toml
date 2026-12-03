@@ -1,0 +1,28 @@
+updates = 5000
+learning_rate = 0.1
+penalty = 5.0
+initial_a = 0.0
+initial_b = 0.0
+success_objective = 0.95
+success_failure = 0.05
+methods = ["A", "B", "C", "D", "E"]
+
+[[policies]]
+name = "P0"
+coupling = 0.0
+freeze_b = false
+
+[[policies]]
+name = "P1"
+coupling = 1.0
+freeze_b = false
+
+[[policies]]
+name = "P2"
+coupling = 3.0
+freeze_b = false
+
+[[policies]]
+name = "P3"
+coupling = 3.0
+freeze_b = true

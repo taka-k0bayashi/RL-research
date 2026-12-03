@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "conditions": 20,
+  "updates_per_condition": 5000,
+  "total_updates": 100000,
+  "logged_states": 100020,
+  "max_de_direction_difference": 5.661048867003676e-16,
+  "max_de_trajectory_difference": 5.684341886080802e-14,
+  "all_finite": true,
+  "state_transitions_verified": true,
+  "summaries_verified": true
+}

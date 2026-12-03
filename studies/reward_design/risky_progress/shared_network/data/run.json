@@ -1,0 +1,21 @@
+{
+  "device": "cuda:0",
+  "gpu": "NVIDIA RTX A2000",
+  "allocated_bytes": 17673216,
+  "parallel_policies": 50,
+  "elapsed_seconds": 86.68676490010694,
+  "updates": 5000,
+  "seeds": 5,
+  "batch": 128,
+  "learning_rate": 0.1,
+  "penalty": 5.0,
+  "coupling": 3.0,
+  "architecture": "constant1 -> shared Tanh16 -> shared Tanh16 -> linear2; initial outputs centered at zero",
+  "projection": "Full trainable parameter space; no clipping/entropy/normalization",
+  "checkpoint": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\risky-network-shared_network\\step5000.pt",
+  "checkpoint_sha256": "0e3337822ad6300520c1579be967b1b1ff323e9674d5be5842af3cb0308be39a",
+  "input_sha256": {
+    "studies\\reward_design\\risky_progress\\shared_network\\run_experiment.py": "64a7f5f3f1421812f0cca3003af7f28f45474d8fbc5c422c0fba47bc1a03a9c7",
+    "lab\\src\\rl_lab\\algorithms\\risky_progress_network.py": "80b3d03bb8969887e8f2b00078fd1fabe257e5ed83b2124c82883e0480a23a4b"
+  }
+}

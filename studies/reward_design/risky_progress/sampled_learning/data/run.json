@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "conditions": 1200,
+  "updates_per_condition": 5000,
+  "total_updates": 6000000,
+  "seeds": 20,
+  "batches": [
+    32,
+    128,
+    512
+  ],
+  "sampled_episodes": 1344000000,
+  "curve_rows": 121200,
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 1,
+  "elapsed_seconds": 51.96166789997369,
+  "learning_rate": 0.1,
+  "penalty": 5.0,
+  "stride": 50,
+  "sampling": "Independent iid batches via exact multinomial counts, separate RNG seeds; no standardization",
+  "input_sha256": {
+    "studies\\reward_design\\risky_progress\\sampled_learning\\run_experiment.py": "7a8c2bf5914338544e5c8e25bab7579982aa3d4a0df01dc88bb8ca83478b17db",
+    "lab\\src\\rl_lab\\algorithms\\risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab\\src\\rl_lab\\envs\\risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  }
+}

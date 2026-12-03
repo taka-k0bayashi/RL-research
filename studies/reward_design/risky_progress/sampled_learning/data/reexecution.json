@@ -1,0 +1,6 @@
+{
+  "first_execution_archive": "runs/risky-sampled-checkpoint-label-first-run",
+  "reason": "Correct intermediate checkpoint labels and verify against recorded states",
+  "identical_summary": true,
+  "identical_decompressed_learning": true
+}
