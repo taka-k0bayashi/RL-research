@@ -1,0 +1,9 @@
+policy_type,method,feasibility_tolerance,final_feasible,first_feasible,first_near_optimum,maintained_near_optimum,objective_gap,raw_final_violation
+P0,S0,1e-10,True,579,,,0.031775166170541325,0.0
+P0,S1,1e-10,True,25,147,147,0.0,0.0
+P0,S2,1e-10,True,454,,,0.024208788732785536,0.0
+P0,S3,1e-10,True,23,,,0.7954869463742839,1.0000056338554941e-12
+P3,S0,1e-10,True,71,71,4732,0.0011929672712430728,0.0
+P3,S1,1e-10,True,63,63,63,0.0,0.0
+P3,S2,1e-10,False,,,,-0.6435239706046452,0.9280725100205993
+P3,S3,1e-10,True,62,62,1973,-1.5905610162292305e-12,1.0000056338554941e-12

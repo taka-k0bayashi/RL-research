@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/analysis.json": "9f44d49bf21cfe1888ed40263ed0952e79d333f6863043cfc18568757e396911",
+    "data/feasible_optima.json": "454c5340a6fb1119c58de495b084aed4567e3e11858986523d4783f97d853556",
+    "data/historical_controls.csv": "2ae9eee37763dcebae5c95dd0f7f2b70005e964792ee285ccad5c7540f551222",
+    "data/learning.csv.gz": "08b573701db38ae57d88db862968124f1caedc1b546b5ce1cdae8504808c4463",
+    "data/run.json": "99af3fb7412656724667d18e663a56e243b587aa0de98710c8f0e385e0a6b3d1",
+    "data/safety_evaluation.csv": "b966865feae4e23bd7efa29804a51d310a6a9baedaf45789d04442daae915149",
+    "data/states.npz": "132c7c1e3afd676228e903fa46abbdc638155ec3a509cda9978e66c85cce3053",
+    "data/summary.csv": "af64b5e2160c8286508ef8d320b96bbd66eec00556869d7e5f0cb605f6dbd783",
+    "figures/learning.png": "96e7ead37fc4d51ef3e749322a47474f450389f3f5325095e7f3a0e3606ad688",
+    "figures/violations.png": "7a71e659c439cecd6583832abe34f70ab870142dc5443db9c4c8a941ea778954"
+  }
+}

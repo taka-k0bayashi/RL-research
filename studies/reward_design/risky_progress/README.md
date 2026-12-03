@@ -1,6 +1,10 @@
 # Risky Progress：条件付き補正はどの勾配を除くか
 
-最新の追加比較：[Natural Gradientで方策のパラメータ化を切り分ける](natural_gradient/README.md)。
+最新の追加比較：[期待値と分布の保護](distribution_protection/README.md)（36条件）と
+[制約付き最適化・回復更新](safety_comparison/README.md)（8条件）。
+非線形の失敗確率と自由な速度分布で条件付き補正とFisher射影を区別し、CPO型更新を安全性の対照に加えました。
+
+先行する追加比較：[Natural Gradientで方策のパラメータ化を切り分ける](natural_gradient/README.md)。
 正確なFisherによる56条件で、座標不変性・実KLを揃えた学習経路・P3の実行可能な最適解を検証しました。
 
 反復学習の結果は[統合報告：前進の保護・勾配干渉・報酬の移行](LEARNING_RESULTS.md)にまとめました。

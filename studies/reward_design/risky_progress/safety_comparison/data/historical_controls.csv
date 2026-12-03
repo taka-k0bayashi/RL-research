@@ -1,0 +1,5 @@
+policy_type,method,objective_difference,failure_difference
+P0,S0,0.0,0.0
+P0,S2,0.0,0.0
+P3,S0,0.0,0.0
+P3,S2,0.0,0.0

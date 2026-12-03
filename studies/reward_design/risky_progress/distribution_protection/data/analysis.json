@@ -1,0 +1,17 @@
+{
+  "conditions": 36,
+  "budget_iterations": 180000,
+  "states": 180036,
+  "effective_updates": 180000,
+  "maximum_actual_kl": 9.999999999999288e-06,
+  "maximum_conditional_exclusion_velocity_kl": 0.0,
+  "all_comparison_claims_verified": true,
+  "limits": [
+    "Independent product policy only; N2=N4=N5 here.",
+    "N3 protects the local expectation; a finite step need not preserve it exactly.",
+    "KL is a common ceiling, not equal realized or cumulative KL.",
+    "Full update changes velocity through objective; protection concerns exclusion only.",
+    "Reported endpoint G=1 can be floating point rounding, not finite-parameter determinism."
+  ],
+  "analysis_source_sha256": "4ebf2155978545979a24cfb4cb03aa3988a809e581c67595cc61545615210cef"
+}

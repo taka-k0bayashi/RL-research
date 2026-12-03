@@ -7,3 +7,5 @@
 - [Risky Progress：結合方策の長期学習と勾配干渉](risky_progress/exact_learning/README.md)
 - [Risky Progress：反復学習・制約化・補助減衰・多ステップの統合報告](risky_progress/LEARNING_RESULTS.md)
 - [Risky Progress：Natural GradientとFisher射影による方策空間での比較](risky_progress/natural_gradient/README.md)
+- [Risky Progress v2：期待値の保護と分布の保護](risky_progress/distribution_protection/README.md)
+- [Risky Progress：制約付き最適化と回復更新](risky_progress/safety_comparison/README.md)

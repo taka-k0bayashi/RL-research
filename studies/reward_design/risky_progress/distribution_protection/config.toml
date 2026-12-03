@@ -1,0 +1,14 @@
+study = "distribution"
+updates = 5000
+methods = ["N0", "N1", "N2", "N3", "N4", "N5"]
+powers = [1, 2, 3]
+velocity_families = ["one_parameter", "categorical"]
+control_family = "base(u) * exp(y*u)"
+initial_velocity_logits = [0, 0, 0, 0, 0]
+initial_control_tilt = 0.0
+penalty = 5.0
+nominal_learning_rate = 0.1
+kl_ceiling = 0.00001
+canonical_increment_cap = 0.1
+success_objective = 0.95
+success_failure = 0.05

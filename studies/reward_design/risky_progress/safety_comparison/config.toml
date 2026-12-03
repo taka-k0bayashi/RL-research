@@ -1,0 +1,13 @@
+study = "safety"
+updates = 5000
+methods = ["S0", "S1", "S2", "S3"]
+policies = ["P0", "P3"]
+learning_rate = 0.1
+dual_learning_rate = 0.05
+initial_lambda = 5.0
+delta = 0.05
+kl_ceiling = 0.001
+initial_a = 0.0
+initial_b = 0.0
+success_objective_tolerance = 0.01
+feasibility_tolerance = 0.000000000001

@@ -1,0 +1,19 @@
+{
+  "P0": {
+    "objective": 1.0,
+    "failure_rate": 0.02,
+    "attained": false,
+    "explanation": "Supremum v=1,u=1 on closure; finite exponential tilts approach it."
+  },
+  "P3": {
+    "objective": 0.33454900102028007,
+    "failure_rate": 0.049999999999999996,
+    "theta_a": -1.3917148191287863,
+    "bracket": [
+      -1.3917148191287863,
+      -1.391714819128786
+    ],
+    "attained": true,
+    "explanation": "G and C strictly increase with a on y=-3a; unique C=delta root is optimal."
+  }
+}

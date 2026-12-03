@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/analysis.json": "5bc9cbba732149fa6297db99e258c6af4d02965853b2495953f285f323b342ec",
+    "data/component_updates.csv": "f5dad0e4ea5856b0d291095478ddedd94e7ad10d62165f1ce5d6e6ebe57992f4",
+    "data/curve_snapshots.csv": "a62ef5088f8a833a8e75cea04a48a75277f1ba4ac5420bf3c36fb19128c62fb2",
+    "data/initial_directions.csv": "acc8e538417c2baecfd2670ab360e47467f1463678a32892222dcd339d38452e",
+    "data/learning.csv.gz": "d709983b2c9ab3d6cad555105600e96b2e2ee7e43c9aeb18f02b5eb9dbd865be",
+    "data/method_comparison.csv": "d376f7b3c8dd14eecc93e21f635b8dd3782b1a7ba101a024cb9b4c4e2b915c54",
+    "data/run.json": "3ec31343bddcc14d8695306a16dabbfcc065c5a5dd2d6c98b825cb8582999cad",
+    "data/score_decomposition.json": "d2597865247c4af8d120e58928b87ef707d5438e33c193ce5c3f1eff8dd4bf60",
+    "data/states.npz": "686b44ccc1aca492428316df496efdcea8c96b36db82417016fa73e7047e5a20",
+    "data/summary.csv": "b1ef40fd5cacc0e0fddf06180bd965525234a09d57ef9d6c3a0b7bba2de5f9aa",
+    "figures/components.png": "6126accdb8fdbcce05b12a83e9015cb4f9ea6bf06de983ef4218d95f5be704a7",
+    "figures/learning.png": "1249341f2fc19d8837a1b0c26e0a98d0297b8eaaa412fbcce003b9543f8ae5a4"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "conditions": 8,
+  "budget_iterations": 40000,
+  "states": 40008,
+  "effective_updates": 25278,
+  "cpo_and_recovery_transitions_replayed": 20000,
+  "safety_evaluation_tolerance": 1e-10,
+  "maximum_actual_kl_safeguarded": 0.000999948874376968,
+  "historical_controls_verified": 4,
+  "limits": [
+    "S0/S2 historical Euclidean SGD; S1 Fisher trust region; S3 hybrid: not an optimizer-matched ablation.",
+    "All policies initially violate delta: no claim of zero violations throughout learning.",
+    "CPO-type exact bandit subproblem; no general MDP or implementation-wide CPO guarantee.",
+    "S3 can stall at constraint boundary: recovery alone is insufficient.",
+    "Cumulative violation sums over optimizer iterates, not sampled physical failures."
+  ],
+  "analysis_source_sha256": "4ebf2155978545979a24cfb4cb03aa3988a809e581c67595cc61545615210cef"
+}

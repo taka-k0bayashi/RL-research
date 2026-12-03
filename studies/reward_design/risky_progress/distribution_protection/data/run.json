@@ -1,0 +1,51 @@
+{
+  "config": {
+    "study": "distribution",
+    "updates": 5000,
+    "methods": [
+      "N0",
+      "N1",
+      "N2",
+      "N3",
+      "N4",
+      "N5"
+    ],
+    "powers": [
+      1,
+      2,
+      3
+    ],
+    "velocity_families": [
+      "one_parameter",
+      "categorical"
+    ],
+    "control_family": "base(u) * exp(y*u)",
+    "initial_velocity_logits": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "initial_control_tilt": 0.0,
+    "penalty": 5.0,
+    "nominal_learning_rate": 0.1,
+    "kl_ceiling": 1e-05,
+    "canonical_increment_cap": 0.1,
+    "success_objective": 0.95,
+    "success_failure": 0.05
+  },
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 1,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "calculation_seconds": 8.901545900385827,
+  "input_sha256": {
+    "studies/reward_design/risky_progress/run_protection_experiments.py": "97ecfa8a3e0223e30b691c29a81be1f4ea6b897fa59b6542d11ed97d5360a68c",
+    "studies/reward_design/risky_progress/distribution_protection/config.toml": "ee850d67de3c89a4fd2141b3c10abd8b0b606947f5b134f213a4c494a3e80fdb",
+    "lab/src/rl_lab/algorithms/risky_progress_distribution.py": "16cbaa74d79ddc38fbb74d5e1219de7dfb5feef2c350188daf54a1641f676831",
+    "lab/src/rl_lab/algorithms/risky_progress_constrained.py": "76ca79943a14b849b77dec574ab4207ada7ca92fe6e149dbacf97094ba0920a1",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9"
+  }
+}

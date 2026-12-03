@@ -8,6 +8,11 @@
 追加した[Natural Gradientの56条件](natural_gradient/README.md)では、P0〜P2の座標依存性を除去できました。
 その計量では条件付き補正・Fisher射影・両者の併用が一致し、条件付き補正を射影へ追加する利点は示されませんでした。
 
+さらに[Risky Progress v2の36条件](distribution_protection/README.md)では、非線形の失敗確率と自由な速度分布を使い、
+条件付き補正と期待値のFisher射影が異なる更新になることを確認しました。
+[安全性の8条件](safety_comparison/README.md)では、CPO型更新がP0/P3それぞれの実現可能な最適値に到達しました。
+回復処理を追加するだけの方式には、制約境界で前進が停滞する反例も残りました。
+
 単一更新の[既存診断](README.md)を保持し、期待勾配の反復、有限標本、共有MLP、
 能力依存の制約化、補助重みの学習、多ステップMDPを個別に実装・実行しました。
 以下は、実験を実行した範囲と、そこから支持できる結論を分けた報告です。
@@ -23,9 +28,13 @@
 | 補助報酬の減衰・Meta-Gradient | 16 | 5,000 | CPU、正確な期待勾配 | [補助報酬](adaptive_auxiliary/README.md) |
 | 吸収終了と事後変数への条件付け | 20 | 5,000 | CPU、軌跡スコアの動的計画法 | [多ステップMDP](multistep/README.md) |
 | 方策空間と座標不変性 | 56 | 5,000 | CPU、正確なFisherと実KL | [Natural Gradient](natural_gradient/README.md) |
+| 期待値保護と分布保護 | 36 | 5,000 | CPU、非線形失敗確率・自由Categorical | [Risky Progress v2](distribution_protection/README.md) |
+| 安全性と実現可能な最適性 | 8 | 5,000 | CPU、Primal-Dual・CPO型・回復更新 | [制約付き比較](safety_comparison/README.md) |
 
 先行6比較は1,318条件・659万更新です。Natural Gradientの56条件・28万回の反復予算を追加し、
-主比較は合計1,374条件・687万回の反復予算になりました。
+その時点の主比較は合計1,374条件・687万回の反復予算になりました。
+今回の44条件・22万回を加え、現在の主比較は1,418条件・709万回の反復予算です。
+今回の追加分は座標変化を伴った実効更新205,278回、初期状態を含む保存状態220,044件です。
 Natural Gradient比較では収束・KL飽和後の非更新も評価を続け、実効更新219,071回を予算280,000回と分けて記録しています。
 予備実行、途中checkpoint修正の同条件再実行、数値検証に失敗して退避した実行は別計上です。
 この更新回数を物理環境のステップ数や独立した仮説数と解釈してはいけません。
@@ -111,6 +120,10 @@ P3はαが消えても失敗確率.9776です。
 | Natural Gradientで可逆な線形座標変換への依存を除く | 正確なFisherのP0〜P2で確認 |
 | 射影で学習経路を改善できる | 今回の一段階比較で支持。安全保証はない |
 | 条件付き＋射影が射影だけより優れる | 未実証 |
+| 目的期待値と分布の保護が同じ作用を持つ | 一般には異なる。v2の自由Categorical・k=2,3で経路が分かれる |
+| 条件付き補正と分布保護型の自然更新が一致する | 今回の独立因子方策で確認。一般の共有方策では保証なし |
+| 制約付き最適化がP3の表現限界内の解を得る | 旧Primal-Dualは近傍、CPO型は今回の最適境界に到達 |
+| 回復更新を加えるだけで安全性と目的最大化が両立する | P0の停滞という反例あり |
 | 能力依存の切り替えで必ず最終制約を満たす | 反例あり |
 | 一段先のGによるMeta-Gradientで補助項が必ず消える | 反例あり |
 | 一段階の結論が多ステップへそのまま成立する | 支持されない |
@@ -137,6 +150,44 @@ P3については、C≤.05で達成できる最大Gを.334549と求めました
 この基準で先行P3/L1を再評価すると、方策内最適Gとの差は.001193であり、通常の成功基準未達を最適化の失敗とは扱えません。
 全56条件・不変性・実KL一致・実行可能解の詳細は[追加報告](natural_gradient/README.md)にあります。
 
+## 期待値の保護と分布の保護は同じか
+
+線形の失敗モデルではC=GQなので、期待値射影が条件付き補正と一致しました。
+v2ではC=E[v^k]Qとし、k=1,2,3と1パラメータ/自由Categorical速度方策を比較しました。
+制御は既存の1パラメータ方式のままです。N0〜N5の6方式、正確な自然勾配、共通の実KL上限1e-5を使います。
+前回の適応的に実現KLを揃える手順とは異なり、今回は上限だけが共通です。
+
+自由Categorical・k=2,3では、Fisher射影N3に平均速度の一次変化を0とする分布形状の更新が残りました。
+条件付きN2・併用N4・分布保護N5では、排除成分の速度分布KLが全状態で0でした。
+ただし目的成分は速度分布を変えます。更新全体の分布を固定する方式ではありません。
+
+成功基準を達成・維持した時刻は、k=2でN2/N3が687/789回、k=3で672/872回でした。
+一方、途中の最大Cはk=2でN2/N3が.1521/.1412、k=3で.1454/.1193です。
+条件付き補正は今回の成功到達を速めましたが、射影による分布形状の変更にも失敗率を下げる作用がありました。
+条件付き補正が常に望ましい変更だけを選んだ、あるいは既存手法より一般的に優れるとは判断できません。
+1パラメータ速度方策、またはk=1では同値性が残り、分布を変える自由度と非線形の両方が重要でした。
+
+スコアZをE[Z|X]と残差に分けたFisher分解も列挙で確認しました。
+今回の独立方策ではI_Xの核が制御方向だけなのでN2=N4=N5です。
+一般の共有方策では自然化した条件付き勾配がこの核に入る保証はなく、P3では核が{0}になります。
+
+## 正式な制約付き更新を対照にするとどうなるか
+
+既存の線形モデルのP0/P3に、Primal-Dual S0、CPO型S1、旧L3のS2、回復を加えたS3を比較しました。
+S0/S2の4条件は過去の最終G/Cと一致しています。S1/S3だけに実KL上限と実コストの線探索があり、
+Optimizerを統一した比較ではないことを明示しています。
+
+S1はP0のG≈1・C≈.05、P3のG=.334549・C=.05に到達しました。
+方策内最適値との差.01以内を達成・維持した時刻はP0で147回、P3で63回です。
+旧Primal-DualのP3は最適値との差約.001193で、今回の基準の維持時刻は4,732回でした。
+S2のP3は最終C≈.978、累積違反約4,358.74で、目的保護の安全性上の問題が残りました。
+
+S3はP3を最適境界へ近づけましたが、P0ではG≈.2045・C≈.05で停滞しました。
+制約違反を減らす方向と、制約内で目的を最大化する方向を選ぶ処理は別物です。
+S1/S3にも初期制約違反があり、学習全体で安全だったという主張はしていません。
+累積違反は最適化反復に沿った期待コスト超過の和であり、物理的な失敗数ではありません。
+詳細な許容値、実現可能な最適解、全反復のコストと更新拒否は[比較報告](safety_comparison/README.md)にあります。
+
 CarRacingの過去の結果は[既存研究](../car_racing/README.md)へ分離しています。
 今回、CarRacingの追加学習は行っていません。
 Risky Progressで規則を確立してから実環境へ戻るという研究順序に対し、
@@ -147,11 +198,17 @@ Risky Progressで規則を確立してから実環境へ戻るという研究順
 ```powershell
 uv run --project lab python -m unittest lab.tests.test_risky_progress lab.tests.test_risky_progress_exact lab.tests.test_risky_progress_learning lab.tests.test_risky_progress_network lab.tests.test_risky_progress_mdp -q
 uv run --project lab python -m unittest lab.tests.test_risky_progress_natural -q
+uv run --project lab python -m unittest lab.tests.test_risky_progress_distribution -q
 uv run --project lab python studies/reward_design/risky_progress/summarize_learning.py
 uv run --project lab python studies/reward_design/risky_progress/natural_gradient/analyze_results.py
+uv run --project lab python studies/reward_design/risky_progress/run_protection_experiments.py --study distribution --verify
+uv run --project lab python studies/reward_design/risky_progress/run_protection_experiments.py --study safety --verify
+uv run --project lab python studies/reward_design/risky_progress/analyze_protection_results.py
 ```
 
 先行比較の関連テスト16件と保存物検証に加え、Natural Gradientのテスト8件と全56条件の保存物検証が通過しました。
+今回追加した解析テスト7件も通り、関連テストは合計31件です。
+追加44条件の全状態・遷移・実KL・集計に加え、S1/S3の20,000提案と線探索を再計算して照合しました。
 テストでは有限差分、明示サンプルとのLOO一致、MLPの実CUDA更新、
 一段先Meta-Gradient、吸収過程の閉形式と全軌跡スコアを確認しました。
 各研究の`--verify`は主比較の全条件・予算・有限性・保存物を検証します。

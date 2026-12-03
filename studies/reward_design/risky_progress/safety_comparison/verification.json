@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "study": "safety",
+  "conditions": 8,
+  "budget_iterations": 40000,
+  "states_verified": 40008,
+  "effective_updates": 25278,
+  "all_transitions_verified": true,
+  "input_and_artifact_hashes_verified": true
+}

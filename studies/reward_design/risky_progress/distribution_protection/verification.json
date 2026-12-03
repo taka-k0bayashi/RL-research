@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "study": "distribution",
+  "conditions": 36,
+  "budget_iterations": 180000,
+  "states_verified": 180036,
+  "effective_updates": 180000,
+  "all_transitions_verified": true,
+  "input_and_artifact_hashes_verified": true
+}
