@@ -1,0 +1,13 @@
+{
+  "input_sha256": {
+    "studies/reward_design/risky_progress/analyze_skill_factorial.py": "4754235ab4ef83a6ebebe08525c71aad37cca42b48e215b73420553a416c1638",
+    "studies/reward_design/risky_progress/experience_ablation/manifest.json": "7a9f2f764b14599f42dbd9c2cdea054da85d0d67033705d6948c36b60f30244d",
+    "studies/reward_design/risky_progress/experience_ablation/data/run.json": "a8f5dfe1f6de691d354b35de2e023a4f952018e0d1901d39370077753a462493",
+    "studies/reward_design/risky_progress/experience_ablation/data/summary.csv": "7063f7b51d8bffd5accb32debb55bfc8560fbcf20722d08f13b6e828e8c184df",
+    "studies/reward_design/risky_progress/reference_skill/sampled/data/states.npz": "81eef677362fdfaf3e94a940fc8b6734c0257a4a7a8279c4ae4deba62f01a840",
+    "studies/reward_design/risky_progress/reference_skill/sampled/data/summary.csv": "8e941753366f5f22e01cb62fdb9d23d1bff656400803a8340462812405bb94e6"
+  },
+  "analysis_source_sha256": "4754235ab4ef83a6ebebe08525c71aad37cca42b48e215b73420553a416c1638",
+  "raw_data_unchanged": true,
+  "bootstrap": "4096 percentile resamples of seed blocks, RNG20261204; descriptive intervals, no multiplicity correction"
+}

@@ -1,0 +1,3 @@
+method,seeds,observations_per_condition,final_objective_mean,final_failure_rate_mean,final_skill_cost_mean,protocol
+V3,5,1280000,1.0,0.02416439699117797,0.028165593534631012,archived V3/V4; different metric/update/assessment; descriptive reference only
+V4,5,1280000,1.0,0.02218061851871613,0.013438089813648486,archived V3/V4; different metric/update/assessment; descriptive reference only

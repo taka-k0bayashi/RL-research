@@ -1,0 +1,7 @@
+# Preserve bytes for these SHA-verified experiment archives and their new inputs.
+studies/reward_design/risky_progress/experience_ablation/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+studies/reward_design/risky_progress/skill_transfer/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+studies/reward_design/risky_progress/run_skill_factorial.py -text
+studies/reward_design/risky_progress/analyze_skill_factorial.py -text
+lab/src/rl_lab/algorithms/risky_progress_factorial.py -text
+lab/tests/test_risky_progress_factorial.py -text

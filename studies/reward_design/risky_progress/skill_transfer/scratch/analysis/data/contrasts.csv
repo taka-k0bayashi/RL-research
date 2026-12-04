@@ -1,0 +1,9 @@
+control_mode,contrast,metric,seeds,mean,lower95,upper95
+relearn,M00-scratch,restricted_total_observations,20,1029529.6,1021651.2,1037414.4
+relearn,M00-scratch,restricted_total_sampled_failures,20,24626.6,23977.08125,25283.24375
+relearn,M01-scratch,restricted_total_observations,20,1029939.2,1022028.8,1037721.6
+relearn,M01-scratch,restricted_total_sampled_failures,20,14868.95,14303.66875,15393.04375
+relearn,M10-scratch,restricted_total_observations,20,1029798.4,1022028.8,1037555.2
+relearn,M10-scratch,restricted_total_sampled_failures,20,24020.85,23401.59375,24658.13125
+relearn,M11-scratch,restricted_total_observations,20,1028288.0,1020459.2,1036057.6
+relearn,M11-scratch,restricted_total_sampled_failures,20,13596.1,13068.91875,14140.7875

@@ -1,0 +1,15 @@
+method,control_mode,seeds,all_commands_success,commands_censored,restricted_total_observations_mean,restricted_adaptation_observations_mean,restricted_total_sampled_failures_mean
+M00,frozen,20,20,0,1320256.0,40256.0,40604.5
+M00,relearn,20,20,0,1320179.2,40179.2,40606.95
+M01,frozen,20,20,0,1320934.4,40934.4,30855.1
+M01,relearn,20,20,0,1320588.8,40588.8,30849.3
+M10,frozen,20,20,0,1320755.2,40755.2,40011.7
+M10,relearn,20,20,0,1320448.0,40448.0,40001.2
+M11,frozen,20,20,0,1318976.0,38976.0,29580.95
+M11,relearn,20,20,0,1318937.6,38937.6,29576.45
+V3,frozen,5,1,4,1538355.2,258355.2,46040.4
+V3,relearn,5,5,0,1326284.8,46284.8,34980.4
+V4,frozen,5,5,0,1318860.8,38860.8,29655.4
+V4,relearn,5,5,0,1319116.8,39116.8,29668.4
+scratch,frozen,20,0,40,544742.4,544742.4,32281.5
+scratch,relearn,20,20,0,290649.6,290649.6,15980.35

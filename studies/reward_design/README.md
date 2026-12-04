@@ -11,3 +11,5 @@
 - [Risky Progress：制約付き最適化と回復更新](risky_progress/safety_comparison/README.md)
 - [Risky Progress v3：実行時の安全性と基準分布での技能](risky_progress/reference_skill/README.md)
 - [Risky Progress v3：総経験数を揃えた有限標本の技能比較](risky_progress/reference_skill/sampled/README.md)
+- [Risky Progress v3：経験分布と技能目的の2×2アブレーション](risky_progress/experience_ablation/README.md)
+- [Risky Progress v3：技能の再利用と事前学習を含む総経験数](risky_progress/skill_transfer/README.md)

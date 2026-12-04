@@ -1,0 +1,170 @@
+[
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 0.25,
+    "control_mode": "frozen",
+    "frozen": true,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.75,
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.022762499999999998,
+    "frozen_optimal_objective": 1.0,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 0.25,
+    "control_mode": "relearn",
+    "frozen": false,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.75,
+      1.0,
+      0.75,
+      0.5,
+      0.25
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.022762499999999998,
+    "frozen_optimal_objective": 1.0,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 0.5,
+    "control_mode": "frozen",
+    "frozen": true,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.5,
+      0.75,
+      1.0,
+      0.75,
+      0.5
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.014899999999999998,
+    "frozen_optimal_objective": 1.0,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 0.5,
+    "control_mode": "relearn",
+    "frozen": false,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.5,
+      0.75,
+      1.0,
+      0.75,
+      0.5
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.014899999999999998,
+    "frozen_optimal_objective": 1.0,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 0.75,
+    "control_mode": "frozen",
+    "frozen": true,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      0.75
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.0682875,
+    "frozen_optimal_objective": 0.9143643174900492,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 0.75,
+    "control_mode": "relearn",
+    "frozen": false,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.25,
+      0.5,
+      0.75,
+      1.0,
+      0.75
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.0682875,
+    "frozen_optimal_objective": 0.9143643174900492,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 1.0,
+    "control_mode": "frozen",
+    "frozen": true,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.27479999999999993,
+    "frozen_optimal_objective": 0.6643643174900491,
+    "source": "untrained BASE controls; no source checkpoint"
+  },
+  {
+    "seed": 16,
+    "method": "scratch",
+    "command": 1.0,
+    "control_mode": "relearn",
+    "frozen": false,
+    "rho": 0.0,
+    "skill_weight": 0.0,
+    "reward": [
+      0.0,
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "pretraining_observations": 0,
+    "pretraining_sampled_failures": 0,
+    "zero_shot_failure": 0.27479999999999993,
+    "frozen_optimal_objective": 0.6643643174900491,
+    "source": "untrained BASE controls; no source checkpoint"
+  }
+]

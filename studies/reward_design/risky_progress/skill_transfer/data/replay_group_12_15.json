@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "stage": "transfer",
+  "seed": null,
+  "seeds": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "conditions": 128,
+  "saved_states": 128128,
+  "budget_iterations": 128000,
+  "observations": 32768000,
+  "transitions_replayed": 128000,
+  "effective_updates": 124586,
+  "verification_source_sha256": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8"
+}

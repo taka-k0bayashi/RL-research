@@ -1,0 +1,7 @@
+method,conditions,point_accepted,ucb_would_accept,point_accepted_true_unsafe,ucb_passed_true_unsafe
+M00,160,155286,79578,0,0
+M01,160,153885,80247,0,0
+M10,160,154234,77492,0,0
+M11,160,158514,112528,0,0
+V3,40,36381,17542,1730,117
+V4,40,39651,29181,0,0

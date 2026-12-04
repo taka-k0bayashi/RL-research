@@ -1,0 +1,7 @@
+control_mode,metric,contrast,mean,lower95,upper95
+frozen,restricted_total_observations,M11-M00,-1280.0,-1625.6,-883.2
+frozen,restricted_total_sampled_failures,M11-M00,-11023.55,-11527.4125,-10547.38125
+frozen,zero_shot_worst_failure,M11-M00,-0.006209957236276035,-0.007123322993445165,-0.0053196449997694704
+relearn,restricted_total_observations,M11-M00,-1241.6,-1497.6,-998.4
+relearn,restricted_total_sampled_failures,M11-M00,-11030.5,-11534.8,-10556.41875
+relearn,zero_shot_worst_failure,M11-M00,-0.006209957236276035,-0.007123322993445165,-0.0053196449997694704

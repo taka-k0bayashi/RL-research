@@ -14,6 +14,8 @@
 | 安全性と最適性 | [Risky Progress：CPO型の制約付き最適化・回復更新との比較](reward_design/risky_progress/safety_comparison/README.md) |
 | 行動選択と技能の分離 | [Risky Progress v3：実行時の安全性と基準分布による能力評価](reward_design/risky_progress/reference_skill/README.md) |
 | 技能訓練の経験予算 | [Risky Progress v3：有限標本・総経験数を揃えた比較](reward_design/risky_progress/reference_skill/sampled/README.md) |
+| 経験生成と技能目的 | [Risky Progress v3：2×2アブレーション、80条件](reward_design/risky_progress/experience_ablation/README.md) |
+| 技能の再利用と費用 | [Risky Progress v3：目的変更と事前学習なしを含む総経験数](reward_design/risky_progress/skill_transfer/README.md) |
 | 標準手法の再現 | [baselines](baselines/README.md) |
 | 論文の再現 | [papers](papers/README.md) |
 

@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/aggregate.csv": "516993201980670586dda49b38c0bafd2282296879da5b80a8421d03d5a1ad04",
+    "data/binomial_checks.csv": "e01682c2d702ddedd477481d458d813b821195c0a79fc5448ef50c54cde97464",
+    "data/candidate_safety.csv": "43272cc84f3af4cff51ee941ebcadc3e9f38b3cd7ce63c87a221e8fd37edbb02",
+    "data/factorial_contrasts.csv": "c76f8ffaf1cb2437db95b0ed5d9965a6ec79c525ae06fe7214fcaa5419b765bd",
+    "data/final_profiles.csv": "7de4938ff00b2a4347eb3d22fde51fadeef92cc94ccb47d1396c8edf568d449e",
+    "data/historical_controls.csv": "0e8139a25dcb5ff81e56a258c594616d32ab7d6bff56735da9c63d9a3e8156d5",
+    "data/run.json": "df6bca5a9c424399399f8dd2df6f191acd5b4a75cd0204ce25e5e6cb4bbc2847",
+    "data/seed_contrasts.csv": "7fcde156e8f64e92df945e9a147c6276ef1df42e402a6b967c9ae27edcd597b6",
+    "data/validation.json": "02a014eaf9801f4157d5a483df25772ef47093d3393826e32f77c349de73c88e",
+    "figures/learning.png": "bf7afdec52f2af719d030d1577bfc67837d7eddf2aec248245058fab2ddee848"
+  }
+}

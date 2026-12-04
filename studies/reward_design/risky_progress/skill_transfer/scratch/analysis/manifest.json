@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/all_suites.csv": "747404d3ec3def905df05898c48c229a847afe6a06ec8462541b0702047ac7c9",
+    "data/binomial_checks.csv": "e01682c2d702ddedd477481d458d813b821195c0a79fc5448ef50c54cde97464",
+    "data/by_command.csv": "df6738213460953540607f4a2a9eb5342a0d7ad83caf2978bf54bdc98761466f",
+    "data/candidate_safety.csv": "41b668cc361f5c92b43ea493719704bf26840db85c46c800fa4cb92071aaf4ec",
+    "data/contrasts.csv": "75d258b426f4d2af8dc8a1a4d485960a258a698755d081d87fafbe576b5a88b5",
+    "data/suites.csv": "1533a6be696d05a84f879eb76096580cbac161fb574597ff12fbfa4114d67cec",
+    "data/total_comparison.csv": "a83b73743ba92ea4c459f7dfb18e08cb5d07ef87c1299c9d13193f4579b0cb4e",
+    "data/validation.json": "63fbd67f2f3b2a7321276d33924bc2bd3c9fa38c255d5050b602dc99a6a245b3",
+    "figures/total_comparison.png": "f0c5be236a35ed208fb5532684acffaebc3ff2a69416034fd392ff1543ee5935"
+  }
+}

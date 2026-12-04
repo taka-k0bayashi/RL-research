@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "stage": "scratch",
+  "seed": null,
+  "seeds": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "conditions": 32,
+  "saved_states": 32032,
+  "budget_iterations": 32000,
+  "observations": 8192000,
+  "transitions_replayed": 32000,
+  "effective_updates": 23297,
+  "verification_source_sha256": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8"
+}

@@ -1,0 +1,46 @@
+{
+  "complete": true,
+  "stage": "scratch",
+  "seed": null,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "conditions": 160,
+  "saved_states": 160160,
+  "budget_iterations": 160000,
+  "observations": 40960000,
+  "transitions_replayed": 0,
+  "effective_updates": 116650,
+  "verification_source_sha256": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8",
+  "all_transitions_replayed": 160000,
+  "bootstrap": "4096 percentile resamples by seed, RNG20261204; descriptive, no multiplicity correction",
+  "inputs": {
+    "studies/reward_design/risky_progress/skill_transfer/scratch/analyze_results.py": "9a1592456059caa7a988923f2aab0cacaa8efa9f853c4d7285bbde994b373cdd",
+    "studies/reward_design/risky_progress/skill_transfer/scratch/manifest.json": "65879566c17d2a58a711c65e5fb5d792aa1ed1294a23548398117ca8fa631c87",
+    "studies/reward_design/risky_progress/skill_transfer/analysis/manifest.json": "97890ac0cd5de7c4883090bea3055aa427a48790ca51732598cd6f7c3e71ba30"
+  },
+  "limits": [
+    "Independent command forks; not sequential reuse of one adaptive controller.",
+    "Censored frozen runs are not successful low-cost adaptations.",
+    "Only four known commands and full 5000-update pretraining budget tested."
+  ]
+}

@@ -1,0 +1,17 @@
+stage = "pretrain"
+methods = ["M00", "M01", "M10", "M11"]
+seeds = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+updates = 5000
+workers = 4
+slot_size = 64
+observations_per_iteration = 256
+mixture_rate = 0.5
+skill_weight = 1.0
+delta = 0.05
+kl_ceiling = 0.001
+logit_increment_cap = 0.5
+assessment_alpha = 0.05
+success_objective = 0.95
+evaluation_tolerance = 0.0000000001
+metric = "actual velocity Fisher plus mu-weighted conditional-control Fisher; identical in all M methods"
+assessment = "pooled independent128 point estimate; UCB on same data is diagnostic only"

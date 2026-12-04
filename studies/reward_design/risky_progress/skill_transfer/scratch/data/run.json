@@ -1,0 +1,198 @@
+{
+  "config": {
+    "stage": "scratch",
+    "methods": [
+      "scratch"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "updates": 1000,
+    "workers": 4,
+    "commands": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "control_modes": [
+      "frozen",
+      "relearn"
+    ],
+    "slot_size": 64,
+    "observations_per_iteration": 256,
+    "delta": 0.05,
+    "kl_ceiling": 0.001,
+    "logit_increment_cap": 0.5,
+    "assessment_alpha": 0.05,
+    "success_objective": 0.95,
+    "evaluation_tolerance": 1e-10,
+    "pretraining_observations": 0,
+    "adaptation_rho": 0.0,
+    "adaptation_skill_weight": 0.0
+  },
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 4,
+  "threads_per_worker": 1,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "input_sha256": {
+    "studies/reward_design/risky_progress/skill_transfer/scratch/run_experiment.py": "0c49d2440f4e193e2bc2deaffb8afd7c5535e558dd36ba5178077b09d184261c",
+    "studies/reward_design/risky_progress/skill_transfer/scratch/config.toml": "7e2c6038745a0e45c0834d4a6416c38cb76757c214d45cf6bf7c2be28827b2d8",
+    "studies/reward_design/risky_progress/run_skill_factorial.py": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8",
+    "lab/src/rl_lab/algorithms/risky_progress_factorial.py": "928ff426df644bfe9d6eebcfcad41c6e23413433a91fa053152016b730867a4a",
+    "lab/src/rl_lab/algorithms/risky_progress_skill.py": "5e121571f640c52d5f0b60eba2f7daf3aae043815fa71f933affb5fd25594bad",
+    "lab/src/rl_lab/algorithms/risky_progress_skill_sampled.py": "5b2ecb9467fcb53ecb57df66554922e2dc9dcf9e7a33fc204b92414d8731598e",
+    "lab/src/rl_lab/algorithms/risky_progress_distribution.py": "16cbaa74d79ddc38fbb74d5e1219de7dfb5feef2c350188daf54a1641f676831",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  },
+  "seed_pids": {
+    "1": 33812,
+    "0": 10604,
+    "3": 29556,
+    "2": 996,
+    "4": 33812,
+    "6": 29556,
+    "5": 10604,
+    "7": 996,
+    "8": 33812,
+    "9": 29556,
+    "10": 10604,
+    "11": 996,
+    "12": 33812,
+    "13": 29556,
+    "14": 10604,
+    "15": 996,
+    "16": 33812,
+    "18": 10604,
+    "17": 29556,
+    "19": 996
+  },
+  "seed_intervals": {
+    "1": [
+      3248038.6589147,
+      3248044.7402561
+    ],
+    "0": [
+      3248038.6534512,
+      3248044.7441647
+    ],
+    "3": [
+      3248038.6648955,
+      3248044.7449975
+    ],
+    "2": [
+      3248038.6600136,
+      3248044.8306786
+    ],
+    "4": [
+      3248044.7410384,
+      3248051.7047188
+    ],
+    "6": [
+      3248044.7458048,
+      3248051.7084248
+    ],
+    "5": [
+      3248044.7449474,
+      3248051.7255122
+    ],
+    "7": [
+      3248044.8315259,
+      3248051.8031363
+    ],
+    "8": [
+      3248051.7055729,
+      3248058.6480031
+    ],
+    "9": [
+      3248051.7091615,
+      3248058.6714787
+    ],
+    "10": [
+      3248051.7263525,
+      3248058.6795805
+    ],
+    "11": [
+      3248051.8039577,
+      3248058.7685023
+    ],
+    "12": [
+      3248058.6487713,
+      3248065.6327949
+    ],
+    "13": [
+      3248058.6722289,
+      3248065.681163
+    ],
+    "14": [
+      3248058.6803789,
+      3248065.6895748
+    ],
+    "15": [
+      3248058.7691556,
+      3248065.7489605
+    ],
+    "16": [
+      3248065.6335378,
+      3248072.5703859
+    ],
+    "18": [
+      3248065.6904037,
+      3248072.6374399
+    ],
+    "17": [
+      3248065.6819697,
+      3248072.67084
+    ],
+    "19": [
+      3248065.749817,
+      3248072.6930162
+    ]
+  },
+  "seed_seconds": {
+    "1": 6.081341399811208,
+    "0": 6.09071350004524,
+    "3": 6.0801019999198616,
+    "2": 6.170665000099689,
+    "4": 6.96368039958179,
+    "6": 6.962619999889284,
+    "5": 6.980564800091088,
+    "7": 6.971610399894416,
+    "8": 6.942430200055242,
+    "9": 6.962317199911922,
+    "10": 6.953228000085801,
+    "11": 6.964544600341469,
+    "12": 6.984023599885404,
+    "13": 7.008934100158513,
+    "14": 7.009195900056511,
+    "15": 6.979804900009185,
+    "16": 6.93684809980914,
+    "18": 6.9470362002030015,
+    "17": 6.988870299886912,
+    "19": 6.943199200090021
+  },
+  "actual_maximum_concurrent_seeds": 4,
+  "elapsed_seconds": 35.915749199688435
+}

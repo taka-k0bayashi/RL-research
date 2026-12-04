@@ -1,0 +1,16 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/binomial_checks.csv": "e01682c2d702ddedd477481d458d813b821195c0a79fc5448ef50c54cde97464",
+    "data/by_command.csv": "88ec8a823ab130d10ae0e487bb808d89f5f04544076cf9da64412c42c926338d",
+    "data/candidate_safety.csv": "a3f4e639ab1c14b1258aea4b8f933ad6493b2e97d330074867b24eaa74d7ee93",
+    "data/run.json": "cdf73aba29df31a1d863ef18007036391e20b995e71cfe32d8eba3740903ff5d",
+    "data/suites.csv": "1b3a8fda72076bc37fab4fc610d6bc687393fdf431a5a45f744827246553313c",
+    "data/suite_summary.csv": "5ef320439e60bac0160423290a8d72a5e0cefaf8e499f938c5aea71a0c8c8d13",
+    "data/transfer_contrasts.csv": "db11d93b5001baac2be02cac9599bb9e109fe1d44f6d22f9ad044d21b7b0cc8d",
+    "data/validation.json": "ffe52264c6701f32789b37127e2540cd1c8ce70650e1dfc3e1fefa7c84b66500",
+    "data/zero_shot.csv": "e3c9d58ac9ea39b6b3c8eccb8bbe765da789ad7c0b37cc09147f1b8f46524a13",
+    "figures/adaptation.png": "8a8584efec18758a5e4ffe8099d195acdbb727568304a980ad74fd1e0ef1e92d",
+    "figures/total_experience.png": "28770014aef1dc7dfccc2b5242dea8bd5eb857b5d6618fa40907a4e83ea265b9"
+  }
+}

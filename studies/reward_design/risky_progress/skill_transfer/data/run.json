@@ -1,0 +1,230 @@
+{
+  "config": {
+    "stage": "transfer",
+    "methods": [
+      "M00",
+      "M01",
+      "M10",
+      "M11"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "updates": 1000,
+    "workers": 4,
+    "commands": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "control_modes": [
+      "frozen",
+      "relearn"
+    ],
+    "include_archived_v3_v4": true,
+    "slot_size": 64,
+    "observations_per_iteration": 256,
+    "delta": 0.05,
+    "kl_ceiling": 0.001,
+    "logit_increment_cap": 0.5,
+    "assessment_alpha": 0.05,
+    "success_objective": 0.95,
+    "evaluation_tolerance": 1e-10,
+    "selector_initialization": "fresh uniform categorical for every command",
+    "adaptation_rho": 0.0,
+    "adaptation_skill_weight": 0.0,
+    "assessment": "pooled independent128 point estimate; UCB on same data is diagnostic only"
+  },
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 4,
+  "threads_per_worker": 1,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "metric": "velocity Fisher plus fixed mu conditional-control Fisher",
+  "known_reward_gradient": "analytic",
+  "failure_oracle": "simulator and reporting only",
+  "input_sha256": {
+    "studies/reward_design/risky_progress/run_skill_factorial.py": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8",
+    "studies/reward_design/risky_progress/skill_transfer/config.toml": "9652b4978beb8af8044a6ed6f9cdc4b1cd1d4f348f8f209a8ffae65da127cdcc",
+    "lab/src/rl_lab/algorithms/risky_progress_factorial.py": "928ff426df644bfe9d6eebcfcad41c6e23413433a91fa053152016b730867a4a",
+    "lab/src/rl_lab/algorithms/risky_progress_skill.py": "5e121571f640c52d5f0b60eba2f7daf3aae043815fa71f933affb5fd25594bad",
+    "lab/src/rl_lab/algorithms/risky_progress_skill_sampled.py": "5b2ecb9467fcb53ecb57df66554922e2dc9dcf9e7a33fc204b92414d8731598e",
+    "lab/src/rl_lab/algorithms/risky_progress_distribution.py": "16cbaa74d79ddc38fbb74d5e1219de7dfb5feef2c350188daf54a1641f676831",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6",
+    "studies/reward_design/risky_progress/experience_ablation/manifest.json": "7a9f2f764b14599f42dbd9c2cdea054da85d0d67033705d6948c36b60f30244d",
+    "studies/reward_design/risky_progress/experience_ablation/data/run.json": "a8f5dfe1f6de691d354b35de2e023a4f952018e0d1901d39370077753a462493",
+    "studies/reward_design/risky_progress/experience_ablation/data/summary.csv": "7063f7b51d8bffd5accb32debb55bfc8560fbcf20722d08f13b6e828e8c184df",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_00.npz": "70cc251da8f5d90b0cf606540d74675197cb1a7cc99f16cc5b45dfeacabe2ece",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_01.npz": "b2a6f1bcd00c4c98ac779f954c961c93a67bfa60f5cf610c197c4c3e825124fd",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_02.npz": "653542f0ba43fe3523040e30557d7145275e32e14ad15004edb7cca1e562acf8",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_03.npz": "764007c6aa54e24b8342948f67da6e9459752496dd81b840856dfe321424ba65",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_04.npz": "309c368aa854ac54acc9ba7f15c90af1defd2aad0680c4a388e28481976c5273",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_05.npz": "cf1aceb07ca9e50c8169ff3f847efbb827a5afa48fae7a48b661ad65fd91aa7e",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_06.npz": "faa8f36633ec3e100cd8052b38069473d9e125036f71279c3997a013b05ded57",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_07.npz": "021c1ea531fc78163ffea531df1a4e90e8b65a841427b2fd1384f843f727e63b",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_08.npz": "c8a8f7728f1806f35157d78caf2920574e3f68e79f43caaec8629096a6374b4b",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_09.npz": "6cf4a5e4fd5e699bddd1ee034edac78cad9a7123c04fb037499c715ec23f7ba8",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_10.npz": "4f24dcaedaa2221cb39c5c86b917fa57df61c053002103ff10aa8ab3967eec33",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_11.npz": "1f4196e1b44deca9f7ee1a34cc3d8da546fe9161a07b9ce952cc468f99dfd5b8",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_12.npz": "a4359cbbf2b26a75f7f901e91fea01882773f55c523fea1a41e978e03654cb5b",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_13.npz": "80f14945ecbea911df55ad47a1bc67a7f00b1c620ce5836356f8585da2cf4af4",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_14.npz": "a766cbee9ef19e023cad7ab0c07fa65d60c2fd84bea904da096e4d5f8e409a1b",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_15.npz": "0455c631d18fa98c6ba9a4ab401fc01d208ea0f1bba8b7cb13432d7d0b8ed7ea",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_16.npz": "e166258fc7232430d29eb648efa20c313fb8d7acd03f01168057329db55f61a4",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_17.npz": "587f1bf1a97890667aad7c99c07ec0ad2ba0dcab454d8a6baceb6df82f12091f",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_18.npz": "9bfc4bb9035ecadeb4c7a5f3ee379e593681af294b652fb7a6bdf2bc885a776a",
+    "studies/reward_design/risky_progress/experience_ablation/data/seed_19.npz": "e32bea7caaab60670013fce0229f9733dd99da1dcc938f7f02fb13d8a2c2b486",
+    "studies/reward_design/risky_progress/reference_skill/sampled/data/states.npz": "81eef677362fdfaf3e94a940fc8b6734c0257a4a7a8279c4ae4deba62f01a840",
+    "studies/reward_design/risky_progress/reference_skill/sampled/data/summary.csv": "8e941753366f5f22e01cb62fdb9d23d1bff656400803a8340462812405bb94e6"
+  },
+  "seed_seconds": {
+    "3": 39.06076589971781,
+    "1": 39.417143299710006,
+    "2": 39.61387650016695,
+    "0": 40.10698409983888,
+    "5": 27.678924799896777,
+    "6": 27.89007919980213,
+    "7": 27.44810779998079,
+    "4": 40.659287800081074,
+    "8": 26.237845900002867,
+    "9": 26.48374249972403,
+    "10": 26.870285200420767,
+    "11": 27.673433899879456,
+    "12": 27.488469900097698,
+    "13": 27.933673799969256,
+    "14": 27.594350600149482,
+    "15": 27.8582553002052,
+    "16": 27.66644660010934,
+    "17": 27.63370030000806,
+    "18": 27.619852900039405,
+    "19": 22.542688599787652
+  },
+  "seed_pids": {
+    "3": 24368,
+    "1": 26808,
+    "2": 672,
+    "0": 33108,
+    "5": 26808,
+    "6": 672,
+    "7": 33108,
+    "4": 24368,
+    "8": 26808,
+    "9": 672,
+    "10": 33108,
+    "11": 24368,
+    "12": 26808,
+    "13": 672,
+    "14": 33108,
+    "15": 24368,
+    "16": 26808,
+    "17": 672,
+    "18": 33108,
+    "19": 24368
+  },
+  "seed_intervals": {
+    "3": [
+      3247578.7120932,
+      3247617.7728591
+    ],
+    "1": [
+      3247578.6874962,
+      3247618.1046395
+    ],
+    "2": [
+      3247578.7119977,
+      3247618.3258742
+    ],
+    "0": [
+      3247578.6870094,
+      3247618.7939935
+    ],
+    "5": [
+      3247618.1081538,
+      3247645.7870786
+    ],
+    "6": [
+      3247618.3293499,
+      3247646.2194291
+    ],
+    "7": [
+      3247618.7977431,
+      3247646.2458509
+    ],
+    "4": [
+      3247617.7762468,
+      3247658.4355346
+    ],
+    "8": [
+      3247645.7897321,
+      3247672.027578
+    ],
+    "9": [
+      3247646.2211175,
+      3247672.70486
+    ],
+    "10": [
+      3247646.2477374,
+      3247673.1180226
+    ],
+    "11": [
+      3247658.4390754,
+      3247686.1125093
+    ],
+    "12": [
+      3247672.0298067,
+      3247699.5182766
+    ],
+    "13": [
+      3247672.707411,
+      3247700.6410848
+    ],
+    "14": [
+      3247673.1205893,
+      3247700.7149399
+    ],
+    "15": [
+      3247686.1150232,
+      3247713.9732785
+    ],
+    "16": [
+      3247699.520808,
+      3247727.1872546
+    ],
+    "17": [
+      3247700.6435774,
+      3247728.2772777
+    ],
+    "18": [
+      3247700.7174184,
+      3247728.3372713
+    ],
+    "19": [
+      3247713.9757305,
+      3247736.5184191
+    ]
+  },
+  "actual_maximum_concurrent_seeds": 4,
+  "elapsed_seconds": 159.6436483003199
+}

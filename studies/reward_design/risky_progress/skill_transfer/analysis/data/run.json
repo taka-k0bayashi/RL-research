@@ -1,0 +1,11 @@
+{
+  "input_sha256": {
+    "studies/reward_design/risky_progress/analyze_skill_factorial.py": "4754235ab4ef83a6ebebe08525c71aad37cca42b48e215b73420553a416c1638",
+    "studies/reward_design/risky_progress/skill_transfer/manifest.json": "5bb7c6e7a9dd6e477fbfeb6a4df2814fe60bae2cd8807cde25313dae58f4d079",
+    "studies/reward_design/risky_progress/skill_transfer/data/run.json": "2191b1af279685248b990385097fdcf9f19c0b0ac20838447ca33678fa293378",
+    "studies/reward_design/risky_progress/skill_transfer/data/summary.csv": "e95896ce7ce2688e1f3bacdde293debe552ce5fc34051cf7901c1eca6e9d8356"
+  },
+  "analysis_source_sha256": "4754235ab4ef83a6ebebe08525c71aad37cca42b48e215b73420553a416c1638",
+  "raw_data_unchanged": true,
+  "bootstrap": "4096 percentile resamples of seed blocks, RNG20261204; descriptive intervals, no multiplicity correction"
+}

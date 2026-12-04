@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "stage": "pretrain",
+  "seed": null,
+  "seeds": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "conditions": 16,
+  "saved_states": 80016,
+  "budget_iterations": 80000,
+  "observations": 20480000,
+  "transitions_replayed": 80000,
+  "effective_updates": 72417,
+  "verification_source_sha256": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8"
+}

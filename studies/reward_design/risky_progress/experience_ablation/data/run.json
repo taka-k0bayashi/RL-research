@@ -1,0 +1,194 @@
+{
+  "config": {
+    "stage": "pretrain",
+    "methods": [
+      "M00",
+      "M01",
+      "M10",
+      "M11"
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "updates": 5000,
+    "workers": 4,
+    "slot_size": 64,
+    "observations_per_iteration": 256,
+    "mixture_rate": 0.5,
+    "skill_weight": 1.0,
+    "delta": 0.05,
+    "kl_ceiling": 0.001,
+    "logit_increment_cap": 0.5,
+    "assessment_alpha": 0.05,
+    "success_objective": 0.95,
+    "evaluation_tolerance": 1e-10,
+    "metric": "actual velocity Fisher plus mu-weighted conditional-control Fisher; identical in all M methods",
+    "assessment": "pooled independent128 point estimate; UCB on same data is diagnostic only"
+  },
+  "device": "CPU NumPy (non-NN)",
+  "parallelism": 4,
+  "threads_per_worker": 1,
+  "numpy": "2.5.3",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "metric": "velocity Fisher plus fixed mu conditional-control Fisher",
+  "known_reward_gradient": "analytic",
+  "failure_oracle": "simulator and reporting only",
+  "input_sha256": {
+    "studies/reward_design/risky_progress/run_skill_factorial.py": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8",
+    "studies/reward_design/risky_progress/experience_ablation/config.toml": "1f005f7a021921d05a1514dbab715795fc1592a5156b5507a5f1c20fdf2a2321",
+    "lab/src/rl_lab/algorithms/risky_progress_factorial.py": "928ff426df644bfe9d6eebcfcad41c6e23413433a91fa053152016b730867a4a",
+    "lab/src/rl_lab/algorithms/risky_progress_skill.py": "5e121571f640c52d5f0b60eba2f7daf3aae043815fa71f933affb5fd25594bad",
+    "lab/src/rl_lab/algorithms/risky_progress_skill_sampled.py": "5b2ecb9467fcb53ecb57df66554922e2dc9dcf9e7a33fc204b92414d8731598e",
+    "lab/src/rl_lab/algorithms/risky_progress_distribution.py": "16cbaa74d79ddc38fbb74d5e1219de7dfb5feef2c350188daf54a1641f676831",
+    "lab/src/rl_lab/algorithms/risky_progress_natural.py": "6921b2d1d110bba4e91b81f035cd2d36fa87c3a4bee2130b8df82383ba0dbdc9",
+    "lab/src/rl_lab/algorithms/risky_progress_learning.py": "e4fb471179de17b7aea5f8d7a80798bcd772b5aad603fbba5204710a2a8f30d9",
+    "lab/src/rl_lab/envs/risky_progress.py": "11ca27d554c3c0d78fe89372d8be1aaa25bbc27b5b0c969795f9d53844ea76e6"
+  },
+  "seed_seconds": {
+    "2": 16.00897469976917,
+    "0": 16.130276400130242,
+    "1": 16.30368180014193,
+    "3": 16.52386899990961,
+    "4": 17.643487999681383,
+    "5": 17.596460199914873,
+    "6": 17.561923100147396,
+    "7": 17.695134999696165,
+    "9": 17.625133799854666,
+    "8": 17.752661100123078,
+    "10": 17.57561679976061,
+    "11": 17.756779400166124,
+    "12": 17.581512399949133,
+    "13": 17.604397700168192,
+    "14": 17.61032190034166,
+    "15": 17.68839729996398,
+    "16": 17.57258910033852,
+    "18": 17.539055299945176,
+    "17": 17.592814200092107,
+    "19": 17.404526900034398
+  },
+  "seed_pids": {
+    "2": 724,
+    "0": 34844,
+    "1": 28956,
+    "3": 18392,
+    "4": 724,
+    "5": 34844,
+    "6": 28956,
+    "7": 18392,
+    "9": 34844,
+    "8": 724,
+    "10": 28956,
+    "11": 18392,
+    "12": 34844,
+    "13": 724,
+    "14": 28956,
+    "15": 18392,
+    "16": 34844,
+    "18": 28956,
+    "17": 724,
+    "19": 18392
+  },
+  "seed_intervals": {
+    "2": [
+      3247269.830178,
+      3247285.8391527
+    ],
+    "0": [
+      3247269.7868792,
+      3247285.9171556
+    ],
+    "1": [
+      3247269.8141459,
+      3247286.1178277
+    ],
+    "3": [
+      3247269.8307769,
+      3247286.3546459
+    ],
+    "4": [
+      3247285.8404104,
+      3247303.4838984
+    ],
+    "5": [
+      3247285.9183726,
+      3247303.5148328
+    ],
+    "6": [
+      3247286.1191073,
+      3247303.6810304
+    ],
+    "7": [
+      3247286.3558867,
+      3247304.0510217
+    ],
+    "9": [
+      3247303.5159874,
+      3247321.1411212
+    ],
+    "8": [
+      3247303.4850725,
+      3247321.2377336
+    ],
+    "10": [
+      3247303.6822583,
+      3247321.2578751
+    ],
+    "11": [
+      3247304.0523086,
+      3247321.809088
+    ],
+    "12": [
+      3247321.1423602,
+      3247338.7238726
+    ],
+    "13": [
+      3247321.2389064,
+      3247338.8433041
+    ],
+    "14": [
+      3247321.259241,
+      3247338.8695629
+    ],
+    "15": [
+      3247321.8102757,
+      3247339.498673
+    ],
+    "16": [
+      3247338.7250296,
+      3247356.2976187
+    ],
+    "18": [
+      3247338.8707656,
+      3247356.4098209
+    ],
+    "17": [
+      3247338.844461,
+      3247356.4372752
+    ],
+    "19": [
+      3247339.4998874,
+      3247356.9044143
+    ]
+  },
+  "actual_maximum_concurrent_seeds": 4,
+  "elapsed_seconds": 88.9170483998023
+}
