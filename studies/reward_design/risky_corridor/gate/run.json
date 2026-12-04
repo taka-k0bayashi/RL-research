@@ -1,0 +1,144 @@
+{
+  "config": {
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "methods": [
+      "R0",
+      "R1"
+    ],
+    "updates": 120,
+    "environments": 128,
+    "evaluation_environments": 200,
+    "epochs": 4,
+    "learning_rate": 0.0003,
+    "failure_penalty": 20.0,
+    "horizon": 128,
+    "auxiliary_weight": 0.0,
+    "device": "cuda",
+    "checkpoint_interval": 20,
+    "minimum_progress": 35.0,
+    "minimum_improvement": 20.0,
+    "maximum_penalized_progress_ratio": 0.5,
+    "minimum_stationary_increase": 0.2
+  },
+  "inputs": {
+    "studies/reward_design/risky_corridor/run_experiment.py": "3bf1184ba519c97a220b351be30029c4a7cfd95b883a4c4df132e72812d5192a",
+    "studies/reward_design/risky_corridor/config.toml": "85651b100a94f4adda20ad2d2c23610c9f2646ef032266af863e51dae42330d0",
+    "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+    "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+  },
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX A2000",
+  "torch_version": "2.14.0+cu130",
+  "parallel_environments": 128,
+  "cpu_threads": 1,
+  "conditions": [
+    {
+      "seed": 0,
+      "method": "R0",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 4.359385013580322,
+      "allocated_steps": 1966080,
+      "executed_steps": 1911776,
+      "seconds": 104.31586050009355,
+      "last_checkpoint": "checkpoints/R0-seed0-step120.npz"
+    },
+    {
+      "seed": 0,
+      "method": "R1",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 3.557490348815918,
+      "allocated_steps": 1966080,
+      "executed_steps": 1955146,
+      "seconds": 98.3229914996773,
+      "last_checkpoint": "checkpoints/R1-seed0-step120.npz"
+    },
+    {
+      "seed": 1,
+      "method": "R0",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 4.3196330070495605,
+      "allocated_steps": 1966080,
+      "executed_steps": 1941428,
+      "seconds": 80.84918299969286,
+      "last_checkpoint": "checkpoints/R0-seed1-step120.npz"
+    },
+    {
+      "seed": 1,
+      "method": "R1",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 3.9699740409851074,
+      "allocated_steps": 1966080,
+      "executed_steps": 1956364,
+      "seconds": 73.12908830028027,
+      "last_checkpoint": "checkpoints/R1-seed1-step120.npz"
+    },
+    {
+      "seed": 2,
+      "method": "R0",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 4.373589515686035,
+      "allocated_steps": 1966080,
+      "executed_steps": 1918855,
+      "seconds": 78.22129229968414,
+      "last_checkpoint": "checkpoints/R0-seed2-step120.npz"
+    },
+    {
+      "seed": 2,
+      "method": "R1",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 3.3206546306610107,
+      "allocated_steps": 1966080,
+      "executed_steps": 1956133,
+      "seconds": 74.38308320008218,
+      "last_checkpoint": "checkpoints/R1-seed2-step120.npz"
+    },
+    {
+      "seed": 3,
+      "method": "R0",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 4.219885349273682,
+      "allocated_steps": 1966080,
+      "executed_steps": 1943066,
+      "seconds": 79.12096179975197,
+      "last_checkpoint": "checkpoints/R0-seed3-step120.npz"
+    },
+    {
+      "seed": 3,
+      "method": "R1",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 3.605421304702759,
+      "allocated_steps": 1966080,
+      "executed_steps": 1955909,
+      "seconds": 77.65459300018847,
+      "last_checkpoint": "checkpoints/R1-seed3-step120.npz"
+    },
+    {
+      "seed": 4,
+      "method": "R0",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 4.398133754730225,
+      "allocated_steps": 1966080,
+      "executed_steps": 1925137,
+      "seconds": 75.1447888999246,
+      "last_checkpoint": "checkpoints/R0-seed4-step120.npz"
+    },
+    {
+      "seed": 4,
+      "method": "R1",
+      "actual_device": "cuda:0",
+      "parameter_change_l2": 3.7125468254089355,
+      "allocated_steps": 1966080,
+      "executed_steps": 1955011,
+      "seconds": 79.06522890040651,
+      "last_checkpoint": "checkpoints/R1-seed4-step120.npz"
+    }
+  ],
+  "cuda_allocated_bytes": 25113088,
+  "elapsed_seconds": 823.4564701998606
+}

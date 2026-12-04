@@ -1,0 +1,50 @@
+{
+  "complete": true,
+  "stage": "checkpoint",
+  "seed": null,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "conditions": 1280,
+  "saved_states": 1281280,
+  "budget_iterations": 1280000,
+  "observations": 327680000,
+  "transitions_replayed": 0,
+  "effective_updates": 1105724,
+  "verification_source_sha256": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8",
+  "all_transitions_replayed": 1280000,
+  "reused_final_adaptation_conditions": 320,
+  "reused_scratch_conditions": 160,
+  "new_pretraining_observations": 0,
+  "input_sha256": {
+    "studies/reward_design/risky_progress/checkpoint_transfer/analyze_results.py": "6622b651de01dd265919fb438c93b09f8828c5e09bd8955e62279de7cd2b9586",
+    "studies/reward_design/risky_progress/checkpoint_transfer/manifest.json": "1960a84257c911baef8a5c82930964beee17509d8d537c3f1d42c07d757056e1",
+    "studies/reward_design/risky_progress/experience_ablation/manifest.json": "7a9f2f764b14599f42dbd9c2cdea054da85d0d67033705d6948c36b60f30244d",
+    "studies/reward_design/risky_progress/skill_transfer/manifest.json": "5bb7c6e7a9dd6e477fbfeb6a4df2814fe60bae2cd8807cde25313dae58f4d079",
+    "studies/reward_design/risky_progress/skill_transfer/scratch/manifest.json": "65879566c17d2a58a711c65e5fb5d792aa1ed1294a23548398117ca8fa631c87"
+  },
+  "limits": [
+    "Post-hoc checkpoint selection; no held-out validation of the selected duration.",
+    "Four known commands, independent policy forks; failures censored at1000 iterations.",
+    "Same optional pretraining cost and required original-task training cost are distinct accounting questions."
+  ]
+}

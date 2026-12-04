@@ -6,6 +6,7 @@
 | 分類 | 報告・用途 |
 | --- | --- |
 | 報酬設計 | [CarRacing：報酬設計と条件付き相対評価の研究報告](reward_design/car_racing/README.md)（2026-12-03、初期方策との追加比較を含む） |
+| 報酬設計研究の整理 | [報酬・目的達成・技能の関係、成立条件と反例](reward_design/RESEARCH_SUMMARY.md) |
 | 勾配の直接検証 | [Risky Progress：条件付き補正の作用と既存ログの再診断](reward_design/risky_progress/README.md) |
 | 勾配干渉と学習経路 | [Risky Progress：結合方策の長期学習と勾配干渉](reward_design/risky_progress/exact_learning/README.md) |
 | 学習規則と報酬の移行 | [Risky Progress：有限標本・共有MLP・制約化・補助減衰・多ステップの統合報告](reward_design/risky_progress/LEARNING_RESULTS.md) |
@@ -16,6 +17,8 @@
 | 技能訓練の経験予算 | [Risky Progress v3：有限標本・総経験数を揃えた比較](reward_design/risky_progress/reference_skill/sampled/README.md) |
 | 経験生成と技能目的 | [Risky Progress v3：2×2アブレーション、80条件](reward_design/risky_progress/experience_ablation/README.md) |
 | 技能の再利用と費用 | [Risky Progress v3：目的変更と事前学習なしを含む総経験数](reward_design/risky_progress/skill_transfer/README.md) |
+| 事前学習の長さ | [Risky Progress：途中checkpointと適応の総費用](reward_design/risky_progress/checkpoint_transfer/README.md) |
+| 動力学での学習可能性 | [Risky Corridor：停止を許す加速度・旋回制御と合格条件](reward_design/risky_corridor/README.md) |
 | 標準手法の再現 | [baselines](baselines/README.md) |
 | 論文の再現 | [papers](papers/README.md) |
 

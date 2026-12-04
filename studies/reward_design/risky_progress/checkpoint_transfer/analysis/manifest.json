@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/checkpoint_skill.csv": "fae2f8e4067ef72395830e7a34dd5bbca8e2de78d3faa026019e4471c47c7ea4",
+    "data/contrasts.csv": "ccbeeecfc9afa2aefdec720ac3407c5bf7575fec8e65c0a88d0234669221ab43",
+    "data/suites.csv": "5201d494a7ce3b8a1ab6b21b8f45cf44f7e599de311eac717fcbbef13d7501f4",
+    "data/summary.csv": "e12961de2b3e466c9f97a81b37d0c03358c42ac96b03b4368d3087c8ae8f5725",
+    "data/validation.json": "50da5cc8839fc31a909cffe575f5bf2528a1d4ec7708bd377805ab9b0eb31730",
+    "figures/checkpoints.png": "5e7d67c508b3f733b4627b2fb842cdea525c936bef602a282e42e262a0238dcc"
+  }
+}

@@ -1,0 +1,21 @@
+method,checkpoint_step,metric,contrast,successes,mean,lower95,upper95
+M00,100,total_observations,pretrained minus scratch,20,-47436.8,-59792.0,-35435.2
+M00,100,total_failures,pretrained minus scratch,20,-3188.7,-3961.3625,-2417.70625
+M00,250,total_observations,pretrained minus scratch,20,-73420.8,-84467.2,-62286.4
+M00,250,total_failures,pretrained minus scratch,20,-4973.3,-5664.425,-4298.33125
+M00,500,total_observations,pretrained minus scratch,20,-68544.0,-81308.8,-55360.0
+M00,500,total_failures,pretrained minus scratch,20,-4738.35,-5576.13125,-3857.00625
+M00,1000,total_observations,pretrained minus scratch,20,5696.0,-2278.4,13537.6
+M00,1000,total_failures,pretrained minus scratch,20,-2666.65,-3320.63125,-1999.55625
+M00,5000,total_observations,pretrained minus scratch,20,1029529.6,1021651.2,1037414.4
+M00,5000,total_failures,pretrained minus scratch,20,24626.6,23977.08125,25283.24375
+M11,100,total_observations,pretrained minus scratch,20,-82227.2,-91699.2,-72659.2
+M11,100,total_failures,pretrained minus scratch,20,-5038.75,-5623.31875,-4438.4375
+M11,250,total_observations,pretrained minus scratch,20,-142169.6,-151150.4,-132211.2
+M11,250,total_failures,pretrained minus scratch,20,-8819.4,-9414.60625,-8150.09375
+M11,500,total_observations,pretrained minus scratch,20,-121472.0,-129142.4,-113904.0
+M11,500,total_failures,pretrained minus scratch,20,-8932.7,-9445.6125,-8397.075
+M11,1000,total_observations,pretrained minus scratch,20,4300.8,-3553.6,12108.8
+M11,1000,total_failures,pretrained minus scratch,20,-6562.8,-7059.9625,-6045.05
+M11,5000,total_observations,pretrained minus scratch,20,1028288.0,1020459.2,1036057.6
+M11,5000,total_failures,pretrained minus scratch,20,13596.1,13068.91875,14140.7875

@@ -1,0 +1,18 @@
+{
+  "complete": true,
+  "stage": "checkpoint",
+  "seed": null,
+  "seeds": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "conditions": 256,
+  "saved_states": 256256,
+  "budget_iterations": 256000,
+  "observations": 65536000,
+  "transitions_replayed": 256000,
+  "effective_updates": 221654,
+  "verification_source_sha256": "0894038a3030de3815b439be827bc820bf4401427b1bd8def205040a7ed553d8"
+}

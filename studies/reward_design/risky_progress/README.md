@@ -1,5 +1,9 @@
 # Risky Progress：条件付き補正はどの勾配を除くか
 
+最終補足：[事前学習長と適応の総費用](checkpoint_transfer/README.md)。
+250更新のM11では、制御再学習ありの総経験が未学習対照を下回りました。
+方式追加は一区切りとし、[研究全体の整理](../RESEARCH_SUMMARY.md)と[Risky Corridor](../risky_corridor/README.md)へ進みます。
+
 最新の追加比較（2026-12-04）：[経験分布と技能目的の80条件](experience_ablation/README.md)と
 [目的変更・総経験数の880条件](skill_transfer/README.md)。
 混合経験と技能目的の組合せは技能の安全余裕を改善しましたが、新しい全4方式が全命令へ適応できました。

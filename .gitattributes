@@ -5,3 +5,7 @@ studies/reward_design/risky_progress/run_skill_factorial.py -text
 studies/reward_design/risky_progress/analyze_skill_factorial.py -text
 lab/src/rl_lab/algorithms/risky_progress_factorial.py -text
 lab/tests/test_risky_progress_factorial.py -text
+studies/reward_design/risky_progress/checkpoint_transfer/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+studies/reward_design/risky_corridor/** -text whitespace=trailing-space,space-before-tab,cr-at-eol
+lab/src/rl_lab/envs/risky_corridor.py -text
+lab/src/rl_lab/algorithms/risky_corridor_ppo.py -text

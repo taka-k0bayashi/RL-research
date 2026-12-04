@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "sha256": {
+    "data/evaluation_summary.csv": "6c799076c504c89c2b82cfbf6cb7226ef8b3fd1761df7f728c0bd580d5322bde",
+    "data/gates.json": "553ceb4c3adfc610babc830585a2c721ebf9788754d41d07fe346224b07b1415",
+    "data/nominal_actions.csv": "29b68245cb939c1653e7da51f5cec844aa0453df1ec9b6ed43488d0dbf11edf1",
+    "data/observational_speed_support.csv": "b5127eac8b6af4a83a851ab2feed5d5391f0d0559b0de9132e10d1bec44de2be",
+    "data/steering_probes.csv": "6a6abcc6cf1804f79e7ea77cc8d42e8ffeffd97c6fc52619a700da2cfc502caa",
+    "data/steering_summary.csv": "ecc752a5ef46d9922ff1f9263317a785d0b0fac5d756d27bafcef73394742e94",
+    "data/validation.json": "92262e022b81aabc64319b467cda746fa05dbc736a9ab1db8b80195b47cd9c53",
+    "figures/learning.png": "6a4180b658357f86d76fd12b34c53d2e90113fd3fe8505b5d76a69707cef0519",
+    "figures/steering.png": "1438fc1ab87328f59af134b6dc3120c671e87d69c42905fcf67a0bf2f83c2e51"
+  }
+}

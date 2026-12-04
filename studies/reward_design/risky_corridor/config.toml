@@ -1,0 +1,17 @@
+seeds = [0,1,2,3,4]
+methods = ["R0", "R1"]
+updates = 120
+environments = 128
+evaluation_environments = 200
+epochs = 4
+learning_rate = 0.0003
+failure_penalty = 20.0
+horizon = 128
+auxiliary_weight = 0.0
+device = "cuda"
+checkpoint_interval = 20
+# Gate decisions use every seed and curved courses, not only pooled averages.
+minimum_progress = 35.0
+minimum_improvement = 20.0
+maximum_penalized_progress_ratio = 0.5
+minimum_stationary_increase = 0.2

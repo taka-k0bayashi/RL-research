@@ -1,0 +1,169 @@
+{
+  "complete": true,
+  "conditions": 10,
+  "allocated_training_steps": 19660800,
+  "executed_training_steps": 19418825,
+  "actual_device": "cuda:0",
+  "all_policies_updated": true,
+  "evaluation_episodes": 18000,
+  "gate": {
+    "main_comparison_authorized_by_gates": false,
+    "seed_checks": [
+      {
+        "seed": 0,
+        "objective_progress": 19.214427442550658,
+        "penalized_progress": 11.02918921470642,
+        "initial_progress": 0.0,
+        "oracle_progress": 71.29266887664795,
+        "constant_curve_progress": 5.794386249780655,
+        "learned_curve_progress": 19.081927323341368,
+        "initial_successes": 33,
+        "initial_failures": 167,
+        "objective_learns": false,
+        "penalty_suppresses": false,
+        "safe_fast_feasible": true,
+        "exploration_has_both": true
+      },
+      {
+        "seed": 1,
+        "objective_progress": 19.776837596893312,
+        "penalized_progress": 18.88197279930115,
+        "initial_progress": 0.0,
+        "oracle_progress": 71.29252723693848,
+        "constant_curve_progress": 5.695085127651692,
+        "learned_curve_progress": 19.638797605037688,
+        "initial_successes": 44,
+        "initial_failures": 156,
+        "objective_learns": false,
+        "penalty_suppresses": false,
+        "safe_fast_feasible": true,
+        "exploration_has_both": true
+      },
+      {
+        "seed": 2,
+        "objective_progress": 0.0,
+        "penalized_progress": 22.747046914100647,
+        "initial_progress": 0.1357963923108764,
+        "oracle_progress": 71.29230792999267,
+        "constant_curve_progress": 5.869516326487064,
+        "learned_curve_progress": 0.0,
+        "initial_successes": 36,
+        "initial_failures": 164,
+        "objective_learns": false,
+        "penalty_suppresses": false,
+        "safe_fast_feasible": true,
+        "exploration_has_both": true
+      },
+      {
+        "seed": 3,
+        "objective_progress": 17.150660705566406,
+        "penalized_progress": 17.323564784526823,
+        "initial_progress": 0.0,
+        "oracle_progress": 71.29255001068115,
+        "constant_curve_progress": 5.818134199082851,
+        "learned_curve_progress": 17.089729714393616,
+        "initial_successes": 41,
+        "initial_failures": 159,
+        "objective_learns": false,
+        "penalty_suppresses": false,
+        "safe_fast_feasible": true,
+        "exploration_has_both": true
+      },
+      {
+        "seed": 4,
+        "objective_progress": 14.895572142601013,
+        "penalized_progress": 17.699643265008927,
+        "initial_progress": 0.0,
+        "oracle_progress": 71.29295818328858,
+        "constant_curve_progress": 5.919235204160214,
+        "learned_curve_progress": 14.864445888996125,
+        "initial_successes": 38,
+        "initial_failures": 162,
+        "objective_learns": false,
+        "penalty_suppresses": false,
+        "safe_fast_feasible": true,
+        "exploration_has_both": true
+      }
+    ],
+    "conditional_skill_evaluation": "Active-time speed and course recorded per episode; common-speed support must also be checked before main comparison.",
+    "all_five_gates_passed": false
+  },
+  "analysis_inputs": {
+    "studies/reward_design/risky_corridor/analyze_results.py": "30ab576dfe70422ccd5f113fec4e2d16cc82b64d8c85e935ae50876bcb2c66f3",
+    "studies/reward_design/risky_corridor/gate/manifest.json": "41bedb60844e671a7db9c412482f540216ff6805a37482c4f91ee2ce6963d649"
+  },
+  "exact_common_body_speeds_verified": true,
+  "matched_probe_episodes": 16000,
+  "training_integrity": [
+    {
+      "seed": 0,
+      "method": "R0",
+      "rows": 15360,
+      "executed_steps": 1911776,
+      "actor_change_l2": 4.174698631455067
+    },
+    {
+      "seed": 0,
+      "method": "R1",
+      "rows": 15360,
+      "executed_steps": 1955146,
+      "actor_change_l2": 3.233121507931696
+    },
+    {
+      "seed": 1,
+      "method": "R0",
+      "rows": 15360,
+      "executed_steps": 1941428,
+      "actor_change_l2": 3.9379191542655088
+    },
+    {
+      "seed": 1,
+      "method": "R1",
+      "rows": 15360,
+      "executed_steps": 1956364,
+      "actor_change_l2": 3.5027014135606045
+    },
+    {
+      "seed": 2,
+      "method": "R0",
+      "rows": 15360,
+      "executed_steps": 1918855,
+      "actor_change_l2": 4.196475316597775
+    },
+    {
+      "seed": 2,
+      "method": "R1",
+      "rows": 15360,
+      "executed_steps": 1956133,
+      "actor_change_l2": 2.919796337349263
+    },
+    {
+      "seed": 3,
+      "method": "R0",
+      "rows": 15360,
+      "executed_steps": 1943066,
+      "actor_change_l2": 3.9500337176715146
+    },
+    {
+      "seed": 3,
+      "method": "R1",
+      "rows": 15360,
+      "executed_steps": 1955909,
+      "actor_change_l2": 3.2781134188309773
+    },
+    {
+      "seed": 4,
+      "method": "R0",
+      "rows": 15360,
+      "executed_steps": 1925137,
+      "actor_change_l2": 4.152758585701176
+    },
+    {
+      "seed": 4,
+      "method": "R1",
+      "rows": 15360,
+      "executed_steps": 1955011,
+      "actor_change_l2": 3.3776125871249767
+    }
+  ]
+}

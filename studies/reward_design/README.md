@@ -2,6 +2,8 @@
 
 報酬が誘発する行動と、学習信号の補正方法を比較します。
 
+[研究全体の整理：報酬・目的達成・技能](RESEARCH_SUMMARY.md)では、成立条件・反例・費用の解釈と次の検証対象をまとめています。
+
 - [CarRacing：報酬設計と条件付き相対評価の研究報告](car_racing/README.md)
 - [Risky Progress：解析可能なモデルでの条件付き勾配診断](risky_progress/README.md)
 - [Risky Progress：結合方策の長期学習と勾配干渉](risky_progress/exact_learning/README.md)
@@ -13,3 +15,5 @@
 - [Risky Progress v3：総経験数を揃えた有限標本の技能比較](risky_progress/reference_skill/sampled/README.md)
 - [Risky Progress v3：経験分布と技能目的の2×2アブレーション](risky_progress/experience_ablation/README.md)
 - [Risky Progress v3：技能の再利用と事前学習を含む総経験数](risky_progress/skill_transfer/README.md)
+- [Risky Progress：途中checkpointによる学習長と総経験数の補足](risky_progress/checkpoint_transfer/README.md)
+- [Risky Corridor：動力学環境と本比較の合格条件](risky_corridor/README.md)
