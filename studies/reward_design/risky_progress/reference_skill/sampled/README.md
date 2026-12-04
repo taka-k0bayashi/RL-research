@@ -109,8 +109,8 @@ CPU/NumPyの単一プロセスで計算し、NNやGPU学習は使いません。
 実際の時間、実行環境、ソースSHAは[run.json](data/run.json)に保存しています。
 
 - [config.toml](config.toml)、[summary.csv](data/summary.csv)、[aggregate.csv](data/aggregate.csv)：設定、全seed、平均と標準偏差。
-- [learning.csv.gz](data/learning.csv.gz)：全反復の性能、速度確率、速度別失敗率、総経験数。
-- [states.npz](data/states.npz)：全座標、中間技能状態、全4枠の行動度数と失敗数、採否。
+- [learning.csv.gz](../../../../DATA.md)（外部データ：`data/learning.csv.gz`）：全反復の性能、速度確率、速度別失敗率、総経験数。
+- [states.npz](../../../../DATA.md)（外部データ：`data/states.npz`）：全座標、中間技能状態、全4枠の行動度数と失敗数、採否。
 - [final_skill.csv](data/final_skill.csv)：全seedの最終速度別技能。
 - [replay_checks.json](data/replay_checks.json)、[analysis.json](data/analysis.json)、[manifest.json](manifest.json)：全更新の再計算、経験数、制限、SHA。
 

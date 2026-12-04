@@ -55,8 +55,8 @@ uv run --project lab python studies/reward_design/risky_progress/adaptive_auxili
 ```
 
 CPU/NumPy・単一プロセス、約1.6秒です。
-[曲線](data/learning.csv.gz)、[全16条件](data/summary.csv)、[設定・入力SHA](data/run.json)、
-[最終状態](data/final_state.npz)、[manifest](manifest.json)を保存しています。
+[曲線](../../../DATA.md)（外部データ：`data/learning.csv.gz`）、[全16条件](data/summary.csv)、[設定・入力SHA](data/run.json)、
+[最終状態](../../../DATA.md)（外部データ：`data/final_state.npz`）、[manifest](manifest.json)を保存しています。
 本スクリプトは共通の制約実装を呼び出し、補助項の扱いだけを切り替えます。
 
 [統合報告](../LEARNING_RESULTS.md)

@@ -1,37 +1,41 @@
 # Risky Progress：条件付き補正はどの勾配を除くか
 
-最終補足：[事前学習長と適応の総費用](checkpoint_transfer/README.md)。
-250更新のM11では、制御再学習ありの総経験が未学習対照を下回りました。
-方式追加は一区切りとし、[研究全体の整理](../RESEARCH_SUMMARY.md)と[Risky Corridor](../risky_corridor/README.md)へ進みます。
+## 現在の結論
 
-最新の追加比較（2026-12-04）：[経験分布と技能目的の80条件](experience_ablation/README.md)と
-[目的変更・総経験数の880条件](skill_transfer/README.md)。
-混合経験と技能目的の組合せは技能の安全余裕を改善しましたが、新しい全4方式が全命令へ適応できました。
-制御を再学習できる場合、4命令への総経験は事前学習なしが最小で、事前学習費用の回収は確認できませんでした。
+Risky Progressは、目的達成量と失敗の関係を全列挙できる小規模モデルです。条件付き補正の作用は確認できましたが、共有パラメータの干渉や安全制約まで一般的に解決する手法とは確認できていません。
 
-先行する追加比較：[実行時の安全性と基準分布での技能](reference_skill/README.md)（正確勾配5条件）と
-[総経験数を揃えた有限標本比較](reference_skill/sampled/README.md)（25条件）。
-速度ごとに異なる制御が必要なv3で、現在の安全な行動選択と、未選択速度の技能を分離しました。
+| 確認したこと | 結果と限界 |
+| --- | --- |
+| 条件付き補正 | 独立方策では速度を下げる失敗勾配を除去。結合方策・多ステップでは目的の抑制を防げない反例があります。 |
+| 最適化と射影 | Natural Gradientで線形座標変換の影響を切り分けました。射影は目的を保護する場合がありますが、安全性を保証しません。 |
+| 技能学習と経験生成 | 両者を併用したM11は技能の安全余裕を改善。追加機構が技能獲得に不可欠という結果ではありません。 |
+| 事前学習の費用 | 5,000更新では費用を回収できず、250更新では制御再学習ありの総経験を削減。後者は事後的に選んだ長さで、完成した技能の即時再利用とは異なります。 |
 
-先行する追加比較：[期待値と分布の保護](distribution_protection/README.md)（36条件）と
-[制約付き最適化・回復更新](safety_comparison/README.md)（8条件）。
-非線形の失敗確率と自由な速度分布で条件付き補正とFisher射影を区別し、CPO型更新を安全性の対照に加えました。
+方式の追加は一区切りとしています。[研究全体の整理](../RESEARCH_SUMMARY.md)で証拠と反例をまとめ、動力学環境の[Risky Corridor](../risky_corridor/README.md)で学習可能性を検証しました。同環境の本比較は合格条件が未達のため未実施です。
 
-先行する追加比較：[Natural Gradientで方策のパラメータ化を切り分ける](natural_gradient/README.md)。
-正確なFisherによる56条件で、座標不変性・実KLを揃えた学習経路・P3の実行可能な最適解を検証しました。
+## 詳細報告の案内
 
-反復学習の結果は[統合報告：前進の保護・勾配干渉・報酬の移行](LEARNING_RESULTS.md)にまとめました。
-期待勾配・有限標本・共有MLP・制約化・補助減衰・多ステップMDPを、既存の診断から分離しています。
+| 調べたいこと | 報告 |
+| --- | --- |
+| 反復学習・勾配干渉 | [期待勾配による長期学習](exact_learning/README.md)、[有限標本・共有MLP・制約化・補助減衰・多ステップの統合報告](LEARNING_RESULTS.md) |
+| パラメータ化の影響 | [Natural GradientとFisher射影](natural_gradient/README.md) |
+| 期待値保護と分布保護の違い | [非線形の失敗確率と自由な速度分布](distribution_protection/README.md) |
+| 最終的な安全制約 | [CPO型・Primal-Dual・回復更新の比較](safety_comparison/README.md) |
+| 行動選択と技能の分離 | [基準分布での技能評価](reference_skill/README.md)、[総経験数を揃えた有限標本比較](reference_skill/sampled/README.md) |
+| 経験生成と技能目的の寄与 | [2×2アブレーション](experience_ablation/README.md) |
+| 技能再利用の価値と費用 | [目的変更と総経験数](skill_transfer/README.md)、[途中checkpointによる事前学習長の補足](checkpoint_transfer/README.md) |
 
-続編：[結合方策の長期学習と勾配干渉](exact_learning/README.md)では、
-4種類のパラメータ化と5種類の学習規則を、真の期待勾配による5,000回の更新で比較しています。
-本ページの既存診断とは別の実験です。
+各報告は条件・手法IDを個別に定義しています。保存済み生データの再解析には[外部データ](../../DATA.md)が必要な処理があります。
+
+## 初期診断：独立方策の条件付き勾配
+
+以下は2026-12-03に実施した初期診断です。後続研究を含む全体結論ではなく、このモデルと初期方策における作用を示します。
 
 実施日：2026-12-03。物理演算も長時間学習も使わず、期待値を全列挙できるモデルで
 通常評価・無条件相対評価・条件付き相対評価を比較しました。
 併せて、[CarRacingの既存結果](../car_racing/README.md)の診断ログを再集計しました。
 
-## 結果
+### 初期診断の結果
 
 **この独立方策では、条件付き補正が速度を下げる失敗勾配を除き、制御を改善する勾配を残すことを確認しました。**
 これは選んだモデルでの勾配の検証であり、CarRacingでの技能向上や、安全に走りながら停止を解消することの実証ではありません。
@@ -115,7 +119,7 @@ R0の共分散traceは0.01804から0.02252へ変わり、定数が相殺され�
 
 ![期待勾配と推定器の分散](figures/gradient_diagnostics.png)
 
-[推定器集計](data/estimator_summary.csv) / [全バッチの勾配](data/gradient_samples.csv) /
+[推定器集計](data/estimator_summary.csv) / [全バッチの勾配](../../DATA.md)（外部データ：`data/gradient_samples.csv`） /
 [共分散行列](data/estimator_covariance.csv)
 
 ## 小さな1回更新による作用の確認
@@ -167,9 +171,11 @@ R0とR1の報酬勾配は、理想的な独立オンポリシー標本なら同�
 既存の最終距離だけでは、補正なしR0が学習規則として優れていたとも、ノイズで初期方策に留まったとも断定できません。
 
 [集計CSV](data/car_racing_log_summary.csv) /
-[元ログ](../car_racing/trajectory_comparison/combined/data/training_diagnostics.csv)
+[元ログ](../../DATA.md)（外部データ：`../car_racing/trajectory_comparison/combined/data/training_diagnostics.csv`）
 
 ## 再現と検証範囲
+
+以下は初期診断の再実行手順です。既存CarRacingログの再集計も含むため、外部へ分離した元ログを復元した解析用チェックアウトで実行してください。各後続研究の再実行手順は上記の個別報告にあります。
 
 ```powershell
 uv run --project lab python studies/reward_design/risky_progress/run_diagnostics.py
@@ -180,9 +186,9 @@ uv run --project lab python -m unittest discover -s lab/tests -p test_risky_prog
 CPU上のNumPy float64による全列挙・小規模サンプリングで、NN学習はしていません。
 [実行設定・入力SHA256](data/run.json)と[成果物SHA256](manifest.json)を保存しています。
 
-今回実行したのは解析モデルでの勾配検証と、既存CarRacingログの再集計です。
+この初期診断で実行したのは解析モデルでの勾配検証と、既存CarRacingログの再集計です。
 CarRacingの同一方策からの新規1,024軌跡収集、成分別勾配・分散測定、開始位置の分散、
-報酬スケールの変更、新条件での学習・停止再現は未実施です。既存結果と混合していません。
+報酬スケールの変更、新条件での学習・停止再現はこの初期診断には含みません。後続の[追加診断](../car_racing/diagnostics/README.md)と[カーブ開始条件の比較](../car_racing/curve_learning/README.md)は別の報告として参照してください。
 独立方策での結果を、速度と技能が結合した方策や事後的な軌跡条件付けへ一般化することも未検証です。
 
 ## 追加確認：速度と制御が結合した方策

@@ -81,7 +81,7 @@ CSVの操作名`stop`はゼロ操作を表し、走行中の車両を停止さ�
 停止状態からの条件と、惰性だけで進む条件を混同しないための対照です。
 
 [開始地点の形状](data/start_geometry.csv) / [地点別・初速別の全結果](data/environment_probes.csv) /
-[集計](data/multi_start_summary.csv) / [リセット検証](data/reset_checks.csv) / [走行軌跡](data/paths.npz)
+[集計](data/multi_start_summary.csv) / [リセット検証](data/reset_checks.csv) / [走行軌跡](../../../DATA.md)（外部データ：`data/paths.npz`）
 
 ## 同じ固定方策・同じ経験の勾配診断
 
@@ -159,8 +159,8 @@ R0=49.6790162、R1/R2=49.6791449、R3=49.6792879でした。
 **「R0は全く更新されず、初期方策そのまま」とは言えません。**
 更新と評価距離の改善は別の事実として扱います。
 
-[成分別ノルム](data/gradient_components.csv) / [勾配ベクトル](data/gradient_vectors.npz) /
-[軌跡スコア](data/trajectory_scores.npz) / [標本分散](data/gradient_variance.csv) /
+[成分別ノルム](data/gradient_components.csv) / [勾配ベクトル](../../../DATA.md)（外部データ：`data/gradient_vectors.npz`） /
+[軌跡スコア](../../../DATA.md)（外部データ：`data/trajectory_scores.npz`） / [標本分散](data/gradient_variance.csv) /
 [目的を中心化した比較](data/centered_objective_comparison.csv) /
 [平均項の分解](data/R0_decomposition.csv) / [更新後の評価](data/one_step_cuda.csv) /
 [初期方策との差](data/policy_change.json)

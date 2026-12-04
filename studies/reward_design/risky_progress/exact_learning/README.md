@@ -153,7 +153,7 @@ uv run --project lab python studies/reward_design/risky_progress/exact_learning/
 ```
 
 - [config.toml](config.toml)：20条件の固定設定。
-- [learning.csv.gz](data/learning.csv.gz)：全状態、パラメータ、G/K/C、勾配ノルム・内積・cos、更新方向・更新量。
+- [learning.csv.gz](../../../DATA.md)（外部データ：`data/learning.csv.gz`）：全状態、パラメータ、G/K/C、勾配ノルム・内積・cos、更新方向・更新量。
   最終行は評価のみで `update_applied=False`, `update_norm=0` です。各状態から再開に必要なa,bを保存しています。
 - [summary.csv](data/summary.csv)：最終性能、経路の極値、初回成功・維持開始時点、低下回数。
 - [validation.json](data/validation.json)：全状態の有限性、SGD遷移、P3固定、C=G(1−K)、集計、D/E一致の確認。

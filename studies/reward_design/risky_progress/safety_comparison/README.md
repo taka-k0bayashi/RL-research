@@ -123,7 +123,7 @@ S1は今回そこまでの移行を速め、S2のような巨大な違反を残�
 CPU/NumPyの単一プロセスを使い、実時間・入力SHAは[run.json](data/run.json)に保存しています。
 
 - [config.toml](config.toml)、[summary.csv](data/summary.csv)：条件と主集計。
-- [learning.csv.gz](data/learning.csv.gz)、[states.npz](data/states.npz)：全状態、λ、移行係数、回復・拒否、実KL。
+- [learning.csv.gz](../../../DATA.md)（外部データ：`data/learning.csv.gz`）、[states.npz](../../../DATA.md)（外部データ：`data/states.npz`）：全状態、λ、移行係数、回復・拒否、実KL。
 - [feasible_optima.json](data/feasible_optima.json)：方策族ごとの最適値と計算根拠。
 - [historical_controls.csv](data/historical_controls.csv)：旧L1/L3との4条件の照合。
 - [safety_evaluation.csv](data/safety_evaluation.csv)：報告用許容値、目的gap、生の違反、達成維持時刻。

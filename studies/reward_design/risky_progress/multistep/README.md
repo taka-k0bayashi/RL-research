@@ -58,7 +58,7 @@ uv run --project lab python studies/reward_design/risky_progress/multistep/run_e
 ```
 
 CPU/NumPy・単一プロセス、約6.2秒です。
-[設定と入力SHA](data/run.json)、[全曲線](data/learning.csv.gz)、[全結果](data/summary.csv)、
+[設定と入力SHA](data/run.json)、[全曲線](../../../DATA.md)（外部データ：`data/learning.csv.gz`）、[全結果](data/summary.csv)、
 [manifest](manifest.json)を保存しています。
 [テスト](../../../../lab/tests/test_risky_progress_mdp.py)は吸収過程の閉形式、真の勾配、事後条件付き勾配を検証します。
 

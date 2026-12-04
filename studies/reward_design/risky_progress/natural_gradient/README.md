@@ -217,7 +217,7 @@ NNを使わないCPU/NumPyの単一プロセス計算です。本実行は計算
 既存の出力先への学習ログ上書きは拒否します。
 
 - [config.toml](config.toml)：両比較条件の設定。
-- [learning.csv.gz](data/learning.csv.gz)：全280,056状態の座標、G/K/C、Fisher、更新方向、実KL、実効更新・KL飽和フラグ。
+- [learning.csv.gz](../../../DATA.md)（外部データ：`data/learning.csv.gz`）：全280,056状態の座標、G/K/C、Fisher、更新方向、実KL、実効更新・KL飽和フラグ。
 - [summary.csv](data/summary.csv)：56条件の最終性能、経路の極値、成功維持時刻、実効更新、P3の実行可能性。
 - [invariance.csv](data/invariance.csv)：座標・分布・評価値の不変性。
 - [analysis.json](data/analysis.json)：過去の対照との一致、手法間同値性、実KL一致、再実行の由来。

@@ -150,8 +150,8 @@ CPU/NumPyの単一プロセスによる表形式の計算で、NN学習ではあ
 実時間・デバイス・ソースSHAは[run.json](data/run.json)にあります。
 
 - [config.toml](config.toml)、[summary.csv](data/summary.csv)：条件、最終値、経路の極値と到達時刻。
-- [learning.csv.gz](data/learning.csv.gz)、[conditional_skill.csv.gz](data/conditional_skill.csv.gz)：全反復の実行性能、技能、速度別の値。
-- [states.npz](data/states.npz)：全座標、追加技能更新後の中間状態、KL・採否・補正処理。
+- [learning.csv.gz](../../../DATA.md)（外部データ：`data/learning.csv.gz`）、[conditional_skill.csv.gz](../../../DATA.md)（外部データ：`data/conditional_skill.csv.gz`）：全反復の実行性能、技能、速度別の値。
+- [states.npz](../../../DATA.md)（外部データ：`data/states.npz`）：全座標、追加技能更新後の中間状態、KL・採否・補正処理。
 - [skill_snapshots.csv](data/skill_snapshots.csv)、[skill_acquisition.csv](data/skill_acquisition.csv)：未選択速度の技能と獲得時刻。
 - [analysis.json](data/analysis.json)、[manifest.json](manifest.json)：追加診断、限界、成果物のSHA。
 

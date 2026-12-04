@@ -52,7 +52,7 @@ uv run --project lab python studies/reward_design/risky_progress/shared_network/
 実行時間約87秒、50ネットワークをバッチ計算しました。CUDAが利用できなければ停止します。
 [run.json](data/run.json)に実GPU・割当量・設定・時間・入力SHA・最終checkpointパスとSHAがあります。
 重み・SGD状態・各seedのGPU RNG状態は `runs/risky-network-shared_network/` に1,000更新ごとに保存しました。
-重みはGit対象外です。[曲線](data/learning.csv.gz)、[全結果](data/summary.csv)、
+重みはGit対象外です。[曲線](../../../DATA.md)（外部データ：`data/learning.csv.gz`）、[全結果](data/summary.csv)、
 [集計](data/aggregate.csv)と[manifest](manifest.json)を保存しました。
 重みも検査する`--verify`には、run.jsonに記録したローカルcheckpointが必要です。
 モデル・射影・実GPU更新の[テスト](../../../../lab/tests/test_risky_progress_network.py)も実施しています。

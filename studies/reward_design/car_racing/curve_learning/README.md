@@ -107,7 +107,7 @@ tanh後の操作平均・標準偏差も各開始状態で8,192標本により�
 停止率100%という主評価の結果も、全地点で停止するという意味ではありません。
 
 [全5地点の初期値との差](data/holdout_comparison.csv) /
-[閉ループ・固定操作の比較](data/open_loop_comparison.csv) / [走行軌跡](data/open_loop_paths.npz)
+[閉ループ・固定操作の比較](data/open_loop_comparison.csv) / [走行軌跡](../../../DATA.md)（外部データ：`data/open_loop_paths.npz`）
 
 また、観測に基づく単純な追従制御では、主評価の急カーブでも約52〜104進み、8プローブすべて失敗しませんでした。
 これは手作りの制御則で、NNが学習した結果ではありませんが、同じ条件が物理的に走行可能なことを確認しています。
@@ -163,8 +163,8 @@ GのLOO勾配とのcosは、Hの未補正で+0.165、無条件LOOで−0.930、K
 元の方策は変更していません。等しいパラメータノルムは等しいKLを意味せず、Adamの長期学習とも異なります。
 
 [勾配の成分](data/curve_gradient_components.csv) / [標本分散](data/curve_gradient_variance.csv) /
-[1回更新](data/curve_gradient_one_step.csv) / [勾配ベクトル](data/curve_gradient_vectors.npz) /
-[軌跡スコア](data/curve_trajectory_scores.npz) / [条件と検証](data/curve_gradient_validation.json)
+[1回更新](data/curve_gradient_one_step.csv) / [勾配ベクトル](../../../DATA.md)（外部データ：`data/curve_gradient_vectors.npz`） /
+[軌跡スコア](../../../DATA.md)（外部データ：`data/curve_trajectory_scores.npz`） / [条件と検証](data/curve_gradient_validation.json)
 
 ## 理論への追加確認
 

@@ -168,9 +168,9 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 評価経験は上の訓練ステップ数へ含めていません。
 学習と環境のデバイスは実際に`cuda:0`で、最大割当メモリ25,113,088バイト、全10条件で重みの変化を確認しました。
 
-- [実行記録](gate/run.json)、[主データSHA](gate/manifest.json)、[評価エピソード](gate/data/evaluation.csv)、[実行検証](gate/verification.json)。
+- [実行記録](gate/run.json)、[主データSHA](gate/manifest.json)、[評価エピソード](../../DATA.md)（外部データ：`gate/data/evaluation.csv`）、[実行検証](gate/verification.json)。
 - [最終合否](analysis/data/gates.json)、[コース別評価](analysis/data/evaluation_summary.csv)、[観測された速度帯の支持](analysis/data/observational_speed_support.csv)。
-- [速度固定の全プローブ](analysis/data/steering_probes.csv)、[集計](analysis/data/steering_summary.csv)、[途中方策の定常状態での操作](analysis/data/nominal_actions.csv)。
+- [速度固定の全プローブ](../../DATA.md)（外部データ：`analysis/data/steering_probes.csv`）、[集計](analysis/data/steering_summary.csv)、[途中方策の定常状態での操作](analysis/data/nominal_actions.csv)。
 - [行数・ステップ数・Actor変化の照合](analysis/data/validation.json)、[解析SHA](analysis/manifest.json)。
 
 [研究全体の整理](../RESEARCH_SUMMARY.md)

@@ -123,8 +123,8 @@ CPU/NumPyの単一プロセス計算で、実際の時間と入力SHAは[run.jso
 
 - [config.toml](config.toml)：36条件とKL上限。
 - [summary.csv](data/summary.csv)：最終値、極値、成功維持時刻、実効更新数。
-- [learning.csv.gz](data/learning.csv.gz)：全状態のG/K/C、分散、両端確率、全速度確率、座標、実KL。
-- [states.npz](data/states.npz)：全座標と遷移を再検証できる配列。
+- [learning.csv.gz](../../../DATA.md)（外部データ：`data/learning.csv.gz`）：全状態のG/K/C、分散、両端確率、全速度確率、座標、実KL。
+- [states.npz](../../../DATA.md)（外部データ：`data/states.npz`）：全座標と遷移を再検証できる配列。
 - [initial_directions.csv](data/initial_directions.csv)、[component_updates.csv](data/component_updates.csv)：同一状態での排除方向と有限更新。
 - [curve_snapshots.csv](data/curve_snapshots.csv)、[method_comparison.csv](data/method_comparison.csv)：途中の性能と手法間の経路差。
 - [analysis.json](data/analysis.json)、[manifest.json](manifest.json)：実測の上限、限界、保存物のSHA。

@@ -4,7 +4,7 @@
 リポジトリです。Python / PyTorch / Gymnasiumを使用します。
 
 このREADMEには構成と使い方を記載します。研究の目的・実験条件・結果・考察は
-[studies](studies/README.md) を参照してください。
+[研究ガイド](studies/README.md) を参照してください。初めて読む場合は、そこに記載した順番で全体報告と個別実験を辿れます。
 
 ## セットアップ
 
@@ -109,7 +109,7 @@ uv run --project lab python -m tensorboard.main --logdir runs/<run-directory>
 # 既存A/Bを再利用して報酬の対照実験E/Fを順次実行し、完了後に研究報告を生成
 uv run --project lab python studies/reward_design/car_racing/reward_ablation/run_reward_ablation.py
 
-# 操作方式・探索設定の比較の比較、設定選択、軌跡単位の相対評価比較の比較、研究報告の保存まで順次実行・再開
+# 操作方式・探索設定の比較、設定選択、軌跡単位の比較、研究報告の保存まで順次実行・再開
 uv run --project lab python studies/reward_design/car_racing/run_remaining.py --device cuda
 
 # CUDAへ変更した既存runをGPUで再開
@@ -137,7 +137,10 @@ uv run --project lab distill-cartpole `
 
 ## 研究資料
 
-- [研究一覧](studies/README.md)
+詳細な数値配列・学習ログは外部アーカイブに分離しています。
+保存済みの実験を再解析する場合は、[実験データの復元手順](studies/DATA.md)を参照してください。
+
+- [研究ガイド・読む順番](studies/README.md)
 - [CarRacing：報酬設計と条件付き相対評価の統合研究報告](studies/reward_design/car_racing/README.md)
 - [標準手法の再現](studies/baselines/README.md)
 - [論文の再現](studies/papers/README.md)

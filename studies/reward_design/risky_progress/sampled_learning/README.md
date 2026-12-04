@@ -68,7 +68,7 @@ uv run --project lab python studies/reward_design/risky_progress/sampled_learnin
 
 実行はCPU/NumPy・単一プロセス、約52秒です。NN学習は含みません。
 全状態で性能指標と成功時刻を集計し、曲線は50更新間隔で保存します。
-[learning.csv.gz](data/learning.csv.gz)にパラメータ・G/K/C・更新量・単独グループ率、
+[learning.csv.gz](../../../DATA.md)（外部データ：`data/learning.csv.gz`）にパラメータ・G/K/C・更新量・単独グループ率、
 summary.csvに経路の極値・真の方向からのRMSEを保存しています。
 `checkpoints/` に1,000更新ごとのパラメータ、集計状態、RNG状態を保存します。
 チェックポイントの完了更新数と、同じ時点のログの全パラメータを照合済みです。

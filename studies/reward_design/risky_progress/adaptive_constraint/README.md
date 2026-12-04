@@ -57,8 +57,8 @@ uv run --project lab python studies/reward_design/risky_progress/adaptive_constr
 ```
 
 CPU/NumPy・単一プロセス、約1.2秒です。
-[run.json](data/run.json)に全設定と入力SHA、[曲線](data/learning.csv.gz)にG/K/C・Q・w・λ・更新量、
-[summary.csv](data/summary.csv)に全12条件と成功維持開始点、[最終状態](data/final_state.npz)にa,b,λを保存しました。
+[run.json](data/run.json)に全設定と入力SHA、[曲線](../../../DATA.md)（外部データ：`data/learning.csv.gz`）にG/K/C・Q・w・λ・更新量、
+[summary.csv](data/summary.csv)に全12条件と成功維持開始点、[最終状態](../../../DATA.md)（外部データ：`data/final_state.npz`）にa,b,λを保存しました。
 全保存物は[manifest](manifest.json)で検証します。
 
 [統合報告](../LEARNING_RESULTS.md)
