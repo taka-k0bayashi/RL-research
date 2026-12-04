@@ -56,3 +56,5 @@
 [Risky Corridorの報酬信号・信用割当・クリッピングの切り分け](reward_design/risky_corridor/signal_ablation/README.md)を追加しました。
 
 [Risky Corridorの失敗Critic・GAE・軌跡baseline比較](reward_design/risky_corridor/failure_estimation/README.md)を追加しました。
+
+[Risky Corridorのブートストラップ誤差・固定target・外乱下の比較](reward_design/risky_corridor/bootstrap_audit/README.md)を追加しました。

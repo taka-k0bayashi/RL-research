@@ -1,0 +1,26 @@
+{
+  "train": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "conditions": 70,
+    "new_conditions": 50,
+    "reused_conditions": 20,
+    "updates_per_condition": 120,
+    "adam_deltas_verified": true
+  },
+  "gradients": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "gradient_panels": 7,
+    "gradient_rows": 42,
+    "reference_replicates": 4,
+    "reference_episodes": 16384,
+    "estimator_batches": 256,
+    "gradient_statistics_verified": true
+  },
+  "feasibility": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "feasible": true
+  }
+}

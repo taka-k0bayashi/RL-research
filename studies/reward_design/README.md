@@ -25,3 +25,5 @@
 - [Risky Corridor：報酬信号・信用割当・クリッピングの切り分け](risky_corridor/signal_ablation/README.md)
 
 - [Risky Corridor：失敗Critic・GAE・軌跡baselineと正規化](risky_corridor/failure_estimation/README.md)
+
+- [Risky Corridor：ブートストラップ誤差・固定target・外乱下の比較](risky_corridor/bootstrap_audit/README.md)

@@ -182,3 +182,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 通常PPOと信号分離の差は、追加の[報酬信号・信用割当・クリッピングの切り分け](signal_ablation/README.md)で検証しました。
 
 失敗信号の原因切り分けは、[失敗Critic・GAE・軌跡baselineと正規化の比較](failure_estimation/README.md)に記載しています。
+
+不正確な失敗Criticによる停止仮説は、[勾配参照・固定target・外乱下の追加検証](bootstrap_audit/README.md)で調べています。
