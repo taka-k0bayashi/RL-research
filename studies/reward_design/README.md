@@ -23,3 +23,5 @@
 - [Risky Corridor：失敗罰の再検証と条件付きの本比較](risky_corridor/penalty_retest/README.md)
 
 - [Risky Corridor：報酬信号・信用割当・クリッピングの切り分け](risky_corridor/signal_ablation/README.md)
+
+- [Risky Corridor：失敗Critic・GAE・軌跡baselineと正規化](risky_corridor/failure_estimation/README.md)

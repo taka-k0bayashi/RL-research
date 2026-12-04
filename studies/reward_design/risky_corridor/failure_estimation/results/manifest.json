@@ -1,0 +1,14 @@
+{
+  "evaluation.csv": "5df1c85eb56e428ffd538049b80791427be12e29055c003f0b444a117a556091",
+  "final_summary.csv": "eb2328f7a1471ed9a14b59db72f13fa77bf86a5a37dae456e7caaae274024b70",
+  "independent_evaluation.csv": "3d7de69d35a296a68c36d2d58c3326c55c5e20546201cce5d3a43d7e2a925d01",
+  "independent_evaluation_summary.csv": "4ff600dc2644a173350f68ce2f2ee7bdbf01c35d18f2e1f463de90663ba6434e",
+  "learning_curves.png": "2341c63abd5f62a02371247af65f814f0ec289bb480f4a6280cbd2d3c9e69039",
+  "paired_gradients.csv": "f175d9c26551c8b68ce864ece05c107b940b43c5ebbd41b572fb39b2a4a53bd0",
+  "period_summary.csv": "76f5f723f47ed704a1a93e09009a1a89ef91c67498fba9fc9eb3fca8ee47c338",
+  "provenance.json": "0e4b505250f29c3f90313a6f3742e7671e58ccd97260c88fb24d0d0ccd3af14e",
+  "RESULTS.md": "bb929bf19700ee5efd5a577a95550cddaba46379672db1d059b233d941c822d8",
+  "training_diagnostics_dynamic.csv": "e4cf0a57dd289b4da996ca3b9eb62164bf320b8b2fc02928f7bbd7578a1732bc",
+  "training_diagnostics_fixed.csv": "e6c6c091aaddea427b6353258bcfa4c892ae6bfec41b33f55e8c1e2a2048f69f",
+  "verification.json": "ec9fa46796dd3949243bdcb762f5aa80726ff1fa51138135dd9799b398844b2e"
+}

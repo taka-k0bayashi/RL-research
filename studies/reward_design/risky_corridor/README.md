@@ -180,3 +180,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 追加の[失敗罰の再検証・条件付きの本比較](penalty_retest/README.md)は、時間観測を修正した別設定での結果です。
 
 通常PPOと信号分離の差は、追加の[報酬信号・信用割当・クリッピングの切り分け](signal_ablation/README.md)で検証しました。
+
+失敗信号の原因切り分けは、[失敗Critic・GAE・軌跡baselineと正規化の比較](failure_estimation/README.md)に記載しています。
