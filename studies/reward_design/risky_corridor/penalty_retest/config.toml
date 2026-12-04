@@ -1,0 +1,14 @@
+seeds = [0, 1, 2, 3, 4]
+updates = 120
+environments = 128
+evaluation_environments = 200
+epochs = 4
+learning_rate = 0.0003
+failure_penalty = 20.0
+gae_lambda = 0.95
+critic_time = true
+baseline_arm = "P01"
+checkpoint_interval = 20
+dual_learning_rate = 0.1
+failure_constraint = 0.05
+speed_boundaries = [0.5, 1.5, 3.0]

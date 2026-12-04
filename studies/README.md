@@ -44,8 +44,11 @@
 | 技能の再利用と費用 | [Risky Progress v3：目的変更と事前学習なしを含む総経験数](reward_design/risky_progress/skill_transfer/README.md) |
 | 事前学習の長さ | [Risky Progress：途中checkpointと適応の総費用](reward_design/risky_progress/checkpoint_transfer/README.md) |
 | 動力学での学習可能性 | [Risky Corridor：停止を許す加速度・旋回制御と合格条件](reward_design/risky_corridor/README.md) |
+| 減速方策の原因診断 | [Risky Corridor：操作介入・探索ノイズ・Critic時間観測×GAE](reward_design/risky_corridor/learning_diagnostics/README.md) |
 | 標準手法の再現 | [baselines](baselines/README.md) |
 | 論文の再現 | [papers](papers/README.md) |
 
 研究報告のデータと図は各研究ディレクトリに保存します。
 大きなモデルやTensorBoardイベントはGit管理対象外の `runs/` に保存します。
+
+[学習可能な設定での失敗罰の再検証と条件付きの本比較](reward_design/risky_corridor/penalty_retest/README.md)を追加しました。

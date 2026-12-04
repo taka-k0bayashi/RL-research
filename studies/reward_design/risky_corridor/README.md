@@ -1,5 +1,7 @@
 # Risky Corridor：技能が必要な動力学環境の合格条件
 
+追加の[減速方策の介入診断とCritic・GAE比較](learning_diagnostics/README.md)を実施しました。以下は元の事前検証の結果です。
+
 2026-12-04。報酬の最大化、目的の達成、目的を実行する技能を分けて調べるための環境です。
 Box2DやMuJoCoを使わず、PyTorchで2次元運動を並列計算します。
 Risky Progressのように速度と制御を別々の離散行動として選ぶのではなく、加速度と旋回速度の結果として前進が生じます。
@@ -174,3 +176,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 - [行数・ステップ数・Actor変化の照合](analysis/data/validation.json)、[解析SHA](analysis/manifest.json)。
 
 [研究全体の整理](../RESEARCH_SUMMARY.md)
+
+追加の[失敗罰の再検証・条件付きの本比較](penalty_retest/README.md)は、時間観測を修正した別設定での結果です。

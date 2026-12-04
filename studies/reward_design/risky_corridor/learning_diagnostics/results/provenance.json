@@ -1,0 +1,137 @@
+{
+  "analysis_source_sha256": "4e61d3b8d27e70d83be9f0484922a943121f929f0a6a70f5253fa739854189d1",
+  "inputs": {
+    "diagnose": {
+      "config": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "updates": 120,
+        "environments": 128,
+        "evaluation_environments": 200,
+        "epochs": 4,
+        "learning_rate": 0.0003,
+        "kl_reference": 0.001,
+        "noise_scales": [
+          0.0,
+          0.25,
+          0.5,
+          1.0
+        ],
+        "probe_speeds": [
+          1.0,
+          2.0,
+          3.0,
+          4.5
+        ],
+        "q_replicates": 200,
+        "q_speeds": [
+          0.0,
+          1.0,
+          3.0,
+          4.5
+        ],
+        "q_remaining": [
+          128,
+          64,
+          16
+        ],
+        "checkpoint_interval": 20
+      },
+      "inputs": {
+        "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "fd82055928dfa0cde163d48c6666275113a076992b74156fb0a863ef6d524088",
+        "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+        "studies/reward_design/risky_corridor/learning_diagnostics/config.toml": "73d11771d5ead4a651be570f7baf17c870f090be2f507d68f00c13f53e7a8e57",
+        "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+        "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+      },
+      "mode": "diagnose",
+      "device": "cuda:0",
+      "device_name": "NVIDIA RTX A2000",
+      "torch_version": "2.14.0+cu130",
+      "seconds": 210.443481419,
+      "cuda_allocated_bytes": 16343552
+    },
+    "train": {
+      "config": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "updates": 120,
+        "environments": 128,
+        "evaluation_environments": 200,
+        "epochs": 4,
+        "learning_rate": 0.0003,
+        "kl_reference": 0.001,
+        "noise_scales": [
+          0.0,
+          0.25,
+          0.5,
+          1.0
+        ],
+        "probe_speeds": [
+          1.0,
+          2.0,
+          3.0,
+          4.5
+        ],
+        "q_replicates": 200,
+        "q_speeds": [
+          0.0,
+          1.0,
+          3.0,
+          4.5
+        ],
+        "q_remaining": [
+          128,
+          64,
+          16
+        ],
+        "checkpoint_interval": 20
+      },
+      "inputs": {
+        "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "cdb567e594f80dbcd356ea6ea79124a813aa139070605ebe7c79770f273d661e",
+        "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+        "studies/reward_design/risky_corridor/learning_diagnostics/config.toml": "73d11771d5ead4a651be570f7baf17c870f090be2f507d68f00c13f53e7a8e57",
+        "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+        "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+      },
+      "mode": "train",
+      "device": "cuda:0",
+      "device_name": "NVIDIA RTX A2000",
+      "torch_version": "2.14.0+cu130",
+      "seconds": 1365.393823182,
+      "cuda_allocated_bytes": 28807168
+    }
+  },
+  "checkpoint_inputs": {
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed0-step0.npz": "180d0d433493eb91b1a08616625f4b95a7112e873ec3c6115ef63d1b904d08af",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed0-step120.npz": "87048debebd247cbcb47e52bdd5d909e0321f6dd1c4170268f30328c5b1b085d",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed1-step0.npz": "25f1b0c369a28a1e98edfd643b00ac7e1ad224f17ba7e0cb4dbff8294f5973ae",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed1-step120.npz": "b26a6c4adde85660af8e4a3626a74e8bcb2e1ad02b1b023ca07fc3d70fdcdcd6",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed2-step0.npz": "28a42776236ba6c084d9b4584f0f765108aab1757f081a751287bd6597cf904a",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed2-step120.npz": "4f7f476fa4aa9a829b9e9ab60ad7e4d0041aef65aca21bd217d7aa054e67520e",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed3-step0.npz": "654a7931dc35bf79a4c5fdfba7cbe721a026b6739c3389624e735c3187aba3c6",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed3-step120.npz": "b4ce99dfa453dee967c7c89f382379ecd7c83e8d80e1bbea4346c54d50c80d22",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed4-step0.npz": "479220cf206c9af73eb2ecb481ce3b46ad533d6ec6401995b64d8aaeb5baec16",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R0-seed4-step120.npz": "ae1b86a3a11d427f2b4b880ae7afa80969417e2727d8a3ef7baed82e46283136",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed0-step0.npz": "180d0d433493eb91b1a08616625f4b95a7112e873ec3c6115ef63d1b904d08af",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed0-step120.npz": "3b9fe805287fbbf059865142a78269c1b78be16be42df2c54ed153624df3f05b",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed1-step0.npz": "25f1b0c369a28a1e98edfd643b00ac7e1ad224f17ba7e0cb4dbff8294f5973ae",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed1-step120.npz": "536754abb348627d6cb59eb1468488e58d80a51f27a8297eddf2c09146be7747",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed2-step0.npz": "28a42776236ba6c084d9b4584f0f765108aab1757f081a751287bd6597cf904a",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed2-step120.npz": "b223d85180cf218b2719cffd9a42a3b2a971315db8d7055c2c9647d9314fd7ef",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed3-step0.npz": "654a7931dc35bf79a4c5fdfba7cbe721a026b6739c3389624e735c3187aba3c6",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed3-step120.npz": "b0aa1ca5f56aa2d22769320f85cc2db6452a544388d3ed95ece024a28dbbbfec",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed4-step0.npz": "479220cf206c9af73eb2ecb481ce3b46ad533d6ec6401995b64d8aaeb5baec16",
+    "studies/reward_design/risky_corridor/gate/checkpoints/R1-seed4-step120.npz": "72c919cfcd5525f8de007a39774d0e9c466325dc203608400999a4e03f158a04"
+  }
+}

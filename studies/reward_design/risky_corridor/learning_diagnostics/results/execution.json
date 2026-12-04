@@ -1,0 +1,318 @@
+{
+  "diagnose": {
+    "config": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "updates": 120,
+      "environments": 128,
+      "evaluation_environments": 200,
+      "epochs": 4,
+      "learning_rate": 0.0003,
+      "kl_reference": 0.001,
+      "noise_scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "probe_speeds": [
+        1.0,
+        2.0,
+        3.0,
+        4.5
+      ],
+      "q_replicates": 200,
+      "q_speeds": [
+        0.0,
+        1.0,
+        3.0,
+        4.5
+      ],
+      "q_remaining": [
+        128,
+        64,
+        16
+      ],
+      "checkpoint_interval": 20
+    },
+    "inputs": {
+      "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "fd82055928dfa0cde163d48c6666275113a076992b74156fb0a863ef6d524088",
+      "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+      "studies/reward_design/risky_corridor/learning_diagnostics/config.toml": "73d11771d5ead4a651be570f7baf17c870f090be2f507d68f00c13f53e7a8e57",
+      "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+      "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+    },
+    "mode": "diagnose",
+    "device": "cuda:0",
+    "device_name": "NVIDIA RTX A2000",
+    "torch_version": "2.14.0+cu130",
+    "seconds": 210.443481419,
+    "cuda_allocated_bytes": 16343552
+  },
+  "train": {
+    "config": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "updates": 120,
+      "environments": 128,
+      "evaluation_environments": 200,
+      "epochs": 4,
+      "learning_rate": 0.0003,
+      "kl_reference": 0.001,
+      "noise_scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "probe_speeds": [
+        1.0,
+        2.0,
+        3.0,
+        4.5
+      ],
+      "q_replicates": 200,
+      "q_speeds": [
+        0.0,
+        1.0,
+        3.0,
+        4.5
+      ],
+      "q_remaining": [
+        128,
+        64,
+        16
+      ],
+      "checkpoint_interval": 20
+    },
+    "inputs": {
+      "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "cdb567e594f80dbcd356ea6ea79124a813aa139070605ebe7c79770f273d661e",
+      "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+      "studies/reward_design/risky_corridor/learning_diagnostics/config.toml": "73d11771d5ead4a651be570f7baf17c870f090be2f507d68f00c13f53e7a8e57",
+      "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+      "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+    },
+    "mode": "train",
+    "device": "cuda:0",
+    "device_name": "NVIDIA RTX A2000",
+    "torch_version": "2.14.0+cu130",
+    "seconds": 1365.393823182,
+    "cuda_allocated_bytes": 28807168
+  },
+  "training_conditions": [
+    {
+      "arm": "P00",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.014252185821533,
+      "executed_steps": 1911829,
+      "allocated_steps": 1966080,
+      "seconds": 71.80111272000005
+    },
+    {
+      "arm": "P00",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.272658824920654,
+      "executed_steps": 1943664,
+      "allocated_steps": 1966080,
+      "seconds": 70.06373565000001
+    },
+    {
+      "arm": "P00",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 3.786311626434326,
+      "executed_steps": 1923478,
+      "allocated_steps": 1966080,
+      "seconds": 69.545776338
+    },
+    {
+      "arm": "P00",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 3.532636880874634,
+      "executed_steps": 1946125,
+      "allocated_steps": 1966080,
+      "seconds": 69.27555093399997
+    },
+    {
+      "arm": "P00",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 3.951824188232422,
+      "executed_steps": 1924110,
+      "allocated_steps": 1966080,
+      "seconds": 69.58715314000005
+    },
+    {
+      "arm": "P01",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 6.177270412445068,
+      "executed_steps": 1888551,
+      "allocated_steps": 1966080,
+      "seconds": 69.63866024100003
+    },
+    {
+      "arm": "P01",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.677799701690674,
+      "executed_steps": 1938422,
+      "allocated_steps": 1966080,
+      "seconds": 70.222639802
+    },
+    {
+      "arm": "P01",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.860086441040039,
+      "executed_steps": 1918256,
+      "allocated_steps": 1966080,
+      "seconds": 70.674952878
+    },
+    {
+      "arm": "P01",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.4255266189575195,
+      "executed_steps": 1936028,
+      "allocated_steps": 1966080,
+      "seconds": 69.18806688299992
+    },
+    {
+      "arm": "P01",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.744000434875488,
+      "executed_steps": 1909109,
+      "allocated_steps": 1966080,
+      "seconds": 67.33084827700009
+    },
+    {
+      "arm": "P10",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.041403770446777,
+      "executed_steps": 1913854,
+      "allocated_steps": 1966080,
+      "seconds": 66.56327587999999
+    },
+    {
+      "arm": "P10",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 3.8471055030822754,
+      "executed_steps": 1917900,
+      "allocated_steps": 1966080,
+      "seconds": 66.58186680599988
+    },
+    {
+      "arm": "P10",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 3.6572277545928955,
+      "executed_steps": 1910161,
+      "allocated_steps": 1966080,
+      "seconds": 66.84625898299987
+    },
+    {
+      "arm": "P10",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.026816368103027,
+      "executed_steps": 1919616,
+      "allocated_steps": 1966080,
+      "seconds": 66.63081130399996
+    },
+    {
+      "arm": "P10",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 3.53878116607666,
+      "executed_steps": 1916340,
+      "allocated_steps": 1966080,
+      "seconds": 66.5614971299999
+    },
+    {
+      "arm": "P11",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.234798908233643,
+      "executed_steps": 1914264,
+      "allocated_steps": 1966080,
+      "seconds": 66.9397780490001
+    },
+    {
+      "arm": "P11",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.338258266448975,
+      "executed_steps": 1919462,
+      "allocated_steps": 1966080,
+      "seconds": 67.0484391739999
+    },
+    {
+      "arm": "P11",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.89311408996582,
+      "executed_steps": 1913816,
+      "allocated_steps": 1966080,
+      "seconds": 66.83787369100014
+    },
+    {
+      "arm": "P11",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.167352676391602,
+      "executed_steps": 1917193,
+      "allocated_steps": 1966080,
+      "seconds": 67.09075852499996
+    },
+    {
+      "arm": "P11",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.088861465454102,
+      "executed_steps": 1911707,
+      "allocated_steps": 1966080,
+      "seconds": 66.78220072499994
+    }
+  ],
+  "analysis_seconds": 13.84216860000015,
+  "platform": "Ubuntu WSL; historical Windows policies are evaluated separately",
+  "raw_output": "runs/corridor-learning-diagnostics/",
+  "science_scope": "Primary intervention and 2x2 diagnostics; conditional follow-up experiments are not complete"
+}

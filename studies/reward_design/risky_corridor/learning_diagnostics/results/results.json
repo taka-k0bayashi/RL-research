@@ -1,0 +1,30 @@
+{
+  "arms": {
+    "P00": {
+      "passed": 0,
+      "sustained": 0,
+      "progress": 16.96455020904541
+    },
+    "P01": {
+      "passed": 5,
+      "sustained": 5,
+      "progress": 73.60753784179687
+    },
+    "P10": {
+      "passed": 5,
+      "sustained": 5,
+      "progress": 70.9140411376953
+    },
+    "P11": {
+      "passed": 5,
+      "sustained": 5,
+      "progress": 74.55557708740234
+    }
+  },
+  "all_requested_primary_conditions_complete": true,
+  "platform": "Ubuntu WSL, CUDA",
+  "historical_platform": "Windows, CUDA",
+  "baseline_rerun": true,
+  "r1_retest_authorized": true,
+  "additional_noise_optimizer_experiment_needed": false
+}

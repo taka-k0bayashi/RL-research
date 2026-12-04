@@ -17,3 +17,7 @@
 - [Risky Progress v3：技能の再利用と事前学習を含む総経験数](risky_progress/skill_transfer/README.md)
 - [Risky Progress：途中checkpointによる学習長と総経験数の補足](risky_progress/checkpoint_transfer/README.md)
 - [Risky Corridor：動力学環境と本比較の合格条件](risky_corridor/README.md)
+
+- [Risky Corridor：減速方策の介入診断とCritic・GAE比較](risky_corridor/learning_diagnostics/README.md)
+
+- [Risky Corridor：失敗罰の再検証と条件付きの本比較](risky_corridor/penalty_retest/README.md)

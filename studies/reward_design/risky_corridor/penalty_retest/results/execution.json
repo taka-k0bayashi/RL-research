@@ -1,0 +1,217 @@
+{
+  "runs": [
+    {
+      "config": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "updates": 120,
+        "environments": 128,
+        "evaluation_environments": 200,
+        "epochs": 4,
+        "learning_rate": 0.0003,
+        "failure_penalty": 20.0,
+        "gae_lambda": 0.95,
+        "critic_time": true,
+        "baseline_arm": "P01",
+        "checkpoint_interval": 20,
+        "dual_learning_rate": 0.1,
+        "failure_constraint": 0.05,
+        "speed_boundaries": [
+          0.5,
+          1.5,
+          3.0
+        ]
+      },
+      "inputs": {
+        "studies/reward_design/risky_corridor/penalty_retest/run_experiment.py": "d34559cc70322bb43be038f137493e766dbb3e9348d1ab889d2e82deb2841c98",
+        "studies/reward_design/risky_corridor/penalty_retest/learner.py": "9d7374b56e465afb227f4e0e4d8794dd327224d4f3b0b6d9a0b105f238e72a9e",
+        "studies/reward_design/risky_corridor/penalty_retest/config.toml": "5c3233f8c82fa36a7ee40ac3d76196e3cffa7cb090d5a9a46df538598011b4cb",
+        "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+        "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "cdb567e594f80dbcd356ea6ea79124a813aa139070605ebe7c79770f273d661e",
+        "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+        "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+      },
+      "methods": [
+        "R1",
+        "PPO_standard"
+      ],
+      "device": "cuda:0",
+      "torch_version": "2.14.0+cu130",
+      "python_version": "3.13.15 (main, Sep 29 2026, 15:01:28) [Clang 22.1.3 ]",
+      "device_name": "NVIDIA RTX A2000",
+      "conditions": [
+        {
+          "method": "R1",
+          "seed": 0,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 5.3130998611450195,
+          "executed_steps": 1953841,
+          "allocated_steps": 1966080,
+          "seconds": 72.968417747
+        },
+        {
+          "method": "PPO_standard",
+          "seed": 0,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 5.184485912322998,
+          "executed_steps": 1957673,
+          "allocated_steps": 1966080,
+          "seconds": 71.84228173400001
+        },
+        {
+          "method": "R1",
+          "seed": 1,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 5.623629570007324,
+          "executed_steps": 1956064,
+          "allocated_steps": 1966080,
+          "seconds": 71.03191910000001
+        },
+        {
+          "method": "PPO_standard",
+          "seed": 1,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 4.74664831161499,
+          "executed_steps": 1958234,
+          "allocated_steps": 1966080,
+          "seconds": 70.90328094100002
+        },
+        {
+          "method": "R1",
+          "seed": 2,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 5.2370781898498535,
+          "executed_steps": 1952348,
+          "allocated_steps": 1966080,
+          "seconds": 71.72863622200003
+        },
+        {
+          "method": "PPO_standard",
+          "seed": 2,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 4.5601725578308105,
+          "executed_steps": 1957072,
+          "allocated_steps": 1966080,
+          "seconds": 71.473022324
+        },
+        {
+          "method": "R1",
+          "seed": 3,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 4.802606105804443,
+          "executed_steps": 1954871,
+          "allocated_steps": 1966080,
+          "seconds": 70.892797831
+        },
+        {
+          "method": "PPO_standard",
+          "seed": 3,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 4.940743923187256,
+          "executed_steps": 1957762,
+          "allocated_steps": 1966080,
+          "seconds": 70.889894164
+        },
+        {
+          "method": "R1",
+          "seed": 4,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 5.145124435424805,
+          "executed_steps": 1953378,
+          "allocated_steps": 1966080,
+          "seconds": 71.22304328999996
+        },
+        {
+          "method": "PPO_standard",
+          "seed": 4,
+          "updates": 120,
+          "device": "cuda:0",
+          "actor_change_l2": 4.725052833557129,
+          "executed_steps": 1958083,
+          "allocated_steps": 1966080,
+          "seconds": 71.42074438399993
+        }
+      ],
+      "baseline_checkpoint_inputs": {
+        "P01-seed0-step120.npz": "df0f652ea3d4bfc87095025afbcfac12a717b2c6b549146bbaacf0b947906501",
+        "P01-seed1-step120.npz": "63315da288a7c4887c24c9d64f50de426e15e38dc7a89c7cb1482bd69bfecab2",
+        "P01-seed2-step120.npz": "493854eb1ccbd7ba66b48c2a42526adb51292dc418e5867ed0c1a2da08679c56",
+        "P01-seed3-step120.npz": "4b0e1c5edb1b75637492becaa61448c3becdeea9c7b713ce798291473102c878",
+        "P01-seed4-step120.npz": "7ab5a4d4b1c20464f6b5d4508880283ee52569e9a125149e201fadecced6d9e5"
+      },
+      "seconds": 725.327911349,
+      "cuda_allocated_bytes": 22348288
+    }
+  ],
+  "baseline": "P01 reused from learning_diagnostics",
+  "baseline_run": {
+    "config": {
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "updates": 120,
+      "environments": 128,
+      "evaluation_environments": 200,
+      "epochs": 4,
+      "learning_rate": 0.0003,
+      "kl_reference": 0.001,
+      "noise_scales": [
+        0.0,
+        0.25,
+        0.5,
+        1.0
+      ],
+      "probe_speeds": [
+        1.0,
+        2.0,
+        3.0,
+        4.5
+      ],
+      "q_replicates": 200,
+      "q_speeds": [
+        0.0,
+        1.0,
+        3.0,
+        4.5
+      ],
+      "q_remaining": [
+        128,
+        64,
+        16
+      ],
+      "checkpoint_interval": 20
+    },
+    "inputs": {
+      "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "cdb567e594f80dbcd356ea6ea79124a813aa139070605ebe7c79770f273d661e",
+      "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+      "studies/reward_design/risky_corridor/learning_diagnostics/config.toml": "73d11771d5ead4a651be570f7baf17c870f090be2f507d68f00c13f53e7a8e57",
+      "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+      "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+    },
+    "mode": "train",
+    "device": "cuda:0",
+    "device_name": "NVIDIA RTX A2000",
+    "torch_version": "2.14.0+cu130",
+    "seconds": 1365.393823182,
+    "cuda_allocated_bytes": 28807168
+  },
+  "analysis_sha256": "923157fff060005f55807f88742753ea3de1888b51d53eee7117f11e2922e631"
+}

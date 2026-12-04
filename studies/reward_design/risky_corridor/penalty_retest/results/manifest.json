@@ -1,0 +1,12 @@
+{
+  "execution.json": "7c155fc939d0981e1bad73eaa82d10660ef49f7acccb1bc57c038c87f48e3ed5",
+  "RESULTS.md": "a3404567c068ecf4d750c570f498483b3fa248886254bdd6cf3ece2b1429e24c",
+  "verification.json": "73ce4b81a541c29676dcee9defcf061eb5cfb7ff365219d7f1a0d329e9bb8c87",
+  "data/common_speed.csv": "5cefcd8427abe2b59f721ba8847748358e9cf5ffc818728c9fd54142331fdc4a",
+  "data/final_comparison.csv": "27e32a5c045778f2a289ef423ab043357e967879dfe4bdfaea30d082c13386bf",
+  "data/gates.csv": "5726a98e52c72063ad5e08c98861e49d020e3f0d2598957db9ce9ee8c1192c0c",
+  "data/learning.csv": "d40089058ff1ac7e6bb485e7229dd12e04225b4a0bbf714ddf899e364cdfc4ed",
+  "data/seed_evaluations.csv": "4d5e016439f3a7739f4d5f9afd5db66cf223a80e1d4df33121d9ade8482a6872",
+  "data/training.csv": "edc269430665ae92d6322abd1d1e3be8584cb902501669e7d29a5d269332e448",
+  "figures/learning.png": "a9659a86ec3bed88f2d053a9dd1a2a1a6cc4850c3ba524de249f01e8856b8e61"
+}

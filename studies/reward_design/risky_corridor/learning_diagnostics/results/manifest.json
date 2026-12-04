@@ -1,0 +1,17 @@
+{
+  "execution.json": "75e6e8ae167f637905d727b26cc879add51d87c04239af4c75a3ac0cbce4d59c",
+  "provenance.json": "b6367072143cb2d0e123f6d9714af7fba6806b7203df057b01af14cfa374daad",
+  "results.json": "a268bc229dad2dd8e0965f731f59ec41695e26c7e0e05e61478de00b40c14f5b",
+  "RESULTS.md": "9fa36515e339745d433be6a499e2e25ba592c055b38c91929584aea8c8f992e3",
+  "data/acceleration_values.csv": "ff4b12ae2df1e1afdc57590557bbdebe844564834ade8c2c492fa3fed3a686c9",
+  "data/critic_calibration.csv": "49872bde327071a1ec79b9834b1a0a45e797efe6865c5910d18de36569daf08d",
+  "data/final_seed_checks.csv": "a29a7286141767f5a7c33057e26241be3a8c895a0af38d900cb467bfe6937b3b",
+  "data/interventions.csv": "b0dad0faebcace2ff58a9b9eaaee5e490f00aa1a5484d2bc8ded6c5cd49ad636",
+  "data/noise_probes.csv": "9fcff8451483a241599d476f304f53e96f46468288d79771073598317eea883c",
+  "data/paired_contrasts.csv": "e12ff0cdd2043cae225457edc9cb7faea62ce616c0509b24eea58aba17027a0e",
+  "data/training_diagnostics.csv": "6832fd3a73d4f7d955200b274224dd6967efd1fcee4ee0ec8f9131c5b6d4a32c",
+  "data/training_evaluation.csv": "e33bcaecc7e726ad2ff31269f4078a234c88bf5bc7336b00b8a0059067f34f92",
+  "figures/acceleration.png": "06631a17d8121d04bf82b9f84493a47f4cce9b8eb9580e62c8d42a2c858bd6a2",
+  "figures/learning.png": "53b8305b331edc217781b3b4118082165051c866c9c1850245325131d8d76f53",
+  "figures/noise.png": "232e2e4d4fccb1acc04b6104e7a0b597e00220f15eae7c0e1a90ae9a3efac4d6"
+}
