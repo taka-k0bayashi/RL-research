@@ -1,0 +1,16 @@
+{
+  "training": {
+    "complete": true,
+    "conditions": 25,
+    "updates_per_condition": 120,
+    "actual_device": "cuda:0",
+    "executed_steps": 48912305,
+    "adam_deltas_verified": true
+  },
+  "paired": {
+    "complete": true,
+    "paired_rows": 125,
+    "actual_device": "cuda:0",
+    "adam_deltas_verified": true
+  }
+}

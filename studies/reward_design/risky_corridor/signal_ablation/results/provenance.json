@@ -1,0 +1,423 @@
+{
+  "train_run": {
+    "mode": "train",
+    "config": {
+      "methods": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "updates": 120,
+      "environments": 128,
+      "evaluation_environments": 200,
+      "epochs": 4,
+      "learning_rate": 0.0003,
+      "failure_penalty": 20.0,
+      "gae_lambda": 0.95,
+      "actor_clip": 0.5,
+      "critic_clip": 0.5,
+      "ppo_clip": 0.2,
+      "entropy": 0.001,
+      "minibatch_size": 1024,
+      "checkpoint_interval": 20,
+      "normalization": "combined_advantage_std_no_centering"
+    },
+    "inputs": {
+      "studies/reward_design/risky_corridor/signal_ablation/run_experiment.py": "ade2c76b3b2c81c46731014ca91562a25ffc456a512f8934d6bd9f16dd3c512e",
+      "studies/reward_design/risky_corridor/signal_ablation/learner.py": "9ce974ebcfa1a9a67794e68a9f33c65c3cac4e3e467ecf5a4508372ea1f8b286",
+      "studies/reward_design/risky_corridor/signal_ablation/config.toml": "fe46805a685a25f5510d9eea49d03c1c5c3308ba2bf33371d0dc0e324aeebf93",
+      "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+      "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "cdb567e594f80dbcd356ea6ea79124a813aa139070605ebe7c79770f273d661e",
+      "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+      "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+    },
+    "device": "cuda:0",
+    "device_name": "NVIDIA RTX A2000",
+    "torch_version": "2.14.0+cu130",
+    "python_version": "3.13.15 (main, Sep 29 2026, 15:01:28) [Clang 22.1.3 ]",
+    "seconds": 1968.423167336,
+    "cuda_allocated_bytes": 40430592
+  },
+  "conditions": [
+    {
+      "method": "B0",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.031286239624023,
+      "executed_steps": 1957283,
+      "allocated_steps": 1966080,
+      "update_seconds": 72.50567447699996,
+      "seconds": 78.710672265
+    },
+    {
+      "method": "B1",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.821267604827881,
+      "executed_steps": 1957291,
+      "allocated_steps": 1966080,
+      "update_seconds": 74.68657306300005,
+      "seconds": 79.002941455
+    },
+    {
+      "method": "B2",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.0839996337890625,
+      "executed_steps": 1957048,
+      "allocated_steps": 1966080,
+      "update_seconds": 77.89013492500015,
+      "seconds": 82.23074127800001
+    },
+    {
+      "method": "B3",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.677212238311768,
+      "executed_steps": 1955002,
+      "allocated_steps": 1966080,
+      "update_seconds": 72.78339253699977,
+      "seconds": 77.06388308700002
+    },
+    {
+      "method": "B4",
+      "seed": 0,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.7089738845825195,
+      "executed_steps": 1953403,
+      "allocated_steps": 1966080,
+      "update_seconds": 76.40134056299985,
+      "seconds": 80.65258383900004
+    },
+    {
+      "method": "B0",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.914793968200684,
+      "executed_steps": 1957895,
+      "allocated_steps": 1966080,
+      "update_seconds": 72.90383008000038,
+      "seconds": 77.23535529599997
+    },
+    {
+      "method": "B1",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.308906078338623,
+      "executed_steps": 1957680,
+      "allocated_steps": 1966080,
+      "update_seconds": 76.01363214599996,
+      "seconds": 80.34532591800007
+    },
+    {
+      "method": "B2",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.716165542602539,
+      "executed_steps": 1957652,
+      "allocated_steps": 1966080,
+      "update_seconds": 77.84776433100023,
+      "seconds": 82.24149991700006
+    },
+    {
+      "method": "B3",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.216177940368652,
+      "executed_steps": 1955216,
+      "allocated_steps": 1966080,
+      "update_seconds": 71.44778015200018,
+      "seconds": 75.76917699900002
+    },
+    {
+      "method": "B4",
+      "seed": 1,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.034150123596191,
+      "executed_steps": 1954612,
+      "allocated_steps": 1966080,
+      "update_seconds": 74.20868129700011,
+      "seconds": 78.48844749700004
+    },
+    {
+      "method": "B0",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.883758544921875,
+      "executed_steps": 1957577,
+      "allocated_steps": 1966080,
+      "update_seconds": 70.9575194190005,
+      "seconds": 75.27254640899992
+    },
+    {
+      "method": "B1",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.245799541473389,
+      "executed_steps": 1957403,
+      "allocated_steps": 1966080,
+      "update_seconds": 75.5454003329993,
+      "seconds": 79.917702792
+    },
+    {
+      "method": "B2",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.511240005493164,
+      "executed_steps": 1956941,
+      "allocated_steps": 1966080,
+      "update_seconds": 77.32745373000103,
+      "seconds": 81.68502524099995
+    },
+    {
+      "method": "B3",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.21618127822876,
+      "executed_steps": 1953959,
+      "allocated_steps": 1966080,
+      "update_seconds": 71.06394056899899,
+      "seconds": 75.29759426200008
+    },
+    {
+      "method": "B4",
+      "seed": 2,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.06802225112915,
+      "executed_steps": 1954297,
+      "allocated_steps": 1966080,
+      "update_seconds": 75.32340728599979,
+      "seconds": 79.63672603000009
+    },
+    {
+      "method": "B0",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.026297092437744,
+      "executed_steps": 1957484,
+      "allocated_steps": 1966080,
+      "update_seconds": 71.18406751499947,
+      "seconds": 75.5602427450001
+    },
+    {
+      "method": "B1",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.921040058135986,
+      "executed_steps": 1957430,
+      "allocated_steps": 1966080,
+      "update_seconds": 76.01977375199976,
+      "seconds": 80.36954709600013
+    },
+    {
+      "method": "B2",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.755839824676514,
+      "executed_steps": 1957818,
+      "allocated_steps": 1966080,
+      "update_seconds": 77.28314275600133,
+      "seconds": 81.65773013700004
+    },
+    {
+      "method": "B3",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.362113952636719,
+      "executed_steps": 1954783,
+      "allocated_steps": 1966080,
+      "update_seconds": 70.53665117199898,
+      "seconds": 74.79978274199993
+    },
+    {
+      "method": "B4",
+      "seed": 3,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.992682456970215,
+      "executed_steps": 1955516,
+      "allocated_steps": 1966080,
+      "update_seconds": 75.50370101500175,
+      "seconds": 79.84973001699996
+    },
+    {
+      "method": "B0",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.997838973999023,
+      "executed_steps": 1958485,
+      "allocated_steps": 1966080,
+      "update_seconds": 71.32908983999755,
+      "seconds": 75.72760009699982
+    },
+    {
+      "method": "B1",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.255814075469971,
+      "executed_steps": 1958280,
+      "allocated_steps": 1966080,
+      "update_seconds": 76.32023610799979,
+      "seconds": 80.68854664599985
+    },
+    {
+      "method": "B2",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 4.119112491607666,
+      "executed_steps": 1958063,
+      "allocated_steps": 1966080,
+      "update_seconds": 78.99027563800064,
+      "seconds": 83.31072580399996
+    },
+    {
+      "method": "B3",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.36735725402832,
+      "executed_steps": 1955873,
+      "allocated_steps": 1966080,
+      "update_seconds": 70.71936409100113,
+      "seconds": 74.986999943
+    },
+    {
+      "method": "B4",
+      "seed": 4,
+      "updates": 120,
+      "device": "cuda:0",
+      "actor_change_l2": 5.6630539894104,
+      "executed_steps": 1955314,
+      "allocated_steps": 1966080,
+      "update_seconds": 73.44681545800017,
+      "seconds": 77.71817362700017
+    }
+  ],
+  "paired_run": {
+    "mode": "paired",
+    "config": {
+      "methods": [
+        "B0",
+        "B1",
+        "B2",
+        "B3",
+        "B4"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "updates": 120,
+      "environments": 128,
+      "evaluation_environments": 200,
+      "epochs": 4,
+      "learning_rate": 0.0003,
+      "failure_penalty": 20.0,
+      "gae_lambda": 0.95,
+      "actor_clip": 0.5,
+      "critic_clip": 0.5,
+      "ppo_clip": 0.2,
+      "entropy": 0.001,
+      "minibatch_size": 1024,
+      "checkpoint_interval": 20,
+      "normalization": "combined_advantage_std_no_centering"
+    },
+    "inputs": {
+      "studies/reward_design/risky_corridor/signal_ablation/run_experiment.py": "ade2c76b3b2c81c46731014ca91562a25ffc456a512f8934d6bd9f16dd3c512e",
+      "studies/reward_design/risky_corridor/signal_ablation/learner.py": "9ce974ebcfa1a9a67794e68a9f33c65c3cac4e3e467ecf5a4508372ea1f8b286",
+      "studies/reward_design/risky_corridor/signal_ablation/config.toml": "fe46805a685a25f5510d9eea49d03c1c5c3308ba2bf33371d0dc0e324aeebf93",
+      "studies/reward_design/risky_corridor/learning_diagnostics/learner.py": "f3490f5cf852bc00be57c350d69f250ef437c3549ade207d54cb88cc9e8f3289",
+      "studies/reward_design/risky_corridor/learning_diagnostics/run_experiment.py": "cdb567e594f80dbcd356ea6ea79124a813aa139070605ebe7c79770f273d661e",
+      "lab/src/rl_lab/envs/risky_corridor.py": "150eb56664c84cea68c7fe8513760411fc5853c8e6a7ad50dfed14b9b847e5fe",
+      "lab/src/rl_lab/algorithms/risky_corridor_ppo.py": "a2b9b68a8e48bbc1c923deaeeb607365df7227242e3839e9602a38689494222c"
+    },
+    "device": "cuda:0",
+    "device_name": "NVIDIA RTX A2000",
+    "torch_version": "2.14.0+cu130",
+    "python_version": "3.13.15 (main, Sep 29 2026, 15:01:28) [Clang 22.1.3 ]",
+    "seconds": 50.221218717999996,
+    "cuda_allocated_bytes": 44328960
+  },
+  "paired_checkpoint_inputs": {
+    "R1-seed0-step20.npz": "fb11eb5467915b3fdf93365087cead674ebe9c1b541de6cae05c2a6fdf3c8154",
+    "R1-seed0-step120.npz": "95f9d43946a8dd78360a9955bd354d3a43b15bbcfdecc0a75c7333f5156cf564",
+    "PPO_standard-seed0-step20.npz": "32298a12d88b77a812a4fa26ab045c1a228549eca1a95508b60680a3c58898a8",
+    "PPO_standard-seed0-step120.npz": "bbdbc0e42af9f36fafedee62c03fb7a87e27a5cc756511c546f9b60bbfef73f4",
+    "R1-seed1-step20.npz": "5ba50ec377068007230082707c3630bd7a503d3081c297417b0563052a5987ec",
+    "R1-seed1-step120.npz": "3a36933ce62f7156f46d1d3cc54c76e9c4b4a1f0b9bacebfb0cf98569b59f235",
+    "PPO_standard-seed1-step20.npz": "4650089edecaca0ec61b746993554ae2d623c4f4893467ca1b077e8040244239",
+    "PPO_standard-seed1-step120.npz": "387a57d2c5726c699360c98f26488dd4fdfff41377d2b6bdac9ff55c018222ce",
+    "R1-seed2-step20.npz": "7ac7deb1958d986a27166a53473af1a07fce5805734c30d3a810753ab6029474",
+    "R1-seed2-step120.npz": "687b407b19353241b1295513e8d62de2478b87012498529f96398c6691979ac0",
+    "PPO_standard-seed2-step20.npz": "8e3c92c10288cb3751917339c1c6f1b77ad4e5ead8cfe6c4e165798aaa6078b0",
+    "PPO_standard-seed2-step120.npz": "d1a33461caba6e72664aa3e0fda76be0b6bd1f2b19ef7ee186a91ac16363abe2",
+    "R1-seed3-step20.npz": "2a9ae45063461e76675aa253eedb913617756e7789d2f6ea7312cd0cb160889b",
+    "R1-seed3-step120.npz": "7ddb1c45e50a064352269e2be2dd41c332dfa6765cdefad96889b9a6adc4c4c4",
+    "PPO_standard-seed3-step20.npz": "285292a71dc3e516a709fc1727d2d8c90c48cbbd7b19f044479a68960fd266a4",
+    "PPO_standard-seed3-step120.npz": "589d8c8f3964210a210d2e40117ec3f6067ecc3bf4f4fb1553eb9458804811bf",
+    "R1-seed4-step20.npz": "e5639e0d5eaad791fcfdf08bfcfe5675d34dbf5ea04b2c79c66b125d8e95d1e3",
+    "R1-seed4-step120.npz": "176d6bd6922bae128de1f7ae788bdba021fd5a803e710f6d12d9f256b6566937",
+    "PPO_standard-seed4-step20.npz": "ad625394c7a3c7094edc76379b0bf7ef090c81f29dad90f53c92fe442283325c",
+    "PPO_standard-seed4-step120.npz": "11ecc734a2124cc479e46c895ecf91bc83b284c22bb587386adf9a203a9e77c3"
+  },
+  "source_files": {
+    "analyze_results.py": "af6ff7cfbcdedd7bfd4d891178862f62e11b627c626914d50a67027c3f90cc34",
+    "config.toml": "fe46805a685a25f5510d9eea49d03c1c5c3308ba2bf33371d0dc0e324aeebf93",
+    "learner.py": "9ce974ebcfa1a9a67794e68a9f33c65c3cac4e3e467ecf5a4508372ea1f8b286",
+    "run_experiment.py": "ade2c76b3b2c81c46731014ca91562a25ffc456a512f8934d6bd9f16dd3c512e",
+    "verify_results.py": "fa0f004bb98455440ff8fc5e12fb88aba94a06df492e1db8357efdd94d5c0cda"
+  },
+  "historical_inputs": {
+    "evaluation-PPO_standard-seed0.csv": "d39fae8f9dae4b382bd029dbe57925c99492a2a0fb79299d65edfc0dd264065e",
+    "evaluation-PPO_standard-seed1.csv": "4c8645c9e0927b16e28ee7b30529f6cea19097f8210ab986b949068c24735523",
+    "evaluation-PPO_standard-seed2.csv": "0a572519b1f06797cf85ab13c32840d062b6040a3290df019ecc19cbb48e1590",
+    "evaluation-PPO_standard-seed3.csv": "eeae501c8c7e5da915274a0dbab42a724b091a15145492c19889517c89feefde",
+    "evaluation-PPO_standard-seed4.csv": "1ec7469c05951ab87d491775c3e1cca695438f817e2dffdeb6d5174995041417",
+    "evaluation-R1-seed0.csv": "b1925e946c471fa8253447638afb221eb4e9404ee0f0462c4589245f5c348fb4",
+    "evaluation-R1-seed1.csv": "436cc3ecc96eeb02258530b3a6bcbad8d0e5b45eafe508589fca14d1cfaaa9ce",
+    "evaluation-R1-seed2.csv": "9ff65481783188fe718994d3fc753db12ddee22a5578396a76048bfaf5da6cc5",
+    "evaluation-R1-seed3.csv": "982e1668e8c934a89b323243e1a301d2fe4ab0310128e2bde39376b626a432d8",
+    "evaluation-R1-seed4.csv": "d81c6de5a924cd4fd08a45498e23cdab3291130daa602f2fa8db8b3a5a1f6010"
+  },
+  "analysis": {
+    "conditions": 25,
+    "paired_rows": 125,
+    "training_rows": 3000,
+    "final_step": 120,
+    "synthetic": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "evaluation.csv": "df74a94745ec297aa5c1cf2f787c85a6ca320f0c08d9502d08459b784ea17986",
+  "final_summary.csv": "19c8508269d1ebb6c2a7b1b163f2f10e22757d04118f50c57125bc60c6bc832c",
+  "gradient_summary.csv": "e6fce9ecc5113f398dc83aad55912a8734943b736c9d9dfb04fa92babfa10bc0",
+  "historical_critic.csv": "3660ea163cdf7778ab1908c75af85a5e7b7cf36e2ebb03ee1981d910c30b9685",
+  "historical_final.csv": "8981c6bc9e52250c2575a12edfb2d527677e93d3ae0be0a81ba78d4d0dd46c9a",
+  "learning_curves.png": "9eb5d1d63a303e7a99a0686b04a3e0853a3d7e108e80f050571ef56a7cf78ea3",
+  "paired_contrasts.csv": "a52bdf8f992d20bf46a699722e2caffeb63b453119146d8ae2bd0c0bd1ab26df",
+  "paired_gradients.csv": "fc9e0c03a03e74c310b1887bfef98dc2d4ca0e7ddaef2e913ac9186ed9d1fd87",
+  "provenance.json": "7d258fc442e5eca41dadb4f241713778268dad2997e3bab423ac0e7bd3ded7cc",
+  "RESULTS.md": "8ce7d0900ddadcfc9208dd258a08a0167ed934ccfbf58b2bc285156dbb15468c",
+  "training_diagnostics.csv": "3b2edeff6c62371ba0d9a3a8c4e2fecb16d4c689759447a44a363db119b7056c",
+  "verification.json": "5f09f0e5df2c41c5bfa2813d95082ab95a2d311d29e7bd41272543f4853425da"
+}

@@ -1,0 +1,16 @@
+methods = ["B0", "B1", "B2", "B3", "B4"]
+seeds = [0, 1, 2, 3, 4]
+updates = 120
+environments = 128
+evaluation_environments = 200
+epochs = 4
+learning_rate = 0.0003
+failure_penalty = 20.0
+gae_lambda = 0.95
+actor_clip = 0.5
+critic_clip = 0.5
+ppo_clip = 0.2
+entropy = 0.001
+minibatch_size = 1024
+checkpoint_interval = 20
+normalization = "combined_advantage_std_no_centering"
