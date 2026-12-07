@@ -1,0 +1,85 @@
+{
+  "conditional_comparison_authorized": true,
+  "rule": "all4_within_negative_and_cross_point_plus2_jackknife_se_negative",
+  "panels": [
+    {
+      "panel": "initial",
+      "reference_cross_dot": -33.474463009205486,
+      "reference_cross_dot_jackknife_se": 0.6283956291454058,
+      "reference_upper_operational_bound": -32.217671750914675,
+      "within_replica_dots": [
+        -32.663399019218,
+        -32.54445334350234,
+        -35.28713868062567,
+        -33.43949679760361
+      ],
+      "suppression_confirmed": true
+    },
+    {
+      "panel": "C1_step20",
+      "reference_cross_dot": -0.17886926527773397,
+      "reference_cross_dot_jackknife_se": 0.03180402581100584,
+      "reference_upper_operational_bound": -0.1152612136557223,
+      "within_replica_dots": [
+        -0.2647063719768249,
+        -0.19270767654058524,
+        -0.12843678476356826,
+        -0.13060470284381973
+      ],
+      "suppression_confirmed": true
+    },
+    {
+      "panel": "C1_step120",
+      "reference_cross_dot": -7.365999463326336,
+      "reference_cross_dot_jackknife_se": 0.9518134283937493,
+      "reference_upper_operational_bound": -5.462372606538837,
+      "within_replica_dots": [
+        -6.726559330927115,
+        -6.56113990297001,
+        -5.987911439150509,
+        -10.191550753387462
+      ],
+      "suppression_confirmed": true
+    },
+    {
+      "panel": "C4_step20",
+      "reference_cross_dot": -20.365800641888875,
+      "reference_cross_dot_jackknife_se": 0.35953122783436897,
+      "reference_upper_operational_bound": -19.646738186220137,
+      "within_replica_dots": [
+        -21.373442897941125,
+        -19.828236145822526,
+        -20.438379383486016,
+        -19.869475809276295
+      ],
+      "suppression_confirmed": true
+    },
+    {
+      "panel": "C4_step120",
+      "reference_cross_dot": -14.437639750013211,
+      "reference_cross_dot_jackknife_se": 1.3612404246970742,
+      "reference_upper_operational_bound": -11.715158900619063,
+      "within_replica_dots": [
+        -15.72854076863712,
+        -16.993079736643946,
+        -13.977793681836005,
+        -10.53496106379315
+      ],
+      "suppression_confirmed": true
+    },
+    {
+      "panel": "C5_step120",
+      "reference_cross_dot": -8.089860147017406,
+      "reference_cross_dot_jackknife_se": 0.9398616317774718,
+      "reference_upper_operational_bound": -6.210136883462463,
+      "within_replica_dots": [
+        -8.291641020592728,
+        -10.281235639858988,
+        -5.973789306873779,
+        -7.446517250742456
+      ],
+      "suppression_confirmed": true
+    }
+  ],
+  "pilot": false
+}

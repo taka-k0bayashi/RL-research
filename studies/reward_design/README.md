@@ -27,3 +27,5 @@
 - [Risky Corridor：失敗Critic・GAE・軌跡baselineと正規化](risky_corridor/failure_estimation/README.md)
 
 - [Risky Corridor：ブートストラップ誤差・固定target・外乱下の比較](risky_corridor/bootstrap_audit/README.md)
+
+- [Risky Corridor E1：目的・失敗勾配と独立baseline選択](risky_corridor/e1_baselines/README.md)

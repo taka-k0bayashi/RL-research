@@ -58,3 +58,5 @@
 [Risky Corridorの失敗Critic・GAE・軌跡baseline比較](reward_design/risky_corridor/failure_estimation/README.md)を追加しました。
 
 [Risky Corridorのブートストラップ誤差・固定target・外乱下の比較](reward_design/risky_corridor/bootstrap_audit/README.md)を追加しました。
+
+[E1の目的・失敗勾配と独立baseline選択](reward_design/risky_corridor/e1_baselines/README.md)を追加しました。

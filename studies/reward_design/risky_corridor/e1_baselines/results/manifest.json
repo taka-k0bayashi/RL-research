@@ -1,0 +1,18 @@
+{
+  "baseline_learning.png": "ebdf6e20b33400f9ce12b6d24c5bb5d8629f12a2d8de688fdfdbc35d2495a8d4",
+  "beta_learning.csv": "cf8232a63f9f98ddaed018cb2e043468281160e698a0d7b90797ec80c4104f99",
+  "beta_learning.png": "997e5c424bf16349c8ec0c118041e259cbab6b916af72ce7e36d98b08536c9e9",
+  "classification.csv": "26c0eaecfbe46fbf304d1a90c373263b284025f9ef61821df6c610cd0267909a",
+  "conditional_tradeoff.png": "d1237933c126e5129bc60f06ce0eaad4e9429bea827b0b76d1a7217a4648c3c9",
+  "evaluation.csv": "e5da162b407d8157a0cb3ff8e2fbe9780206cabb75ddc93dadd548255687cddb",
+  "experience.csv": "7cc7d1a0028a7e4d8eb3a49e37b9c1ba97ff67a51b2728a43fc514e1f143bf6b",
+  "final_summary.csv": "d0717f3f2bcb56272b5f27a34a35867478aad7190d9c50a8da771c685224bc96",
+  "gate.json": "f5d4096cc1f9908f5997c1d4db3828f4477a9d7775bead6af66319b541b80046",
+  "gradient_summary.csv": "714cc156c6bd4651e9bfc799d2b4deb16e766c7fc38023c4b222813e81ef62f0",
+  "independent_evaluation.csv": "61af9176e881c62d8c2edc48e1ca6afc4eb20ead1311171b1a9ca860c9194b66",
+  "panels.json": "b44ec025a9206816baa32ed462fafa7be30b13c7de335891b0c6909633d2c74b",
+  "provenance.json": "b7dcb7b0412e4ed3543dc3354f7d61221df4a1888255b7e227770c0dbad59978",
+  "RESULTS.md": "88f6f16ea0092fa065f3a13fff42428947baf0068643761ea650ec8f7513bca6",
+  "updates.csv": "8f8b82ec2b3cd1592093b5ef402eca1cac85cb7f8c6d534702f3d112479ed3e4",
+  "verification.json": "c0f6641fbdb0230b2f83778515377f59d655b883bd595cb7f65af7bcf1b102f7"
+}

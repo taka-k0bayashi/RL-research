@@ -184,3 +184,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 失敗信号の原因切り分けは、[失敗Critic・GAE・軌跡baselineと正規化の比較](failure_estimation/README.md)に記載しています。
 
 不正確な失敗Criticによる停止仮説は、[勾配参照・固定target・外乱下の追加検証](bootstrap_audit/README.md)で調べています。
+
+外乱下の報酬方向・推定分散・Adamの区別は、[E1の目的・失敗勾配とbaseline比較](e1_baselines/README.md)で検証しています。

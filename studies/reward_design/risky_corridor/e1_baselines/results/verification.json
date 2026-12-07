@@ -1,0 +1,35 @@
+{
+  "diagnostics": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "panels": 6,
+    "gradient_rows": 36,
+    "independent_evaluation_rows": 72,
+    "reference_replicates": 4,
+    "reference_episodes": 16384,
+    "estimator_batches": 256,
+    "conditional_comparison_authorized": true,
+    "gradient_statistics_verified": true,
+    "adam_deltas_verified": true
+  },
+  "baselines": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "conditions": 30,
+    "new_conditions": 15,
+    "reused_conditions": 15,
+    "updates_per_condition": 120,
+    "adam_deltas_verified": true,
+    "calibration_experience_verified": true
+  },
+  "conditional": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "conditions": 60,
+    "new_conditions": 55,
+    "reused_conditions": 5,
+    "updates_per_condition": 120,
+    "adam_deltas_verified": true,
+    "calibration_experience_verified": true
+  }
+}
