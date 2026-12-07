@@ -33,3 +33,5 @@
 - [Risky Corridor E1：自動重み・制約付き更新と固定速度技能](risky_corridor/constrained_updates/README.md)
 
 - [Risky Corridor E1：技能獲得後の安全制約](risky_corridor/staged_safety/README.md)
+
+- [Risky Corridor：制約の適用時期・経験費用・切り替え判定](risky_corridor/safety_timing/README.md)

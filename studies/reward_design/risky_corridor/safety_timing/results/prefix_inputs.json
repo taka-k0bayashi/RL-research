@@ -1,0 +1,282 @@
+[
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step0.npz",
+    "sha256": "ddcfde85b79577bf016bab6d30b506a1989cae4c872ec732965247cd6e39da35",
+    "seed": 0,
+    "step": 0,
+    "executed_steps": 0,
+    "failures": 0
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step20.npz",
+    "sha256": "e1fe6b736b6335202dae0032b0eef04df6d2673b604208f2cfe10bd241c965cf",
+    "seed": 0,
+    "step": 20,
+    "executed_steps": 220596,
+    "failures": 1723
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step40.npz",
+    "sha256": "d0f6162d5f8b9cfcb47595fcaa5cfc73b1aebc3b1d1596fa5c38ea821ead9950",
+    "seed": 0,
+    "step": 40,
+    "executed_steps": 483991,
+    "failures": 2964
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step60.npz",
+    "sha256": "7b1878d0932e81588e79f140ca362f96cfd76797ea7eb38f3fd01bde624f5bc9",
+    "seed": 0,
+    "step": 60,
+    "executed_steps": 785944,
+    "failures": 3442
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step80.npz",
+    "sha256": "fe0cbdb307296584df61ba7b544cd6bb36da963f421555cc238994fee1e2f63b",
+    "seed": 0,
+    "step": 80,
+    "executed_steps": 1101319,
+    "failures": 3679
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step100.npz",
+    "sha256": "83b9a33b7cc9119e872bc752e6624dbfc0c11133667f88a4d3cd57dbea16810c",
+    "seed": 0,
+    "step": 100,
+    "executed_steps": 1419969,
+    "failures": 3855
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step120.npz",
+    "sha256": "3ab049b65da891fae6426f44b464c2df7982e7e39f4056a1d38f87f15cdeaf7f",
+    "seed": 0,
+    "step": 120,
+    "executed_steps": 1740431,
+    "failures": 3997
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step0.npz",
+    "sha256": "f2f1412f4c599e67e199159c81dce6844191635878fa969e9c61e2da6772473e",
+    "seed": 1,
+    "step": 0,
+    "executed_steps": 0,
+    "failures": 0
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step20.npz",
+    "sha256": "e2824021ffabbd6c86d77c992f37ed76989628bba0cf28fdca0f13f60a92ffe5",
+    "seed": 1,
+    "step": 20,
+    "executed_steps": 244818,
+    "failures": 1641
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step40.npz",
+    "sha256": "20474bb6dcfe2233d92a874ac0d35e8a8334e7785484fae773726c67b9d35172",
+    "seed": 1,
+    "step": 40,
+    "executed_steps": 541113,
+    "failures": 2255
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step60.npz",
+    "sha256": "fc78088e591814285e72d5446725c7a653f08a31516004fe0a94b8ffe44feff6",
+    "seed": 1,
+    "step": 60,
+    "executed_steps": 853235,
+    "failures": 2540
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step80.npz",
+    "sha256": "818c0453fe68f8130b6ea5af7307d52b814713dbfeca2f022be37f5b91f61b23",
+    "seed": 1,
+    "step": 80,
+    "executed_steps": 1172332,
+    "failures": 2714
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step100.npz",
+    "sha256": "35ba881952c8f54b318e89f820c7d9bdf9319d9f4cd69b1189ddebb3e4745092",
+    "seed": 1,
+    "step": 100,
+    "executed_steps": 1492504,
+    "failures": 2858
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step120.npz",
+    "sha256": "8e9bae7b5dd829098c0aa0a1561ef91582db6e82dcc303d312d1ff3409ef193d",
+    "seed": 1,
+    "step": 120,
+    "executed_steps": 1812625,
+    "failures": 3002
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step0.npz",
+    "sha256": "43995e0bffa8f85f4047ee31c9c8345417c9ecaece395b0f6e3cc1a93a597421",
+    "seed": 2,
+    "step": 0,
+    "executed_steps": 0,
+    "failures": 0
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step20.npz",
+    "sha256": "6eca47528fcb46d5e8dee9204ea528438160a509bf6fd7b81eafa8cbb234c57b",
+    "seed": 2,
+    "step": 20,
+    "executed_steps": 211623,
+    "failures": 2009
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step40.npz",
+    "sha256": "03d04c73e99b686e0cdf7ca4813345fe4c97afcbda2a0137bcf9768569b0ccd1",
+    "seed": 2,
+    "step": 40,
+    "executed_steps": 500322,
+    "failures": 2794
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step60.npz",
+    "sha256": "a6799981d433875199a7e913ba6d9caf4ef6070d6acbbb8cedfc6645e718d89f",
+    "seed": 2,
+    "step": 60,
+    "executed_steps": 811541,
+    "failures": 3111
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step80.npz",
+    "sha256": "c2425c8ac36d9d760e03a0106bf35428373a5c1170e8780fd5b270c006c0a28e",
+    "seed": 2,
+    "step": 80,
+    "executed_steps": 1126058,
+    "failures": 3364
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step100.npz",
+    "sha256": "42e0bf4c179af089a63e782e169e30078d8563791f1758d5a876f1ae3402e468",
+    "seed": 2,
+    "step": 100,
+    "executed_steps": 1444758,
+    "failures": 3552
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step120.npz",
+    "sha256": "0e45e3965bcf16bfa017e30e08f1d102f6d4b2f67931aa043d4182335107d361",
+    "seed": 2,
+    "step": 120,
+    "executed_steps": 1764339,
+    "failures": 3714
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step0.npz",
+    "sha256": "8567db80974f54ed15ef81e484800bd501e0a5cfde2945fcbaa3c4152061b64c",
+    "seed": 3,
+    "step": 0,
+    "executed_steps": 0,
+    "failures": 0
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step20.npz",
+    "sha256": "c09c110aab2cfe008571a86658f92dee4103bca6d4e5fa8dfb78ff1d3393090c",
+    "seed": 3,
+    "step": 20,
+    "executed_steps": 247886,
+    "failures": 1553
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step40.npz",
+    "sha256": "63c4814933fcf3d6ce87d35b832975f661cb3db759d2e97bdb93f1bfcb124461",
+    "seed": 3,
+    "step": 40,
+    "executed_steps": 545872,
+    "failures": 2209
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step60.npz",
+    "sha256": "b7af403fc458b91a9b21a93b0e8104fac3f0f8a2034a4f07c79913830245aab2",
+    "seed": 3,
+    "step": 60,
+    "executed_steps": 858280,
+    "failures": 2502
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step80.npz",
+    "sha256": "0720df25ec3d638b3451c1d273035a7da70ba9da62745fd5553a90e6193b784d",
+    "seed": 3,
+    "step": 80,
+    "executed_steps": 1175026,
+    "failures": 2710
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step100.npz",
+    "sha256": "11d9bd8d7e8063f3d634c86c7d1adb1e481420e7676742a8b93dd500c0cd338c",
+    "seed": 3,
+    "step": 100,
+    "executed_steps": 1492023,
+    "failures": 2906
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step120.npz",
+    "sha256": "4ffd4d4e19886a6442d8eb552bef2cb0d6d5a692d5a820f48f760ef337d3800b",
+    "seed": 3,
+    "step": 120,
+    "executed_steps": 1812322,
+    "failures": 3058
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step0.npz",
+    "sha256": "09d4dee9affd3bb7717772e3a63430e396f9636367989b622a2b8c6272be791e",
+    "seed": 4,
+    "step": 0,
+    "executed_steps": 0,
+    "failures": 0
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step20.npz",
+    "sha256": "8f343e8f92e6a49c66bc4175e7a46ced3e4be6f2a8b5ef0a5617485cc0141697",
+    "seed": 4,
+    "step": 20,
+    "executed_steps": 214514,
+    "failures": 1900
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step40.npz",
+    "sha256": "6c24adb6a2f55d2ded96d9ee570385daee98b0e645b67a9589b05c5069e90c72",
+    "seed": 4,
+    "step": 40,
+    "executed_steps": 511090,
+    "failures": 2540
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step60.npz",
+    "sha256": "ea0b21ab22243d02ee179e65a0bde34b84945dbb120521139246915cb5eb774a",
+    "seed": 4,
+    "step": 60,
+    "executed_steps": 825688,
+    "failures": 2785
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step80.npz",
+    "sha256": "b1750df5910bfe4d77330695c097683fb57cc528b8df2ed0973eda3a881c9f78",
+    "seed": 4,
+    "step": 80,
+    "executed_steps": 1144846,
+    "failures": 2942
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step100.npz",
+    "sha256": "c5f66e6c1d3bec169f5e163056042f946b86c720efe47d6fd2854149831c623d",
+    "seed": 4,
+    "step": 100,
+    "executed_steps": 1466746,
+    "failures": 3074
+  },
+  {
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step120.npz",
+    "sha256": "018761a8a570280f2a5c8d5fdf7876b0d2fd652932ae2aef3dec57a7354710e1",
+    "seed": 4,
+    "step": 120,
+    "executed_steps": 1787907,
+    "failures": 3192
+  }
+]

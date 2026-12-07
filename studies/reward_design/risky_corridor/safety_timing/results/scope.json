@@ -1,0 +1,103 @@
+{
+  "timing_selection": {
+    "pretraining": 80,
+    "cohort": "S4",
+    "validated": true,
+    "scores": {
+      "S0": {
+        "mean_progress": 7.193035323638469,
+        "mean_failure": 0.03439999930560589,
+        "joint_seeds": 0,
+        "wilson_seeds": 3
+      },
+      "S1": {
+        "mean_progress": 51.05506896972656,
+        "mean_failure": 0.026599999770405704,
+        "joint_seeds": 4,
+        "wilson_seeds": 4
+      },
+      "S2": {
+        "mean_progress": 67.89393005371093,
+        "mean_failure": 0.049479998648166656,
+        "joint_seeds": 3,
+        "wilson_seeds": 1
+      },
+      "S3": {
+        "mean_progress": 69.34344024658203,
+        "mean_failure": 0.0381599985063076,
+        "joint_seeds": 5,
+        "wilson_seeds": 4
+      },
+      "S4": {
+        "mean_progress": 69.88390655517578,
+        "mean_failure": 0.04167999848723412,
+        "joint_seeds": 5,
+        "wilson_seeds": 4
+      },
+      "S5": {
+        "mean_progress": 70.08215789794922,
+        "mean_failure": 0.041919998824596405,
+        "joint_seeds": 4,
+        "wilson_seeds": 3
+      }
+    },
+    "rule": "largest_mean_progress_among_all5_joint_pass_schedules_else_point_feasible_fallback"
+  },
+  "budget_selection": {
+    "budget": 1000,
+    "cohort": "L3",
+    "validated": true,
+    "scores": {
+      "L0": {
+        "mean_progress": 68.99744720458985,
+        "mean_failure": 0.058159998059272765,
+        "joint_seeds": 0,
+        "wilson_seeds": 0
+      },
+      "L1": {
+        "mean_progress": 69.15228576660157,
+        "mean_failure": 0.0455999992787838,
+        "joint_seeds": 4,
+        "wilson_seeds": 2
+      },
+      "L2": {
+        "mean_progress": 69.11123809814453,
+        "mean_failure": 0.04495999962091446,
+        "joint_seeds": 3,
+        "wilson_seeds": 2
+      },
+      "L3": {
+        "mean_progress": 69.34344024658203,
+        "mean_failure": 0.0381599985063076,
+        "joint_seeds": 5,
+        "wilson_seeds": 4
+      }
+    },
+    "rule": "smallest_budget_with_all5_joint_pass_and_progress_ge95percent_L3_else_reference1000"
+  },
+  "curriculum_gate": {
+    "authorized": false,
+    "qualifying_methods": [],
+    "scores": {
+      "D2": {
+        "mean_progress": 68.3500244140625,
+        "mean_failure": 0.04631999880075455,
+        "joint_seeds": 3,
+        "wilson_seeds": 2
+      },
+      "D3": {
+        "mean_progress": 68.3500244140625,
+        "mean_failure": 0.04631999880075455,
+        "joint_seeds": 3,
+        "wilson_seeds": 2
+      }
+    },
+    "reference_progress": 69.34344024658203,
+    "rule": "D2_or_D3_all5_joint_pass_and_progress_ge95percent_D0",
+    "statistical_guarantee": false
+  },
+  "bicycle_feasible": true,
+  "matched_cold_kl": true,
+  "decision_interval": 20,
+  "selection_is_E1_in_sample": true
+}

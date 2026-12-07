@@ -1,0 +1,19 @@
+{
+  "candidate_audit_disagreement.csv": "1b33f5cc0a44b2528683229ca2fdc4065702b2c592c41c406e881289755fec0d",
+  "cohorts.json": "8929b1b0baddcccf47f400974c8f63cda57c06e44fb8c12ce9b17caecb6a0b8a",
+  "cost.png": "b4182b7c3206d113181a5712dd4ce727cdc71937017acc70287919cf2b75e436",
+  "evaluation.csv": "451b776f79d1c056be2490c21649e3651889255973b5ad7249d9f44c99ca996d",
+  "experience.csv": "5e637bd6ec5d400fcef6f121ac0a0ad3b45170581720b1777d46f930e1eb0e03",
+  "paths.json": "d79bba90ffee60fd92f9d80b45674cf520943c6f8cfb207bf0304125bc9015bc",
+  "prefix_inputs.json": "e7e972d8649ed1d1a42fc8b5a22654041b595d45a71ebb59b4d2a1419071aeab",
+  "provenance.json": "94cce53ffbb7d17710aaa08b8a8c019a4092ab493cecc41af2c2e19bd5fa9c82",
+  "RESULTS.md": "a3d9e4924c2192cad76f48f6d86ef51f9c8620c940fe774989dcd1e8b5f57fc3",
+  "scope.json": "f67aa2aa6edf65460dcf6337eccc24972e3feb6ae750246fb71df76a1659285a",
+  "seed_results.csv": "3c3e7905efcaa046580e633e6cfb196388fdc280cf7f6066a171f1753e90311c",
+  "summary.csv": "ceecec01aa110e8d95e1743bb0dec1fa753b279ce3ead5a0cd46a12e1f876c2e",
+  "switches.csv": "6b95c420ed6c9016490fdaed0865ec65b5201679850f51e72c976637266c81f8",
+  "time_to_joint_pass.csv": "6a59ceecbc4317fbb07a2a997147d6f70b3dbef5b47e2019410d43f2889fe601",
+  "timing.png": "591b1831183c4407bcab36334b6ce64111b20aac44142ae7cb71b77e7c2b343c",
+  "training_diagnostics.csv": "bb77c6cd09ddb91ed7a596bbbe28a80f2591e92c3d88d1d3eb4d039d27882903",
+  "unique_execution_cost.json": "9b9c8d67fc204c6a2c09c2c630663b1f7d63a556355d0baaba16de91109ef3c1"
+}

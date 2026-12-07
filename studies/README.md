@@ -64,3 +64,5 @@
 [E1の自動重み・制約付き更新と固定速度技能](reward_design/risky_corridor/constrained_updates/README.md)を追加しました。
 
 [技能獲得後に安全制約へ切り替えるE1実験](reward_design/risky_corridor/staged_safety/README.md)を追加しました。
+
+[安全制約の適用時期と経験費用](reward_design/risky_corridor/safety_timing/README.md)を追加しました。

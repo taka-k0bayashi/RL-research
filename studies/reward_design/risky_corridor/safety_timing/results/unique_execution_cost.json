@@ -1,0 +1,14 @@
+{
+  "new_unique_paths": 65,
+  "new_optimized_paths": 65,
+  "reused_suffix_paths": 5,
+  "main_steps": 89846535,
+  "candidate_steps": 927015397,
+  "main_failures": 63474,
+  "candidate_failures": 470999,
+  "audit_steps": 473703776,
+  "controller_steps": 3927656,
+  "feasibility_steps": 12781649,
+  "pretraining_reexecuted_steps": 0,
+  "qualification_trials_excluded": true
+}
