@@ -62,3 +62,5 @@
 [E1の目的・失敗勾配と独立baseline選択](reward_design/risky_corridor/e1_baselines/README.md)を追加しました。
 
 [E1の自動重み・制約付き更新と固定速度技能](reward_design/risky_corridor/constrained_updates/README.md)を追加しました。
+
+[技能獲得後に安全制約へ切り替えるE1実験](reward_design/risky_corridor/staged_safety/README.md)を追加しました。

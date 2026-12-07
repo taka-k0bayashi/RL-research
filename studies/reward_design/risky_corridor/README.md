@@ -188,3 +188,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 外乱下の報酬方向・推定分散・Adamの区別は、[E1の目的・失敗勾配とbaseline比較](e1_baselines/README.md)で検証しています。
 
 [自動重み・制約付き更新とE1固定速度技能](constrained_updates/README.md)で、最終制約と同速度の制御能力を検証しました。
+
+[技能獲得後に安全制約へ切り替える実験](staged_safety/README.md)では、60＋60更新とKL制限だけの対照を比較しています。

@@ -31,3 +31,5 @@
 - [Risky Corridor E1：目的・失敗勾配と独立baseline選択](risky_corridor/e1_baselines/README.md)
 
 - [Risky Corridor E1：自動重み・制約付き更新と固定速度技能](risky_corridor/constrained_updates/README.md)
+
+- [Risky Corridor E1：技能獲得後の安全制約](risky_corridor/staged_safety/README.md)

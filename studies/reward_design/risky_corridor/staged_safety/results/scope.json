@@ -1,0 +1,16 @@
+{
+  "training_stages": [
+    "primary",
+    "kl"
+  ],
+  "kl_decision": {
+    "additional_kl_authorized": true,
+    "failed_joint_families": [
+      "T2",
+      "T3",
+      "T6"
+    ],
+    "rule": "expand_if_any_constrained_family_fails_all5seed_progress35_and_point_cost5percent",
+    "statistical_guarantee": false
+  }
+}

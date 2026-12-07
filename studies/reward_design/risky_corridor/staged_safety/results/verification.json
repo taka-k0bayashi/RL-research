@@ -1,0 +1,39 @@
+{
+  "primary": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "primary",
+    "conditions": 50,
+    "probe_rows": 0,
+    "warm_starts_verified": true,
+    "optimizer_resets_verified": true,
+    "delta_and_experience_verified": true
+  },
+  "kl": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "kl",
+    "conditions": 60,
+    "probe_rows": 0,
+    "warm_starts_verified": true,
+    "optimizer_resets_verified": true,
+    "delta_and_experience_verified": true
+  },
+  "probes": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "probes",
+    "conditions": 0,
+    "probe_rows": 1200,
+    "probe_checkpoints": 120,
+    "fixed_speed_verified": true
+  },
+  "historical": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "historical",
+    "conditions": 0,
+    "probe_rows": 0,
+    "historical_policies": 25
+  }
+}

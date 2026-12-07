@@ -1,0 +1,1082 @@
+[
+  {
+    "method": "R0",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step60.npz",
+    "checkpoint_sha256": "7b1878d0932e81588e79f140ca362f96cfd76797ea7eb38f3fd01bde624f5bc9"
+  },
+  {
+    "method": "R0",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step60.npz",
+    "checkpoint_sha256": "fc78088e591814285e72d5446725c7a653f08a31516004fe0a94b8ffe44feff6"
+  },
+  {
+    "method": "R0",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step60.npz",
+    "checkpoint_sha256": "a6799981d433875199a7e913ba6d9caf4ef6070d6acbbb8cedfc6645e718d89f"
+  },
+  {
+    "method": "R0",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step60.npz",
+    "checkpoint_sha256": "b7af403fc458b91a9b21a93b0e8104fac3f0f8a2034a4f07c79913830245aab2"
+  },
+  {
+    "method": "R0",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step60.npz",
+    "checkpoint_sha256": "ea0b21ab22243d02ee179e65a0bde34b84945dbb120521139246915cb5eb774a"
+  },
+  {
+    "method": "P10",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed0-step60.npz",
+    "checkpoint_sha256": "9db03b3ab7fd4d60fac7ccb6a1f31e7ff3c05a00ffb1bfdb634c150499a98744"
+  },
+  {
+    "method": "P10",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed1-step60.npz",
+    "checkpoint_sha256": "73b2f12c0a958a04efba71bc8dae42af0f724f2812dacc8d76ba148e61b1d067"
+  },
+  {
+    "method": "P10",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed2-step60.npz",
+    "checkpoint_sha256": "de4f99e03e3fd2392308c79dfe7415f9f8117cbe97a944eb9703a80fd4865929"
+  },
+  {
+    "method": "P10",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed3-step60.npz",
+    "checkpoint_sha256": "4f432cfa4a05795a34ea12023faeb48c3aecd327e42c9ad5d5319b7dc6bb9cbe"
+  },
+  {
+    "method": "P10",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.0,
+    "phase": "before",
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed4-step60.npz",
+    "checkpoint_sha256": "11669b339dec22b82b544b13e7f6e932fcce325bf499666c4cb10be263bc381d"
+  },
+  {
+    "method": "T0",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T0-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "d6ae7134d46dc29865554d924ec6f608686d77d130c1e031648ba2f6efbb67b1"
+  },
+  {
+    "method": "T1",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T1-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "f8eb410e880e5436cd377d5f8293f6a42e869290912b25e5d7dca41f339f099e"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T2-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "622f850b7f7d3c7e732fda6b487eba4b45fb7be3b89855ecfe8c29a6d8bf7747"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T3-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "20fe85c88f4fac67c8e4b1a3bfe06cb437d1cd76efce662077b5cbcf050e0120"
+  },
+  {
+    "method": "T4",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T4-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "8b1e58577a91ad236bb2fc737f81b420a25337adece3b8ad188b55d1389911ee"
+  },
+  {
+    "method": "T5",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T5-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "7e954d5f2792a71e078c590f141d23db5d980e0dcbbbbe66f232911c69822c36"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T6-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "d06bc7f0f0b2d097168e7f44f2f7db447f8ab8d50a2859e7e7c0a2e0d29b8b46"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T7-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "b8e03679319aeb00188757c48b7cb4156f62f9f8395921955c20e3b3d1a75f5e"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GR-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "3bc2466f91a53d02a77134791ec262bdf747384f99fb1e6da1f4f49bebc2b5bd"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GP-kl0.001-seed0-post60.npz",
+    "checkpoint_sha256": "3798cde0733b9046ab34a719af33e69aaff062851e0a8554194fe2d519081339"
+  },
+  {
+    "method": "T0",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T0-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "e46f32278c031102f47c7dafca06c03cdc4f1deaced3326f72cc03e4297c121f"
+  },
+  {
+    "method": "T1",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T1-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "f37dc0977f87cfaaa3ffa494d520aba2dbe9c57249b7bb6fbdcccb8f94289e5d"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T2-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "a5d94c43559c5186a25021fccc1c2a469bba71481e45dd9594a51978a6282309"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T3-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "316ad4f068b4b77effa56483a6435dc2b1261b6637d944d60dc26e31dccabb73"
+  },
+  {
+    "method": "T4",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T4-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "3ab370b32f40432ec50623815445b215a76abef622b923bc54bf9f01174cc7dc"
+  },
+  {
+    "method": "T5",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T5-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "2afbbee662b7b43afeb227afd7dcef5876d0215cd9f45daeedbd59edf6bccfae"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T6-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "c1cc9c773e9976b62470e2eaf6455b044e3535a00c1273030a5b9124a9df4b13"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T7-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "8d9d6c78e3a17dfa1a6762bd0de4b9e5be1f4a01f9895bfec21963d4b772013e"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GR-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "a0ff89973937bc8229c39ec45fefb41408488214fce505f48f400efa85fd7249"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GP-kl0.001-seed1-post60.npz",
+    "checkpoint_sha256": "a02d5454d61e3e81bc40dd51a91eff046c3f5d8ccbf12abb6cd7f98363cd0d9c"
+  },
+  {
+    "method": "T0",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T0-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "401245f285c296a4fd11cb15ff0ba811e3acc48bb6684d742cc283665b4b3c24"
+  },
+  {
+    "method": "T1",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T1-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "abd6721f71d88eedec64a5fc14b55959c598d9bd17aaa7138a97db3b5d2d1f68"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T2-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "604ab1a75d7bda3469f7bba5c3366e69c58f3de557ee6d026936f06a0d3fda45"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T3-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "3a03d0eef8e01b34ce8dd6fe3bbfa67978fbbc2108e8f02b76be7461940a4fe4"
+  },
+  {
+    "method": "T4",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T4-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "a148d20a9c56489d0af8eac6d7144d29ba554f40f3031b274950f76191eaf9d6"
+  },
+  {
+    "method": "T5",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T5-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "29f57796c44fee452a30cb2ff2c3b1d25dcc5b3fef20ec3783007248725d4789"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T6-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "67a724eb42dade1bfa8fa86d704cc25d0f09feb7c651e57610c4d9977b6c247f"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T7-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "f6fc7c2fe12e83c1ab51a84cb7e6705bc85855b8fd0d2fe23c0697eb10d8acdc"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GR-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "7e494144d7de4bebeac3713f520213d1a840403cc4a3e9416f53675e37291e4c"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GP-kl0.001-seed2-post60.npz",
+    "checkpoint_sha256": "4ae65b97c10c77409e4c8de2d8d0f59f3a468b2ca4131286a48409f8c0d4e3e5"
+  },
+  {
+    "method": "T0",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T0-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "a50d9012b45bd33121d853722aaf84c5214626668886b5f5cac99fa8f5b19bd1"
+  },
+  {
+    "method": "T1",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T1-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "e8d7e17aa4a875aad1e2e23c95a9ba43c4e0f05507663879f78f0f8577791d5c"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T2-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "c8dbfec66e1efacfbe2e91565963e9c07e0bbfe82f8c79900c9bd7891146304b"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T3-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "c4915c1dfd8b0e4550f1289a1c3157f7c7d3b3d4f7ff7fe066a687952feafc88"
+  },
+  {
+    "method": "T4",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T4-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "9f06d0de81697dba6ce17eb486996a5ebc14912cabbcc22120817d0043fe0a47"
+  },
+  {
+    "method": "T5",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T5-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "731c594d2a224307d8e511a63e3dabb18ed9c7526784f5d3733a0e76b08e5889"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T6-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "87eca9f440c51c54576220912b1239f85b6255578aae4c85319baba53ba8fc5d"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T7-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "406ac5330777ebf843d2c829dc25b885f76011bd34b6b0d0afbbc3ee0029cc9a"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GR-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "7fb167ea9c5c68087fec9b555f6ac15309ae0ebcd2619b977678f227b49027d2"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GP-kl0.001-seed3-post60.npz",
+    "checkpoint_sha256": "e30d55a1fbf338f73d78757f04a262bd7ca020aed7adb457afa32fda0e23c8a7"
+  },
+  {
+    "method": "T0",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T0-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "9edd9ff94386b6aa77ef55c96bdd53172e6571aa81fad73aeca861ac3c31b6c8"
+  },
+  {
+    "method": "T1",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T1-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "9b77660b2906122d4926d475ffe06518fdc0b51de9241baa93d267daba8f69d1"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T2-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "b6c276ebfe15f2d5aab5c7f1f30c5159274584aff664d72727a7153bc7ad0566"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T3-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "3695c676a490c8f9c6f03a7a1cc78a3fe8efe59854b1bf74cd134b17c76afbac"
+  },
+  {
+    "method": "T4",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T4-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "2705ee294f567c968b9f7ea5f0dd06d9d88c13e708b85fecdfe9b12949e44e75"
+  },
+  {
+    "method": "T5",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T5-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "f4041af199be3cb75704621ad7c9ac9c09daf8adb7d7c5798afa62fb60200d51"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T6-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "91a2e712693589546f64e3ec0a49a8321d6fc68431955553c416452f401d75a1"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/T7-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "509a71b1754c3a548cac8eccbb64af13edfca39160788977612b2083cd245e4f"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GR-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "c64a0862426a4a49ec3b67c320c310884551a0a3883e15fd6505ccf9e99e6492"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.001,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/primary/checkpoints/GP-kl0.001-seed4-post60.npz",
+    "checkpoint_sha256": "7733a1cfc4402d33b6bf49808712a2995e83d1b5c36f2e21867438f20c76cc3c"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.003-seed0-post60.npz",
+    "checkpoint_sha256": "3dda3aa34e2edc62d4614ed18016c4ca21a682b04df6027f66fdbe66a69b5f71"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.003-seed0-post60.npz",
+    "checkpoint_sha256": "ee415f9ab981684e8551c24b0ef1511b71b70d53ffa097ae8ad0a715f23ef561"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.003-seed0-post60.npz",
+    "checkpoint_sha256": "573f84f56c0a67b7250303582898afb8f378af8bc18477caf552cac6163d407c"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.003-seed0-post60.npz",
+    "checkpoint_sha256": "42be31386d9490e3a374f7d06d2722187af4c8f33f738b6bf7608b097bcbfb1d"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.003-seed0-post60.npz",
+    "checkpoint_sha256": "68813ca05483f55605ec564d307f9deec5064210675f2d1f72ed49663dfbfaf0"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.003-seed0-post60.npz",
+    "checkpoint_sha256": "3f3da65aac6a3a45cc003e8e7f813ffc087640b4f08000d39751cfe6db7d451f"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.01-seed0-post60.npz",
+    "checkpoint_sha256": "0a04941c3e024894f325cf1c0a22396a239e324a26c9bbfea50f4d89f4d9761b"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.01-seed0-post60.npz",
+    "checkpoint_sha256": "bdf84b3fce8f321ef27126d288dcd78147ac157fd41ee4f06ab61fd64fdcc3c4"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.01-seed0-post60.npz",
+    "checkpoint_sha256": "4294a9baca5e1dd60f79cd1e81d66f9752b9887dd6c1624122bb70deee227bff"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.01-seed0-post60.npz",
+    "checkpoint_sha256": "31cf8883cd0ffac9fe9a5edc4fd621bb602f0673d9a2ba5a0e6458143a351152"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 0,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.01-seed0-post60.npz",
+    "checkpoint_sha256": "50bae531081d7196a047e7849c136d5d738a5e5d77fc456b1929eac310a710c8"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 0,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.01-seed0-post60.npz",
+    "checkpoint_sha256": "a022a9cbfc7c6798cdd7e655ae3a0ad6055c9c985fc5750d9a94543ff57863b3"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.003-seed1-post60.npz",
+    "checkpoint_sha256": "675753ec142b08a11002c1fd9e2a55031d726048059ce4a5c42e0df16a045389"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.003-seed1-post60.npz",
+    "checkpoint_sha256": "60b246cd63cb807cc5954d2a85af0599093c2e6278427bbaf9989212e8bf9d86"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.003-seed1-post60.npz",
+    "checkpoint_sha256": "d94ecac4721475d4b73d16d2910ab4c2a6108e5db3c10fb9357ae9c3c507e86b"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.003-seed1-post60.npz",
+    "checkpoint_sha256": "40e36233b326e3db01a68a2c09d3e2ba98e64be580ef9f3a590f1a14c9adf9c4"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.003-seed1-post60.npz",
+    "checkpoint_sha256": "51aa3cab3036044cfbe2e9404c0734f968f89125bdc5ab4691d8e777149246c2"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.003-seed1-post60.npz",
+    "checkpoint_sha256": "8559d715fb2e61d075dbed055cd287a5875cd82331530f2ebe871b09de414a75"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.01-seed1-post60.npz",
+    "checkpoint_sha256": "60087d9449e398ae4e0aa4cee1af4f388e0c241694d6c2483173e4165149b047"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.01-seed1-post60.npz",
+    "checkpoint_sha256": "dde204aca8fd9f2a7ba77db1b239a2f9645cc1f74f37f44f8bb91bc8d5470c0d"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.01-seed1-post60.npz",
+    "checkpoint_sha256": "4baf3a7fdab8c14f5fee25896b71462ca153d0f72c4780217b9cca64bd3c7eb7"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.01-seed1-post60.npz",
+    "checkpoint_sha256": "56bb0179829a7ca25e4b07ebe62eed4f15b23b5064e61e564dd42b1abdcb0d87"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 1,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.01-seed1-post60.npz",
+    "checkpoint_sha256": "d5106100902e5e9c8fd0b29329131f0b5e7e28435d267e84eba4b27ab0ac7c3e"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 1,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.01-seed1-post60.npz",
+    "checkpoint_sha256": "26e0e086cf101163b5c076e0e273e90a1f9555c3ab7209b0b911380964493b9d"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.003-seed2-post60.npz",
+    "checkpoint_sha256": "d424287a629e5462e42cb0b74c7cc1a42b22bd2378c76b6383148ec427219cbd"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.003-seed2-post60.npz",
+    "checkpoint_sha256": "827b58c21b836a2db71725c999faef1dd6e547f705f4ee14d338dae00468fd60"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.003-seed2-post60.npz",
+    "checkpoint_sha256": "ff848feeef6e9abd4f1338647d889b11cf7daa554f47514d77ff06db79c91e00"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.003-seed2-post60.npz",
+    "checkpoint_sha256": "a4565c23302cee8b89f8044bf6511bbda00475fe9c26c2e85cf794d3c3d8a64a"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.003-seed2-post60.npz",
+    "checkpoint_sha256": "0b2678601fef034684dda91185afeef6f8c27a35e1935e8695cda9deabfbeb76"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.003-seed2-post60.npz",
+    "checkpoint_sha256": "d7a5fc231bec8cc8d6f2ad27b78226d808f42e42fc334ef1867014a94ffd54b4"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.01-seed2-post60.npz",
+    "checkpoint_sha256": "6d963dd5c81b074fe1e6150284c3bcc120cbd36b52e7573bea6cd2c51782dd8f"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.01-seed2-post60.npz",
+    "checkpoint_sha256": "10d4cc3e8b19f95db13e7dfef5bb8aa1af427f09be7bbfe480332a31e5e40b45"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.01-seed2-post60.npz",
+    "checkpoint_sha256": "54ca4a778fada97e96cad429e17bbfcdeb5bfb58b14041fdab7d0c3d7eb88358"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.01-seed2-post60.npz",
+    "checkpoint_sha256": "42879ed38fa871ff6b79bdcc7ee0874bcee0587e98c047e7361534b86ca5111c"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 2,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.01-seed2-post60.npz",
+    "checkpoint_sha256": "4e783894b14947b030d5bb692e33c247c70e32ee84a131546b8c45b23329d72b"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 2,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.01-seed2-post60.npz",
+    "checkpoint_sha256": "f5805d19bb5cf880dc4530b31af7011c4853f9850f25c17e3d8c13db1ce77e99"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.003-seed3-post60.npz",
+    "checkpoint_sha256": "ecd58e88f02da7e06e65600aba7b4b2a881d5efb45ddf4d4c11cb9fe12c4da8a"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.003-seed3-post60.npz",
+    "checkpoint_sha256": "422c9f93c9aa5d6bd88f7a8386fb550757a99b5f7b9374eb29e0f28a6b62ccc2"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.003-seed3-post60.npz",
+    "checkpoint_sha256": "f1fc902bcc5b5d3c8cae5576ac9a79a3b5cdeda52feb4405a745a3c99cd60542"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.003-seed3-post60.npz",
+    "checkpoint_sha256": "8000a46a1b9eb6415a1d22f2b19c004c7595872d4cd20bf86e43032ddb3a5d3f"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.003-seed3-post60.npz",
+    "checkpoint_sha256": "0137d9c92173ac25648b07be159025b5f8089946fdd0ae765dd7e99e8f3aa882"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.003-seed3-post60.npz",
+    "checkpoint_sha256": "25b3443152098e99b29f46fe0b931c889582c2fc8a280d8f1017c293c282085f"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.01-seed3-post60.npz",
+    "checkpoint_sha256": "9821a5b8940bada065691c34afbe1885568de9166f8d18bb5274da44a974be25"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.01-seed3-post60.npz",
+    "checkpoint_sha256": "353a5a6f26d9b85a2957f272fff33b38b725baf3122da2a9cfff23dba450dbea"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.01-seed3-post60.npz",
+    "checkpoint_sha256": "d299d5dee2b3622b70e08b261699f4e88503157d8c5dc297695b7548e4cc6c7e"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.01-seed3-post60.npz",
+    "checkpoint_sha256": "fe534f74f34a24d41c9794576d6f28c18d4e9eae635bfbbae2a7682b913e24b6"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 3,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.01-seed3-post60.npz",
+    "checkpoint_sha256": "051f7eac22bd9601116e679a04972432863e428dc1dd23c9ccba2bc177a5924a"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 3,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.01-seed3-post60.npz",
+    "checkpoint_sha256": "12962df005be08d79d005453c401f420ac04f80a8c18d6a9beed2cb5d0b18797"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.003-seed4-post60.npz",
+    "checkpoint_sha256": "ce6c94098aa31a398e3ea56c4a093187a4a0b35f27df0c090ad7261b052560bc"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.003-seed4-post60.npz",
+    "checkpoint_sha256": "5045f902f4ce9fa570f06a3ee6226fa4f23f6b16fb0a3700594252459f5b32d5"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.003-seed4-post60.npz",
+    "checkpoint_sha256": "b8f2598052fff132f7e29203d976d3983879c61d00c87359f7edc5e0a4c4e276"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.003-seed4-post60.npz",
+    "checkpoint_sha256": "f82993026100fd7438ac8110ab983e41838165da726a6895ac6762f6890956c4"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.003-seed4-post60.npz",
+    "checkpoint_sha256": "717f936b4b8ced74d446ec052da279a2a729a838e255f6cc483996418ae4d764"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.003,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.003-seed4-post60.npz",
+    "checkpoint_sha256": "4eb1e98aad1f855015f19390cce5e3cf0bf38e4226d467a8b4ab66993435b3d2"
+  },
+  {
+    "method": "T2",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T2-kl0.01-seed4-post60.npz",
+    "checkpoint_sha256": "1b8158751519be5c15f0f3ccf15d012369fe9b9c8fd757e33c123bf2ce1dc641"
+  },
+  {
+    "method": "T3",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T3-kl0.01-seed4-post60.npz",
+    "checkpoint_sha256": "57714dcf82f1ff192c3c397937a8165008f15a2926a5f71b7b7c06c283ef2a0d"
+  },
+  {
+    "method": "T6",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T6-kl0.01-seed4-post60.npz",
+    "checkpoint_sha256": "bfa19eb93ad72d0ceb3115951577e0c0cecb2d277c18f8a9389042c086c893cb"
+  },
+  {
+    "method": "T7",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/T7-kl0.01-seed4-post60.npz",
+    "checkpoint_sha256": "934e5e0a86e150a864ecc6f164f06d80b17f480e0ad9ed721a75241de1607dfd"
+  },
+  {
+    "method": "GR",
+    "origin": "R0",
+    "seed": 4,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GR-kl0.01-seed4-post60.npz",
+    "checkpoint_sha256": "1c7d2248b7b6103bc91f4baa3d22a4549c16b9937c568aedf6b76c2e665fab30"
+  },
+  {
+    "method": "GP",
+    "origin": "P10",
+    "seed": 4,
+    "kl_limit": 0.01,
+    "phase": "after",
+    "checkpoint": "runs/corridor-staged-safety/kl/checkpoints/GP-kl0.01-seed4-post60.npz",
+    "checkpoint_sha256": "64c70617bf29f24165582fe713502b923d4f36ab14d5627dabd155baf7f62541"
+  }
+]
