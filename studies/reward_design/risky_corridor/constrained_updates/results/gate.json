@@ -1,0 +1,7 @@
+{
+  "lower_constraints_authorized": false,
+  "qualifying_methods": [],
+  "rule": "A4_or_A5_all5_seeds_stochastic_heldout_progress_ge35_failure_le.05",
+  "evaluation_episodes": 5000,
+  "statistical_safety_guarantee": false
+}

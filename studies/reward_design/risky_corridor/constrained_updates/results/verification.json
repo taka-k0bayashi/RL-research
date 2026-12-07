@@ -1,0 +1,29 @@
+{
+  "train5": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "train",
+    "conditions": 30,
+    "new_conditions": 20,
+    "probe_rows": 0,
+    "adam_deltas_verified": true
+  },
+  "probes": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "probes",
+    "conditions": 0,
+    "new_conditions": 0,
+    "probe_rows": 700,
+    "probe_checkpoints": 70,
+    "matched_speed_verified": true
+  },
+  "feasibility": {
+    "complete": true,
+    "actual_device": "cuda:0",
+    "mode": "feasibility",
+    "conditions": 0,
+    "new_conditions": 0,
+    "probe_rows": 0
+  }
+}

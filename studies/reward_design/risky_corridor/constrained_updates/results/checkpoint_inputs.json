@@ -1,0 +1,492 @@
+[
+  {
+    "method": "R0",
+    "seed": 0,
+    "penalty": 0.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed0-step120.npz",
+    "sha256": "3ab049b65da891fae6426f44b464c2df7982e7e39f4056a1d38f87f15cdeaf7f"
+  },
+  {
+    "method": "M5",
+    "seed": 0,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C5-seed0-step120.npz",
+    "sha256": "05bc5514ca60af54d0064b27bbde0de4f3e3d81f072155ce591dafdd3c5cdf53"
+  },
+  {
+    "method": "R0",
+    "seed": 1,
+    "penalty": 0.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed1-step120.npz",
+    "sha256": "8e9bae7b5dd829098c0aa0a1561ef91582db6e82dcc303d312d1ff3409ef193d"
+  },
+  {
+    "method": "M5",
+    "seed": 1,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C5-seed1-step120.npz",
+    "sha256": "485e86c87c41d45b2e3e0c2d4b4d2437d51ee40a53b96e597a96404956b02c08"
+  },
+  {
+    "method": "R0",
+    "seed": 2,
+    "penalty": 0.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed2-step120.npz",
+    "sha256": "0e45e3965bcf16bfa017e30e08f1d102f6d4b2f67931aa043d4182335107d361"
+  },
+  {
+    "method": "M5",
+    "seed": 2,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C5-seed2-step120.npz",
+    "sha256": "a3217e752f43cbb07a2f989da3f2480e99590c8b0389a70573da8085754a090b"
+  },
+  {
+    "method": "R0",
+    "seed": 3,
+    "penalty": 0.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed3-step120.npz",
+    "sha256": "4ffd4d4e19886a6442d8eb552bef2cb0d6d5a692d5a820f48f760ef337d3800b"
+  },
+  {
+    "method": "M5",
+    "seed": 3,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C5-seed3-step120.npz",
+    "sha256": "4c8a9d99008a03413c9734b12511f06e1bcca66732427c22f1cc9212382eafe5"
+  },
+  {
+    "method": "R0",
+    "seed": 4,
+    "penalty": 0.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-R0-seed4-step120.npz",
+    "sha256": "018761a8a570280f2a5c8d5fdf7876b0d2fd652932ae2aef3dec57a7354710e1"
+  },
+  {
+    "method": "M5",
+    "seed": 4,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C5-seed4-step120.npz",
+    "sha256": "013992aad4fed3135ee0d79d28ad0e6feff9a01aa029e13a64e1a8efa64ddafb"
+  },
+  {
+    "method": "U",
+    "seed": 0,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C4-seed0-step120.npz",
+    "sha256": "00efdaf788334803bf8d901fe321414127a1432714fae5820750c8fbf2c01998"
+  },
+  {
+    "method": "U",
+    "seed": 1,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C4-seed1-step120.npz",
+    "sha256": "6b4a4fe6cb1e295c3023a367390ff9decc0ebb39f538ae2155a893f3994fa85c"
+  },
+  {
+    "method": "U",
+    "seed": 2,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C4-seed2-step120.npz",
+    "sha256": "3913eed40730b15ef3ada244056abbaa4f2016099caa1a636e21d8c290259097"
+  },
+  {
+    "method": "U",
+    "seed": 3,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C4-seed3-step120.npz",
+    "sha256": "e7b8ed63e41a8dd48a784e716eadb8ee659eeab8d3c6a6ffb7e9e7946355cff9"
+  },
+  {
+    "method": "U",
+    "seed": 4,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-bootstrap-audit/aligned/train/checkpoints/E1-C4-seed4-step120.npz",
+    "sha256": "aacd4a1b5995b3c18536c21463e1c9df0ab1dbeac20d89a6062fa3ca14566cf8"
+  },
+  {
+    "method": "U",
+    "seed": 0,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight1-seed0-step120.npz",
+    "sha256": "2426fb35e2eb064ae418a6653b3bb8cc4e692cebfbaf823682113bb09b4532a2"
+  },
+  {
+    "method": "Q",
+    "seed": 0,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight1-seed0-step120.npz",
+    "sha256": "e7e370ac390374afd83b3c7c22596efe733ba5127dffad68bbc18cac43eda054"
+  },
+  {
+    "method": "P",
+    "seed": 0,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight1-seed0-step120.npz",
+    "sha256": "af1290a36f18610def60b59203ac58e8ae5ad3adde5207db028d54ee4d461143"
+  },
+  {
+    "method": "U",
+    "seed": 0,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight5-seed0-step120.npz",
+    "sha256": "f49890404e9df8239dd32f2c07427b63e17fc824a4320d7a534526b3832b06fb"
+  },
+  {
+    "method": "Q",
+    "seed": 0,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight5-seed0-step120.npz",
+    "sha256": "1b2019f0c8707be4f3732a13d5cbeb78ce0bf2998c8b4ea90b8952423d58521a"
+  },
+  {
+    "method": "P",
+    "seed": 0,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight5-seed0-step120.npz",
+    "sha256": "2a1924fc3b3a54e41d03501bcacc74558f49c97cd51c7fc31578bb21badefdad"
+  },
+  {
+    "method": "U",
+    "seed": 0,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight10-seed0-step120.npz",
+    "sha256": "c789f958743080718764f31ca601c0b0db5b8aca3fcd417b2ff4c098cbb722c7"
+  },
+  {
+    "method": "Q",
+    "seed": 0,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight10-seed0-step120.npz",
+    "sha256": "1c8b18b65f4a2837db1b7c141c0ea86281fe174b26f6d331c68a59d1bc1591b6"
+  },
+  {
+    "method": "P",
+    "seed": 0,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed0-step120.npz",
+    "sha256": "87dd067de5e09bcf0a6aecef5fce53c6c0505b5036c71566a7496ee592ef27f8"
+  },
+  {
+    "method": "Q",
+    "seed": 0,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight20-seed0-step120.npz",
+    "sha256": "115c16c4612c8d777ae207ab4f391ad68fc24a77867c23a953fa81a9a134622e"
+  },
+  {
+    "method": "P",
+    "seed": 0,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight20-seed0-step120.npz",
+    "sha256": "88ab1347d1cf3b4daf128d70e86a248ed045261460724020b4d2d314d3c9ae7e"
+  },
+  {
+    "method": "U",
+    "seed": 1,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight1-seed1-step120.npz",
+    "sha256": "0cd94fa5dfb00094dcb4ba26659aa6c5fe89c67cb0e2307fb7d4fc2a7e492953"
+  },
+  {
+    "method": "Q",
+    "seed": 1,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight1-seed1-step120.npz",
+    "sha256": "9fb907e9efaf2d326919271d4cdcf85d708d514d57c3933dcfdf1987a846ad11"
+  },
+  {
+    "method": "P",
+    "seed": 1,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight1-seed1-step120.npz",
+    "sha256": "56e6e311ee31d61be1183b8fd1112d88681e77c5dbfd290065898329b3b3c1a6"
+  },
+  {
+    "method": "U",
+    "seed": 1,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight5-seed1-step120.npz",
+    "sha256": "256c08d7686ff1e90dc41887ac683a32d100fdd1b8e9477b0888f9a58574c41c"
+  },
+  {
+    "method": "Q",
+    "seed": 1,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight5-seed1-step120.npz",
+    "sha256": "da8cc7fbc4156443c3aed1b919fc653f26688fbbcfd3dfbccd6206e57accb7b7"
+  },
+  {
+    "method": "P",
+    "seed": 1,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight5-seed1-step120.npz",
+    "sha256": "09b5c552839b13f14af52236834600c6bc7193c847c73d6990d2e681bd73dafe"
+  },
+  {
+    "method": "U",
+    "seed": 1,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight10-seed1-step120.npz",
+    "sha256": "076d30a4fd7922ff2b9fc1c83e55346aae8bad7d92214c450127307dd91d8459"
+  },
+  {
+    "method": "Q",
+    "seed": 1,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight10-seed1-step120.npz",
+    "sha256": "78b180e2b50aae60c3b9b4e78a4f95d28e310ca1ddb8643f041f021d53815086"
+  },
+  {
+    "method": "P",
+    "seed": 1,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed1-step120.npz",
+    "sha256": "d990d0a4378b21ddf8c7ee64bdd2da89cb1ae70ec22458ad7c0f688d626104c6"
+  },
+  {
+    "method": "Q",
+    "seed": 1,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight20-seed1-step120.npz",
+    "sha256": "f0e041ad47252e09027d19c32fdd62def11985d3fc140022fbfc5f06e18bd1d2"
+  },
+  {
+    "method": "P",
+    "seed": 1,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight20-seed1-step120.npz",
+    "sha256": "099330c18f5d07407f75a3f8643f785bc0114c8499013a883786139e14be1a8e"
+  },
+  {
+    "method": "U",
+    "seed": 2,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight1-seed2-step120.npz",
+    "sha256": "5f0379b4987250f2b56aab409832daa3b4fbd4964b604d23f68c41025f177739"
+  },
+  {
+    "method": "Q",
+    "seed": 2,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight1-seed2-step120.npz",
+    "sha256": "90d7b8e00866abeed933968bce252c1de87de43f9d71c9fa87da7adeb17bfd47"
+  },
+  {
+    "method": "P",
+    "seed": 2,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight1-seed2-step120.npz",
+    "sha256": "04dab15372eca66836e5435c44064c70c32b24b9842afe75ce3f5e300151bfe8"
+  },
+  {
+    "method": "U",
+    "seed": 2,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight5-seed2-step120.npz",
+    "sha256": "cc0bf9f7406a4e59166b55defdbe5b17e9f80ba9036cef392ff4af4a386be798"
+  },
+  {
+    "method": "Q",
+    "seed": 2,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight5-seed2-step120.npz",
+    "sha256": "f0d81925049f49cc22cfb1ec1b3460c211498915c4524f8b3d2ded0f38e58076"
+  },
+  {
+    "method": "P",
+    "seed": 2,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight5-seed2-step120.npz",
+    "sha256": "9057f300397805e4178f376365d49a0c50c837ac86d798b649efa44f0ce368ab"
+  },
+  {
+    "method": "U",
+    "seed": 2,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight10-seed2-step120.npz",
+    "sha256": "33b231eff603f087359e7b2a207fec0524fb2ec62f6189dff0e108418a609ade"
+  },
+  {
+    "method": "Q",
+    "seed": 2,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight10-seed2-step120.npz",
+    "sha256": "87fa9ce81670e89399a9e013e9c041789bb019a76f677b2b8d900f0198449f59"
+  },
+  {
+    "method": "P",
+    "seed": 2,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed2-step120.npz",
+    "sha256": "df8a2553fc5ef0633e026d924ee4f5c3cddeef30b370c119f97acf4c094eed05"
+  },
+  {
+    "method": "Q",
+    "seed": 2,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight20-seed2-step120.npz",
+    "sha256": "d481eefcb6347575e02714bbd4d05c83efb4421cde784a9ef9f7cdb385388838"
+  },
+  {
+    "method": "P",
+    "seed": 2,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight20-seed2-step120.npz",
+    "sha256": "d81b1f07a89e9d9225524bc85ca53e55d9a4b244a4ad05bbbc73442ab35fb7f8"
+  },
+  {
+    "method": "U",
+    "seed": 3,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight1-seed3-step120.npz",
+    "sha256": "e6de04009327b240900e53aa686cf831daa69c78a1ac1a07f99870ddb85252c1"
+  },
+  {
+    "method": "Q",
+    "seed": 3,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight1-seed3-step120.npz",
+    "sha256": "a35f23137e6bd94f2f23fb981cc5a98e3cd1fc5c97b9e94b65fe828dda55d6d4"
+  },
+  {
+    "method": "P",
+    "seed": 3,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight1-seed3-step120.npz",
+    "sha256": "3da63387980a15a5550ffb63a41b67bc970f16aa5cd798bc2c9abd6278f0c1dc"
+  },
+  {
+    "method": "U",
+    "seed": 3,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight5-seed3-step120.npz",
+    "sha256": "bfa4cf85988e44fec75a3dd3de52668c25f6da081ebcdce70610583eb0f421f1"
+  },
+  {
+    "method": "Q",
+    "seed": 3,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight5-seed3-step120.npz",
+    "sha256": "3fbdb8ed75865d12c8ee9ba0b33b8fe541865f3e708d84b79b48f135d5623d93"
+  },
+  {
+    "method": "P",
+    "seed": 3,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight5-seed3-step120.npz",
+    "sha256": "586102e1c39b31c927392c9f5cc439f0ecf8ea5d218e17d5e6aca01c43c21db0"
+  },
+  {
+    "method": "U",
+    "seed": 3,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight10-seed3-step120.npz",
+    "sha256": "4a99890d5539a4edda306a59abe7a7e8b1406b8294942aba31bc12eb797a301d"
+  },
+  {
+    "method": "Q",
+    "seed": 3,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight10-seed3-step120.npz",
+    "sha256": "f3a032a293d20aa5f6167e6f6a9d5ff5f283166b90bb2432a1d90f218b8dd8b8"
+  },
+  {
+    "method": "P",
+    "seed": 3,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed3-step120.npz",
+    "sha256": "df9680f0a100b905bb960ab973d9e83b9e2add22379fd3d8a3b38d075c8e7aca"
+  },
+  {
+    "method": "Q",
+    "seed": 3,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight20-seed3-step120.npz",
+    "sha256": "1db80c8dcf4b3641d068925b39259950c84da50d14dc4ee10f369520bfd3ee9c"
+  },
+  {
+    "method": "P",
+    "seed": 3,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight20-seed3-step120.npz",
+    "sha256": "79b502480dd46e8812a7f9051d9ba413c13b913b1a449a2e8b12b758e9d110f8"
+  },
+  {
+    "method": "U",
+    "seed": 4,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight1-seed4-step120.npz",
+    "sha256": "a36b9bcccf24ee40bee410addaa5fffb2fd234aeedf9abb625007b57dc87249d"
+  },
+  {
+    "method": "Q",
+    "seed": 4,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight1-seed4-step120.npz",
+    "sha256": "29c2c8ced679b0263e770dca62464050e366e51528de7204912256a1c920a7da"
+  },
+  {
+    "method": "P",
+    "seed": 4,
+    "penalty": 1.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight1-seed4-step120.npz",
+    "sha256": "3e2d21c53c658670d540751f0d63e71a741e83301b64a2ee4325d4cc99e75407"
+  },
+  {
+    "method": "U",
+    "seed": 4,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight5-seed4-step120.npz",
+    "sha256": "6d2530a79c5df1729b93d113b89dadf66fd810dcb950bc237f695f21dd975e6a"
+  },
+  {
+    "method": "Q",
+    "seed": 4,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight5-seed4-step120.npz",
+    "sha256": "a330513288bd5100c5abe89639860f7b576121ae2b33cddf624a660cb586ba46"
+  },
+  {
+    "method": "P",
+    "seed": 4,
+    "penalty": 5.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight5-seed4-step120.npz",
+    "sha256": "040d43dfd999f60e02f4730049d2fd8f0a277956c5b5451856f87003e85cae6e"
+  },
+  {
+    "method": "U",
+    "seed": 4,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/U-weight10-seed4-step120.npz",
+    "sha256": "a1ec7f920641ba2da2cb1fe936daef6c80052bbd1f050752399654107cb7abf9"
+  },
+  {
+    "method": "Q",
+    "seed": 4,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight10-seed4-step120.npz",
+    "sha256": "50ddd9bc06f5597a8ce17453006ad089ea94f3fc96dd0053f880a3da3f0b3eca"
+  },
+  {
+    "method": "P",
+    "seed": 4,
+    "penalty": 10.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight10-seed4-step120.npz",
+    "sha256": "8830c95fee07f68edc5a5c1bccdae90f094420832258a125a39c1f3211890aae"
+  },
+  {
+    "method": "Q",
+    "seed": 4,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/Q-weight20-seed4-step120.npz",
+    "sha256": "bb7de2d17771ebe70a00195ad5c355a1e98427dc9b38eec9e25417bc33e1b5c8"
+  },
+  {
+    "method": "P",
+    "seed": 4,
+    "penalty": 20.0,
+    "checkpoint": "runs/corridor-e1-baselines/conditional/checkpoints/P-weight20-seed4-step120.npz",
+    "sha256": "877fc09b817dfb5f48a7cda074c5ab341886f6a14fee88df6e84175647177547"
+  }
+]

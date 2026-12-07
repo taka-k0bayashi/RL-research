@@ -29,3 +29,5 @@
 - [Risky Corridor：ブートストラップ誤差・固定target・外乱下の比較](risky_corridor/bootstrap_audit/README.md)
 
 - [Risky Corridor E1：目的・失敗勾配と独立baseline選択](risky_corridor/e1_baselines/README.md)
+
+- [Risky Corridor E1：自動重み・制約付き更新と固定速度技能](risky_corridor/constrained_updates/README.md)

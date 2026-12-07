@@ -1,0 +1,31 @@
+{
+  "training_stages": [
+    "train5"
+  ],
+  "lower_decision": {
+    "gate": {
+      "lower_constraints_authorized": false,
+      "qualifying_methods": [],
+      "rule": "A4_or_A5_all5_seeds_stochastic_heldout_progress_ge35_failure_le.05",
+      "evaluation_episodes": 5000,
+      "statistical_safety_guarantee": false
+    },
+    "feasibility": {
+      "0.05": true,
+      "0.03": true,
+      "0.02": true
+    },
+    "additional": [
+      {
+        "constraint": 0.03,
+        "executed": false,
+        "reason": "5% learned-policy gate or feasibility did not pass"
+      },
+      {
+        "constraint": 0.02,
+        "executed": false,
+        "reason": "5% learned-policy gate or feasibility did not pass"
+      }
+    ]
+  }
+}
