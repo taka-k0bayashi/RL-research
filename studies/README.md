@@ -66,3 +66,5 @@
 [技能獲得後に安全制約へ切り替えるE1実験](reward_design/risky_corridor/staged_safety/README.md)を追加しました。
 
 [安全制約の適用時期と経験費用](reward_design/risky_corridor/safety_timing/README.md)を追加しました。
+
+[排除型報酬の独立確認と補助報酬の除去](reward_design/risky_corridor/auxiliary_rewards/README.md)を追加しました。

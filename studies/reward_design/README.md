@@ -35,3 +35,5 @@
 - [Risky Corridor E1：技能獲得後の安全制約](risky_corridor/staged_safety/README.md)
 
 - [Risky Corridor：制約の適用時期・経験費用・切り替え判定](risky_corridor/safety_timing/README.md)
+
+- [Risky Corridor：独立確認と補助報酬H0〜H3](risky_corridor/auxiliary_rewards/README.md)
