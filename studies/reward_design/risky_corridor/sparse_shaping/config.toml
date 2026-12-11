@@ -1,0 +1,16 @@
+seeds = [30,31,32,33,34]
+updates = 120
+retention_updates = 40
+goal_distance = 60.0
+disturbance_sigma = 0.8
+environments = 128
+evaluation_environments = 5000
+checkpoint_interval = 20
+epochs = 4
+learning_rate = 0.0003
+gae_lambda = 0.95
+actor_clip = 0.5
+critic_clip = 0.5
+ppo_clip = 0.2
+entropy = 0.001
+minibatch_size = 1024

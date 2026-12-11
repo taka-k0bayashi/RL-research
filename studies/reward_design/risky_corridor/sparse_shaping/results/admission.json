@@ -1,0 +1,4 @@
+{
+  "feasible": true,
+  "criterion": "One common controller speed has success>=.8 on all5seeds"
+}
