@@ -70,3 +70,5 @@
 [排除型報酬の独立確認と補助報酬の除去](reward_design/risky_corridor/auxiliary_rewards/README.md)を追加しました。
 
 [疎なゴール報酬と補助報酬](reward_design/risky_corridor/sparse_shaping/README.md)を追加しました。
+
+[PBRSの補助価値・GAEの機構比較](reward_design/risky_corridor/pbrs_mechanism/README.md)を追加しました。

@@ -1,0 +1,212 @@
+[
+  {
+    "method": "P0",
+    "seed": 30,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S0-w0-seed30",
+    "manifest_sha256": "99039d94120acc2f4fd2b3891e06120ae5f92403b9a086a546d2296f1b3ec3d0"
+  },
+  {
+    "method": "P0",
+    "seed": 31,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S0-w0-seed31",
+    "manifest_sha256": "8d3a0f0416a6f83ef19a8593a07fdb312f495b3c10b7fca9faf0870522c1a122"
+  },
+  {
+    "method": "P0",
+    "seed": 32,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S0-w0-seed32",
+    "manifest_sha256": "7e11587a97eee59e6d9485043aaf34a3549b0a3b361e647e4c969a2ffb3c963b"
+  },
+  {
+    "method": "P0",
+    "seed": 33,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S0-w0-seed33",
+    "manifest_sha256": "8fe27f2f9e0c84eae57b550dd53bfb8518fb847cb20380e9eef96cc522ee9d88"
+  },
+  {
+    "method": "P0",
+    "seed": 34,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S0-w0-seed34",
+    "manifest_sha256": "8843cf7818db1a7eff5d0d2fcfa70bd77d59761efa2dee2d2aaedfb96c25fd0b"
+  },
+  {
+    "method": "P1",
+    "seed": 30,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S2-w2-seed30",
+    "manifest_sha256": "ed82246749fee0bbf123a59cf1939ade0fe6adc5ca117409a25e1196fa685808"
+  },
+  {
+    "method": "P1",
+    "seed": 31,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S2-w2-seed31",
+    "manifest_sha256": "2dcca71bea5459d2cb265381e4c091796bb6b7ffadad9b0a0e5887fbd5d21232"
+  },
+  {
+    "method": "P1",
+    "seed": 32,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S2-w2-seed32",
+    "manifest_sha256": "0135f05f05d4bcedf4f11f92015e96fc85e045885e485c1fef7c039c448c2cf9"
+  },
+  {
+    "method": "P1",
+    "seed": 33,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S2-w2-seed33",
+    "manifest_sha256": "453190f191a486ba94634b9ad79d9200486576dbadc20378c16a521b0cec5771"
+  },
+  {
+    "method": "P1",
+    "seed": 34,
+    "reused": true,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-sparse-shaping/paths/S2-w2-seed34",
+    "manifest_sha256": "ec8c1cdbac211a67b2e048ff318ba625fffa1d28bec000554c728a469b59359c"
+  },
+  {
+    "method": "P2",
+    "seed": 30,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P2-seed30",
+    "manifest_sha256": "7ff95b769b4dcf80910dbe66f02ca2a5a1f1ebe0aee7bc83f3e9b1d061ab576a"
+  },
+  {
+    "method": "P2",
+    "seed": 31,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P2-seed31",
+    "manifest_sha256": "eca1af38839e843f6eaf52c81c9012d0d85f40c72028b7e7ccfe1e88e90ccffd"
+  },
+  {
+    "method": "P2",
+    "seed": 32,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P2-seed32",
+    "manifest_sha256": "b124ebbe55d5d4f877428a64316dea173126042b81cdbc122d01db0635623cf1"
+  },
+  {
+    "method": "P2",
+    "seed": 33,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P2-seed33",
+    "manifest_sha256": "b35a1a60f02bd9fc4b96612d609caf421cc4b1f705ef55f5766689a43c716afe"
+  },
+  {
+    "method": "P2",
+    "seed": 34,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P2-seed34",
+    "manifest_sha256": "a3cc705c682d310d9fc18b55ae3d4e0a890f7fc2702d4e61bd442ab4bb3c7b62"
+  },
+  {
+    "method": "P3",
+    "seed": 30,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P3-seed30",
+    "manifest_sha256": "cc4bab10a6c2d35e714f1f615e96799e1b36f4b9b65a0c1732647209da9ed06a"
+  },
+  {
+    "method": "P3",
+    "seed": 31,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P3-seed31",
+    "manifest_sha256": "7dfdbc233a43857f3eb32cdcbea658449e915fcd2663904fef3f69d4cce2f4ce"
+  },
+  {
+    "method": "P3",
+    "seed": 32,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P3-seed32",
+    "manifest_sha256": "dcd1f1715d8431a7b160e41defaf17ab7dcd51515636f3db75f14aa6d76c2541"
+  },
+  {
+    "method": "P3",
+    "seed": 33,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P3-seed33",
+    "manifest_sha256": "94313799919dcdf44f18bedb5f1021b9e103e5509a43456627c3f2b7711f528d"
+  },
+  {
+    "method": "P3",
+    "seed": 34,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P3-seed34",
+    "manifest_sha256": "79fb321fe8d6dd267402cc4e6fe3432a3e225f842d05fb380ecb32296d248b7e"
+  },
+  {
+    "method": "P4",
+    "seed": 30,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P4-seed30",
+    "manifest_sha256": "ba3e1596952ccf7e70aeded5a524e22e9a9c05a72f6450c8c21afdd668eb49df"
+  },
+  {
+    "method": "P4",
+    "seed": 31,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P4-seed31",
+    "manifest_sha256": "2e219cb39996e44124aaac45fd2653b02947f7350a000e7c85b03c7983f42aa9"
+  },
+  {
+    "method": "P4",
+    "seed": 32,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P4-seed32",
+    "manifest_sha256": "5605dd90fa403db7cf72bb5a98f1a319aeabedb9213a23efb0e2798656e853c9"
+  },
+  {
+    "method": "P4",
+    "seed": 33,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P4-seed33",
+    "manifest_sha256": "dbe88de53ed21d8f954af575c572b4337a06514610e249929e8ca308cd6c36e3"
+  },
+  {
+    "method": "P4",
+    "seed": 34,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P4-seed34",
+    "manifest_sha256": "f1ba8bd5693782eb4a676ee02e1332462607cd65832d5c0894c20ccb32bec8dd"
+  },
+  {
+    "method": "P5",
+    "seed": 30,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P5-seed30",
+    "manifest_sha256": "6723d66f55aa040e255486d9f1bc689bbd0a13bff3f9f73455214c45f4a33a04"
+  },
+  {
+    "method": "P5",
+    "seed": 31,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P5-seed31",
+    "manifest_sha256": "b4267a36b9be444eace51a4bfd32e70b1cbf6b407ed2761dd74986e315191765"
+  },
+  {
+    "method": "P5",
+    "seed": 32,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P5-seed32",
+    "manifest_sha256": "234a8f951e97000cb105f937be5bfd1e36bd40c627a16c3646de4fe93521b3ce"
+  },
+  {
+    "method": "P5",
+    "seed": 33,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P5-seed33",
+    "manifest_sha256": "9e1fdbb2471c29b575aa8a5446438d22c3ef6032ac955f16afcb9482881a74cc"
+  },
+  {
+    "method": "P5",
+    "seed": 34,
+    "reused": false,
+    "folder": "/mnt/c/Users/PC2209/orca/workspaces/RL-research/feature-car-racing/runs/corridor-pbrs-mechanism/paths/P5-seed34",
+    "manifest_sha256": "df33a0a17f3c6394521f56f489f920185c4c97f3f03a9a8f142c2742ec23ae05"
+  }
+]

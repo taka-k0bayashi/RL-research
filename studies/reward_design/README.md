@@ -39,3 +39,5 @@
 - [Risky Corridor：独立確認と補助報酬H0〜H3](risky_corridor/auxiliary_rewards/README.md)
 
 - [Risky Corridor：疎なゴール報酬とPBRS](risky_corridor/sparse_shaping/README.md)
+
+- [Risky Corridor：PBRSの補助価値とGAE](risky_corridor/pbrs_mechanism/README.md)

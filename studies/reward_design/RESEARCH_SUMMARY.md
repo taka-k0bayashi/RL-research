@@ -132,3 +132,7 @@ baselineの確率的評価の前進距離：M0=18.378、M1=34.959、M2=43.063、
 ## 疎な目的報酬とPBRS
 
 [疎なゴールタスク](risky_corridor/sparse_shaping/results/RESULTS.md)では、前進最大化とは区別して到達確率を評価します。全終端でのPBRS補正、設計制御器の事前判定、学習速度と最適方策保存の区別、補助除去後の維持を記録しています。実施可否と適用対象の完了条件は個別報告を参照してください。
+
+## PBRSの補助価値とGAE
+
+[機構比較](risky_corridor/pbrs_mechanism/results/RESULTS.md)では既存P0/P1を再利用し、新規20経路と15パネルの同一Rollout診断を実施しました。正確な補助価値による相殺、Actor λと固定Critic targetの区別、Adam初期化による診断の限界を明記しています。進行位置追加・除去時期・学習率調整・排除項統合は後続研究です。
