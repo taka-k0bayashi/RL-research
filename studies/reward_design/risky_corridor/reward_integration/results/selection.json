@@ -1,0 +1,11 @@
+{
+  "danger_boundary": 0.7,
+  "constraint": 0.15,
+  "controller_speed": 5.5,
+  "controller_lateral_gain": 2.0,
+  "controller_heading_gain": 5.0,
+  "controller_max_cost": 0.1188,
+  "controller_min_success": 0.9511999487876892,
+  "learned_no_cost_mean_cost": 0.202,
+  "learned_no_cost_mean_success": 0.9706799864768982
+}

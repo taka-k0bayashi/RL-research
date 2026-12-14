@@ -45,3 +45,5 @@
 - [Risky Corridor：PBRSの観測・学習速度・信号制御](risky_corridor/pbrs_control/README.md)
 
 - [Risky Corridor：補助GAEとPBRSの自動除去](risky_corridor/pbrs_horizon/README.md)
+
+- [Risky Corridor：報酬3成分の統合](risky_corridor/reward_integration/README.md)

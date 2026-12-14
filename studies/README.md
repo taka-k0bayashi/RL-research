@@ -76,3 +76,5 @@
 [PBRSの観測・学習速度・信号制御](reward_design/risky_corridor/pbrs_control/README.md)を追加しました。
 
 [補助GAEの時間範囲とPBRS自動除去](reward_design/risky_corridor/pbrs_horizon/README.md)を追加しました。
+
+[目的・補助・排除型信号の統合](reward_design/risky_corridor/reward_integration/README.md)を追加しました。

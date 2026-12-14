@@ -1,0 +1,15 @@
+{
+  "evaluation.csv": "342a6003f3ddafb34eb89e092e4a74936fa709cb3df92cc63d2c10c918dfd2ce",
+  "experience.csv": "f8a0d482315bb586b8e4852bc0dbea8ea559f68093c24a89a34ae0a08e83c31e",
+  "feasibility.csv": "7e40b1a0ae2a170610536fbec2bf4f905bc856cee4940b489301f96d81651ca2",
+  "feasibility_initial.csv": "1629a7e529006507d4b7607538ad4137de8cd4c09b7ed92acee44bab3a53b71d",
+  "learning_curves.png": "ae9a71d88a0d6d283b451c267f8db33a5b054124d35e7f527abf8346f4922f19",
+  "paired_differences.csv": "76dc513d1f00b7f907f2a26e5f0cb78c6cf01b6f4eab3f406c7f321866b230d6",
+  "pilot_summary.json": "ccd62fdcf3446989df76df068c3e073446b9927d2820054cd55fd33ab16a7e5f",
+  "provenance.json": "be85075b4c7d55c1dcda3b5274efcf68d1e399d07b33eecc83f743a2f9693202",
+  "RESULTS.md": "ec8af9a562ce6a65888a900315dfef3d346f049cf7fa8b7843143b5874b6b86e",
+  "seed_metrics.csv": "61f504e06901b31778c0a49c0bbb21dae0df11e5b7a5698c7fe4735eed3d579a",
+  "selection.json": "e26ec67bf9fae9dc3e2bc20db7a74285cd18823bef6caaf29af6bbd234bac5bd",
+  "signal_traces.csv": "0768233674892695db49f942915bdf92ecfdf4a855712d55392c3b7fd92307bc",
+  "summary.csv": "dd55854fb94cd2a96e9b87245893c3ac4f079f23f85d809515d5f8b1895660c5"
+}

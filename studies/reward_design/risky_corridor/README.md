@@ -202,3 +202,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 [PBRSの観測・学習速度・信号制御](pbrs_control/README.md)ではCritic位置観測、補助Optimizer、補助維持・途中除去を全状態からの分岐で比較します。
 
 [補助GAEとPBRSの自動除去](pbrs_horizon/README.md)ではActor側λとCritic targetを分離し、新規seedで固定40更新と自動判定を評価費用込みで比較します。
+
+[報酬3成分の統合](reward_integration/README.md)では疎なゴール、PBRS、成功と共存する非終端の危険領域コストを使い、新規seedで6方式を同更新数・共通経験予算で比較しています。

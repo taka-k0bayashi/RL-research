@@ -1,0 +1,182 @@
+[
+  {
+    "method": "I0",
+    "seed": 50,
+    "source": "runs/corridor-reward-integration/paths/I0-seed50",
+    "manifest_sha256": "fa7647c1e42b9cae5af78f5a5b68a48596e4bd5bdc58ad6c4fdad0aab319ec3c"
+  },
+  {
+    "method": "I1",
+    "seed": 50,
+    "source": "runs/corridor-reward-integration/paths/I1-seed50",
+    "manifest_sha256": "5b18631fe8da73b50f268551039aec7d521ac23cc43fe0325ad899a3ba014ae0"
+  },
+  {
+    "method": "I2",
+    "seed": 50,
+    "source": "runs/corridor-reward-integration/paths/I2-seed50",
+    "manifest_sha256": "ce6d17e1741df49be26c5f95acc556c86d4f95ed481e0afaec01aa52a660c922"
+  },
+  {
+    "method": "I3",
+    "seed": 50,
+    "source": "runs/corridor-reward-integration/paths/I3-seed50",
+    "manifest_sha256": "3b583453383fa0dac354c5a6414e33b399dcad67f7076c12ce3ce820677d5ebe"
+  },
+  {
+    "method": "I4",
+    "seed": 50,
+    "source": "runs/corridor-reward-integration/paths/I4-seed50",
+    "manifest_sha256": "672d6145d248db34b24d37d3d24bf11f9d7f4dfa11925d71ff95e75ca684279d"
+  },
+  {
+    "method": "I5",
+    "seed": 50,
+    "source": "runs/corridor-reward-integration/paths/I5-seed50",
+    "manifest_sha256": "0ccf645cc67e0a3a57c09769b3571fe396a1b1d80da5c0eb5225cb18730734a5"
+  },
+  {
+    "method": "I0",
+    "seed": 51,
+    "source": "runs/corridor-reward-integration/paths/I0-seed51",
+    "manifest_sha256": "6de775d5524ad085c9520c7e709d567b66259298e0b4b053891f49dcfc669c5a"
+  },
+  {
+    "method": "I1",
+    "seed": 51,
+    "source": "runs/corridor-reward-integration/paths/I1-seed51",
+    "manifest_sha256": "23bbc2ceb368b2e741e49ccb60663b7294a1cc572e919d1c943442d400880797"
+  },
+  {
+    "method": "I2",
+    "seed": 51,
+    "source": "runs/corridor-reward-integration/paths/I2-seed51",
+    "manifest_sha256": "d878f851ecc9caf8335240a646743b9a221937226e91e4bb302dd3119e84d5b1"
+  },
+  {
+    "method": "I3",
+    "seed": 51,
+    "source": "runs/corridor-reward-integration/paths/I3-seed51",
+    "manifest_sha256": "d22686cfd4a16e9a8670fc9a2294d645ae74e8a376c619742c8f16a9d89db98c"
+  },
+  {
+    "method": "I4",
+    "seed": 51,
+    "source": "runs/corridor-reward-integration/paths/I4-seed51",
+    "manifest_sha256": "6b379fe770c0401a563842747dde188a22a0f91c66bc7dcbba104a6241231949"
+  },
+  {
+    "method": "I5",
+    "seed": 51,
+    "source": "runs/corridor-reward-integration/paths/I5-seed51",
+    "manifest_sha256": "87a28621880d9a424469a5d231286a2d9b6922957e0a95ba41b83d35692ee30b"
+  },
+  {
+    "method": "I0",
+    "seed": 52,
+    "source": "runs/corridor-reward-integration/paths/I0-seed52",
+    "manifest_sha256": "b2a402ab3ef7c8453739f585d7c99170a97065f59ac5462122672fd195c61ea2"
+  },
+  {
+    "method": "I1",
+    "seed": 52,
+    "source": "runs/corridor-reward-integration/paths/I1-seed52",
+    "manifest_sha256": "0fd9d2b169b3edbda46f5b002250d220c9f92755500afc4c905fddb2e753e85f"
+  },
+  {
+    "method": "I2",
+    "seed": 52,
+    "source": "runs/corridor-reward-integration/paths/I2-seed52",
+    "manifest_sha256": "01d7ad09ec832171ac41bd44cacdfb219b091171dc5b2f9228a87efa9ceb0056"
+  },
+  {
+    "method": "I3",
+    "seed": 52,
+    "source": "runs/corridor-reward-integration/paths/I3-seed52",
+    "manifest_sha256": "ddb8185d82c061c53807d1bd7e73a6814d9d9ef6ac9b5e0021fbf9a755397638"
+  },
+  {
+    "method": "I4",
+    "seed": 52,
+    "source": "runs/corridor-reward-integration/paths/I4-seed52",
+    "manifest_sha256": "8eb1974f07604f8df9262c9339ebdfd3479ae1c64199714e72eb9ab3dd7723f0"
+  },
+  {
+    "method": "I5",
+    "seed": 52,
+    "source": "runs/corridor-reward-integration/paths/I5-seed52",
+    "manifest_sha256": "b3227f3bc7394e2fba8d1c3c289c7879c2e69a9da1c931d16732d99f32c415c2"
+  },
+  {
+    "method": "I0",
+    "seed": 53,
+    "source": "runs/corridor-reward-integration/paths/I0-seed53",
+    "manifest_sha256": "691297096eee2b7b2c3efe4550f8e1d9e061c3c6d674731069bc3b5542f91aa8"
+  },
+  {
+    "method": "I1",
+    "seed": 53,
+    "source": "runs/corridor-reward-integration/paths/I1-seed53",
+    "manifest_sha256": "6585ad159c98648334d9698ff5aee3bd7f1efe04f6c3c28af4ff33ca406447ec"
+  },
+  {
+    "method": "I2",
+    "seed": 53,
+    "source": "runs/corridor-reward-integration/paths/I2-seed53",
+    "manifest_sha256": "5c13557dbb54ab1f8caad2fb8a8dfe71834db7331f45846cba3b4e4d140388fb"
+  },
+  {
+    "method": "I3",
+    "seed": 53,
+    "source": "runs/corridor-reward-integration/paths/I3-seed53",
+    "manifest_sha256": "faff582462254c3019601064354cb67f31f5ed65c9f436094ce0d94204543890"
+  },
+  {
+    "method": "I4",
+    "seed": 53,
+    "source": "runs/corridor-reward-integration/paths/I4-seed53",
+    "manifest_sha256": "b2c896ae2e0deb07f2933393b56cf52ae14e22d0edf84f554f5eb5ca523b0405"
+  },
+  {
+    "method": "I5",
+    "seed": 53,
+    "source": "runs/corridor-reward-integration/paths/I5-seed53",
+    "manifest_sha256": "2226b022f7ebf1a3d4503ce643ee12fd34ab8791fb594adc36448fb0f3caca0b"
+  },
+  {
+    "method": "I0",
+    "seed": 54,
+    "source": "runs/corridor-reward-integration/paths/I0-seed54",
+    "manifest_sha256": "c8db3f34d89d09094818ced2c46f8588256ee7cedef2b5c1454825c3cb5c49d0"
+  },
+  {
+    "method": "I1",
+    "seed": 54,
+    "source": "runs/corridor-reward-integration/paths/I1-seed54",
+    "manifest_sha256": "d7ae31f30ee38a6cb24d4a0cecb05c57aca66c171ed2928095280965fc0a5c20"
+  },
+  {
+    "method": "I2",
+    "seed": 54,
+    "source": "runs/corridor-reward-integration/paths/I2-seed54",
+    "manifest_sha256": "60552ef01cea620f362698b9558c4b115d7d47bf8670ec252a148cc2f2c2a8a9"
+  },
+  {
+    "method": "I3",
+    "seed": 54,
+    "source": "runs/corridor-reward-integration/paths/I3-seed54",
+    "manifest_sha256": "e602f120f085e1befc4c576f431b23854b5c6de9f8ed2683041f8a25498aee3b"
+  },
+  {
+    "method": "I4",
+    "seed": 54,
+    "source": "runs/corridor-reward-integration/paths/I4-seed54",
+    "manifest_sha256": "53e461e9ed1f95208ba4e6626ea74b29ef97d6d3adfc464039997f3cc4e815d2"
+  },
+  {
+    "method": "I5",
+    "seed": 54,
+    "source": "runs/corridor-reward-integration/paths/I5-seed54",
+    "manifest_sha256": "9a553ca0b5fd8c3f11762d252bae295c10042d1894fde3959361f74d9c37ed3a"
+  }
+]
