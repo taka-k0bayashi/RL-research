@@ -1,0 +1,15 @@
+{
+  "decisions.csv": "9fa8fe1afb866b0da039c1f861c9f517047ce59c1a6910c77171a13e4075b576",
+  "evaluation.csv": "90689367cedbd4ef2545af6821594178aa02d4096fc68649c73832906803ef9b",
+  "experience.csv": "19310b6ea2fed5854a3b788d8041cf07be64d47e3ef23277786c48a0240beebb",
+  "historical_i5.csv": "f1e78b567da5fdc8d6d00a27b454ea923367455922cae9c309a2afb0b29dea0d",
+  "learning_curves.png": "64d8724697b648a6b4e0405d83cf1f68abd6fbf642e94543ecfa168f20fa364c",
+  "paired_differences.csv": "0c0bbeb0ca97156dcd3cd16565e1236027beb89fc20e82a2a2415625ad9c7329",
+  "preliminary.csv": "65c6090010cb7443f0600e16246d35137808cc3e832463c2721dd4ef36acb851",
+  "provenance.json": "fe436c715889ede256f7aba5e13212a9f34f784d6d10ac675fdf40dfbd4d8b6a",
+  "RESULTS.md": "eb4936ecd60e3d727d64f36d4aacaecfbbc99dbb04d2513ff50dfff1e58a919a",
+  "seed_metrics.csv": "4421dbc02e874b1cbb040345d115208958b62059c99347fa927ebc083b6ae426",
+  "selection.json": "6f16e5945422161d00c8f8e5f9b9e7de0ef2c29d5e82bc90ad4fcc94d66ad33b",
+  "signal_traces.csv": "b5c85922ed30d85c65ae02646a2c123b6ae2b85be63592ea5c18d3fc05b24ae1",
+  "summary.csv": "1e426b44edf31161f9fb4180ecdb9bea67ef148c447147efb1a577cc37ea80bd"
+}

@@ -78,3 +78,5 @@
 [補助GAEの時間範囲とPBRS自動除去](reward_design/risky_corridor/pbrs_horizon/README.md)を追加しました。
 
 [目的・補助・排除型信号の統合](reward_design/risky_corridor/reward_integration/README.md)を追加しました。
+
+[技能条件付き段階移行と安価な後半更新](reward_design/risky_corridor/skill_gated_updates/README.md)を追加しました。

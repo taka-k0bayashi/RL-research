@@ -1,0 +1,77 @@
+{
+  "mc_weight": 1.0,
+  "standard_weight": 1.0,
+  "conditions": 24,
+  "selection_seeds": [
+    50,
+    52,
+    53
+  ],
+  "rule": "max(joint_seeds,mean_safe_goal,mean_success,-mean_cost,-penalty)",
+  "scores": [
+    {
+      "method": "J2",
+      "penalty": 1.0,
+      "joint_seeds": 3,
+      "mean_safe_goal": 0.8710666237195334,
+      "mean_success": 0.9258666237195333,
+      "mean_cost": 0.08906666437784831
+    },
+    {
+      "method": "J2",
+      "penalty": 5.0,
+      "joint_seeds": 1,
+      "mean_safe_goal": 0.533399986378352,
+      "mean_success": 0.5555333197116852,
+      "mean_cost": 0.06159999966621399
+    },
+    {
+      "method": "J2",
+      "penalty": 10.0,
+      "joint_seeds": 1,
+      "mean_safe_goal": 0.41513332870801295,
+      "mean_success": 0.4369333287080129,
+      "mean_cost": 0.047266664604345955
+    },
+    {
+      "method": "J2",
+      "penalty": 20.0,
+      "joint_seeds": 0,
+      "mean_safe_goal": 0.008666666275868193,
+      "mean_success": 0.009133332942534858,
+      "mean_cost": 0.031199999153614044
+    },
+    {
+      "method": "J3",
+      "penalty": 1.0,
+      "joint_seeds": 3,
+      "mean_safe_goal": 0.883733319791158,
+      "mean_success": 0.9158666531244913,
+      "mean_cost": 0.05959999933838844
+    },
+    {
+      "method": "J3",
+      "penalty": 5.0,
+      "joint_seeds": 0,
+      "mean_safe_goal": 0.21953332636952402,
+      "mean_success": 0.22266665970285734,
+      "mean_cost": 0.012533333152532578
+    },
+    {
+      "method": "J3",
+      "penalty": 10.0,
+      "joint_seeds": 0,
+      "mean_safe_goal": 0.0,
+      "mean_success": 0.0,
+      "mean_cost": 0.0015333332703448832
+    },
+    {
+      "method": "J3",
+      "penalty": 20.0,
+      "joint_seeds": 0,
+      "mean_safe_goal": 0.0,
+      "mean_success": 0.0,
+      "mean_cost": 0.0016000000323401764
+    }
+  ]
+}

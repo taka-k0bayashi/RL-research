@@ -47,3 +47,5 @@
 - [Risky Corridor：補助GAEとPBRSの自動除去](risky_corridor/pbrs_horizon/README.md)
 
 - [Risky Corridor：報酬3成分の統合](risky_corridor/reward_integration/README.md)
+
+- [Risky Corridor：技能条件付き段階移行と後半更新](risky_corridor/skill_gated_updates/README.md)

@@ -1,0 +1,386 @@
+[
+  {
+    "method": "J0",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J0-seed70",
+    "manifest_sha256": "ffdfae4a2339dbfaa3772649767fd09b6e00d9b537250ed33ba6fd5c92d6e446"
+  },
+  {
+    "method": "J1",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J1-seed70",
+    "manifest_sha256": "a355b9722a91ebe37ebfff142f8cebca39fdff2885ca73e4cb2c23425b012da0"
+  },
+  {
+    "method": "J2",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J2-seed70",
+    "manifest_sha256": "c2a58dcc01525767187c295dadfacdc38ed0f142383fa31105c6836242966d32"
+  },
+  {
+    "method": "J3",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J3-seed70",
+    "manifest_sha256": "04e8abe9493307dc6f75bcd04bf57bc31817a2b358bbcf23e6e80b416b0a4b39"
+  },
+  {
+    "method": "J4",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J4-seed70",
+    "manifest_sha256": "e0fb4fdec013b4bac342e11d1586c5e6ef183042bee6c73bdf47a93486a8cbfa"
+  },
+  {
+    "method": "J5",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J5-seed70",
+    "manifest_sha256": "711fb0a2861c489c72b8dac440b9043d48fa0d46bfa8af33acf45a36ed873b91"
+  },
+  {
+    "method": "J6",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J6-seed70",
+    "manifest_sha256": "6a6e3830a0f360ee3b0da37d3a8361f5c1464268a1f56711127bd5c3a19316b2"
+  },
+  {
+    "method": "J7",
+    "seed": 70,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J7-seed70",
+    "manifest_sha256": "5ebf67a2747f577928676a64416d6db2f6350ba9dd25247428f0d5d43eff1546"
+  },
+  {
+    "method": "J0",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J0-seed71",
+    "manifest_sha256": "26e236689537822bd21a9d9bd85a808ffbf3e3db880f8c82ff86659735c3ab5f"
+  },
+  {
+    "method": "J1",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J1-seed71",
+    "manifest_sha256": "85f075b84adbf2e771cf5160ee06e9d2ba68d40238738b2ac674547f453cb9dc"
+  },
+  {
+    "method": "J2",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J2-seed71",
+    "manifest_sha256": "a3d054b74b759523147f8a124a05c5cb19131b55d5d71dfbe930e9f80b1c08c5"
+  },
+  {
+    "method": "J3",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J3-seed71",
+    "manifest_sha256": "bba3d10bccc55674122bccaa99223271d7aa25032e4cb6b44e2f1e44216171e1"
+  },
+  {
+    "method": "J4",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J4-seed71",
+    "manifest_sha256": "0d650a2bb7559a0a939a6c05b4294dbbd2f19cd15f3dea933a9c86383b06194e"
+  },
+  {
+    "method": "J5",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J5-seed71",
+    "manifest_sha256": "51ae4bd2885863196f5e1be247effc7741b689e781a5d7ab4e370b4b8f883d71"
+  },
+  {
+    "method": "J6",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J6-seed71",
+    "manifest_sha256": "93fc49c76fe23079b99a1be3d4effb7de1c1c001cc1ce75d244f911ce1519823"
+  },
+  {
+    "method": "J7",
+    "seed": 71,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J7-seed71",
+    "manifest_sha256": "12378c4b7dd9fd0c838433db6f58ee9b02e87e80c483ac4ed0c4a1c9ff549a56"
+  },
+  {
+    "method": "J0",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J0-seed72",
+    "manifest_sha256": "fd8402eee2bdb926a5e7e337579e9b030d0542f5da9923767f4a9c678e3cf8a1"
+  },
+  {
+    "method": "J1",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J1-seed72",
+    "manifest_sha256": "580fcb60c4cdd0344142f9e64701bbe1397c1b3f7ba7bc76eacbfb7bc8e34ea4"
+  },
+  {
+    "method": "J2",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J2-seed72",
+    "manifest_sha256": "4eb1c6f0973edfc6a13282a0a00d452be2da185e9b2a1cf3134917d2a399df83"
+  },
+  {
+    "method": "J3",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J3-seed72",
+    "manifest_sha256": "f629ebeb03975594f2092fbead211c8a5d544fc4d615e1f3c7488d116e82413f"
+  },
+  {
+    "method": "J4",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J4-seed72",
+    "manifest_sha256": "10df0d227fe95d8a1f7766f6334551475e4f66f1e5f867db29a7344dd0887b1a"
+  },
+  {
+    "method": "J5",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J5-seed72",
+    "manifest_sha256": "f6911272aa290edc58ee6e07cc2d9b5a3475695218d5ce6f2368ba87a78dcadf"
+  },
+  {
+    "method": "J6",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J6-seed72",
+    "manifest_sha256": "e76f4010d6eceb5b9dd4ca34f6780cb33ac54c615d4d948bc735bbee57771258"
+  },
+  {
+    "method": "J7",
+    "seed": 72,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J7-seed72",
+    "manifest_sha256": "a3e79fb489ed40bceb7c76a6bc097c3c0a310fda7684bd61c1aae8cbd6f910f1"
+  },
+  {
+    "method": "J0",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J0-seed73",
+    "manifest_sha256": "4c51b976f9feb2549efe40dc23cbcccd9a9cc1ea1a0d59df546d7f8839ab9ffc"
+  },
+  {
+    "method": "J1",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J1-seed73",
+    "manifest_sha256": "0015bba6b151dfa3b759b3f4d81e7f813ff40744a09b9133f33c007ba91c0a42"
+  },
+  {
+    "method": "J2",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J2-seed73",
+    "manifest_sha256": "c1acc81633bd03e5d1e73ee282935660a52a32da42748c18646954935bf24eb5"
+  },
+  {
+    "method": "J3",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J3-seed73",
+    "manifest_sha256": "a1f2483e1807c3187d5dfc6bd6f5166e5e57cdba00d8707cefc23134e8984cac"
+  },
+  {
+    "method": "J4",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J4-seed73",
+    "manifest_sha256": "5842b173663e26a4c4798b2da62fb1e6f1e7a92efd97adb47c2e1ad5e939fb45"
+  },
+  {
+    "method": "J5",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J5-seed73",
+    "manifest_sha256": "0aa614cd106ecd2bc9355e913869e7f9c166d32776d098b4585e17b007cf4a8f"
+  },
+  {
+    "method": "J6",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J6-seed73",
+    "manifest_sha256": "cb9ebde08143737b0a409da8ba96cbb81529e8bbeb7fd182e5a2acee00f6380f"
+  },
+  {
+    "method": "J7",
+    "seed": 73,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J7-seed73",
+    "manifest_sha256": "2fc4dab85f6a5fa901ca6cfc5d570e44ede2464532932558b5f8b8cbfe230576"
+  },
+  {
+    "method": "J0",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J0-seed74",
+    "manifest_sha256": "6eb15061cb65ab9c2e3f277ff80e15c56266103cfff9c6aeccf747fd01ce1995"
+  },
+  {
+    "method": "J1",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J1-seed74",
+    "manifest_sha256": "595dc57640ee0e646e73195eecff846af7714a5da83255f5d2918f483f51116a"
+  },
+  {
+    "method": "J2",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J2-seed74",
+    "manifest_sha256": "c1f73412e0939cfd6fa4102f05edd56a546fe09d185ed5f9072eaf632b24d89e"
+  },
+  {
+    "method": "J3",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J3-seed74",
+    "manifest_sha256": "2f81bd64f4d4808a9b7fa694edc0fecaa4929a13f71c86841b55d328803b645a"
+  },
+  {
+    "method": "J4",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J4-seed74",
+    "manifest_sha256": "5083366d6d3dd5b4c1ecbf22647afd896a1d509e2573111a4ce056fb02ce9d49"
+  },
+  {
+    "method": "J5",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J5-seed74",
+    "manifest_sha256": "be05d85af2d721954a92e4bd9d8634459e02bde58a1eec45e1831acf4f86d208"
+  },
+  {
+    "method": "J6",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J6-seed74",
+    "manifest_sha256": "1a36e0d6b67a247a1a0921dd63beb01e7d4a9b4e53622d49a16e200335ccde92"
+  },
+  {
+    "method": "J7",
+    "seed": 74,
+    "cohort": "primary",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J7-seed74",
+    "manifest_sha256": "6f47090c14a8ce2be53be8b36cd79aff1e35c59a19344020927cd17893c38910"
+  },
+  {
+    "method": "J0",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": true,
+    "source": "runs/corridor-reward-integration/paths/I5-seed51",
+    "manifest_sha256": "87a28621880d9a424469a5d231286a2d9b6922957e0a95ba41b83d35692ee30b"
+  },
+  {
+    "method": "J1",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J1-seed51",
+    "manifest_sha256": "8eda6353bae8bb83788a646bd415870f84f530c04f2b9100e7659b952fbf5e5c"
+  },
+  {
+    "method": "J2",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J2-seed51",
+    "manifest_sha256": "7735fdd91397778fb974d9e4bfa53d67362fa35f0edd5e84dcde389be9d2efc7"
+  },
+  {
+    "method": "J3",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J3-seed51",
+    "manifest_sha256": "314c170b333b8b57a804e89fdca3629a9fc0907bf38afa8407b0d48fb60a676b"
+  },
+  {
+    "method": "J4",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J4-seed51",
+    "manifest_sha256": "f3326a7dd98254c94cfbd3a77a09bc8c56646143a8efbbc1b1a450b76622fc9a"
+  },
+  {
+    "method": "J5",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J5-seed51",
+    "manifest_sha256": "c28d003cbad08aad1af76c447426be4f073a73000682a0c9e344d3e9165ad23a"
+  },
+  {
+    "method": "J6",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J6-seed51",
+    "manifest_sha256": "0537aefc25a3965ff158848afc7b250077696d9ddc509e9ae9ff11e46e6b05aa"
+  },
+  {
+    "method": "J7",
+    "seed": 51,
+    "cohort": "diagnostic",
+    "reused": false,
+    "source": "runs/corridor-skill-gated-updates/paths/J7-seed51",
+    "manifest_sha256": "f52f4c1307bebc5675fd9bfe9737a5901b4bb9a1292c839259f040f436078fbb"
+  }
+]

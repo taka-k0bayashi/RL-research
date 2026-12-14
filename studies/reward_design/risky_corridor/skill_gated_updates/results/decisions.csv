@@ -1,0 +1,13 @@
+method,seed,cohort,completed_updates,episodes,success,ready,executed_steps
+J4,70,primary,80,512,0.939453125,True,59960
+J5,70,primary,80,512,0.939453125,True,59960
+J4,71,primary,80,512,0.9375,True,62217
+J5,71,primary,80,512,0.9375,True,62217
+J4,72,primary,110,512,0.8828125,True,61531
+J5,72,primary,110,512,0.8828125,True,61531
+J4,73,primary,90,512,0.9609375,True,62132
+J5,73,primary,90,512,0.9609375,True,62132
+J4,74,primary,80,512,0.919921875,True,61466
+J5,74,primary,80,512,0.919921875,True,61466
+J4,51,diagnostic,100,512,0.91015625,True,59802
+J5,51,diagnostic,100,512,0.91015625,True,59802
