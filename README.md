@@ -90,7 +90,9 @@ lab/src/rl_lab/
 │  ├─ base.py                         # 環境アダプターのProtocol
 │  ├─ cartpole.py                     # 状態入力CartPole
 │  ├─ cartpole_pixels.py              # Pixel入力CartPole
-│  └─ point_maze.py                   # Point Maze (連続行動)
+│  ├─ point_maze.py                   # Point Maze (連続行動)
+│  ├─ robots2d.py                     # A2 / G1 の矢状面モデル
+│  └─ box2d_locomotion.py             # Box2D 2D歩行環境と報酬項
 ├─ models/
 │  ├─ linear.py
 │  ├─ mlp_32.py
@@ -100,6 +102,7 @@ lab/src/rl_lab/
 │  └─ cnn_16x32_fc512x128.py
 ├─ train.py                           # 設定、実行、集計
 ├─ distill_cartpole.py                # 蒸留CLI
+├─ locomotion_rollout.py              # 2D歩行の報酬内訳・GIF
 └─ plot_results.py                    # 結果の可視化
 ```
 
@@ -112,3 +115,47 @@ lab/src/rl_lab/
 ```powershell
 uv run --project lab train --config experiments/point_maze_actor_critic.toml
 ```
+
+## 2D歩行 (Unitree A2 / G1, Box2D)
+
+報酬設計のたたき台用に、A2（四脚）とG1（ヒューマノイド）を矢状面（x前方・z上）
+へ落とした軽量環境です。関節名・可動域・トルク上限・速度上限・リンク質量・重心・
+ピッチ慣性はUnitree公式モデルの値を使っています。
+
+| 環境 | 関節（Unitree名） | 観測 | 総質量 |
+|---|---|---|---|
+| `a2_2d` | `{FL,FR,RL,RR}_{thigh,calf}_joint` の8関節 | 30次元 | 40.07 kg |
+| `g1_2d` | 両脚の `hip_pitch`・`knee`・`ankle_pitch`、`waist_pitch`、両腕の `shoulder_pitch`・`elbow` の11関節 | 41次元 | 35.11 kg |
+
+- 出典: A2は `unitree_ros/robots/a2_description`、G1は `unitree_mujoco/unitree_robots/g1/g1_29dof.xml`。
+- 面外の関節（hip roll/yaw、ankle roll、waist yaw/roll、shoulder roll/yaw、wrist）は0度に固定し、
+  リンクは隣のピッチリンクへ合成しています。左右の脚は同じ平面上にあり、互いに衝突しません。
+- 角度の符号はUnitreeと同じで、hip/thighのピッチが正なら足は後ろへ振れます。
+- 制御はlegged_gymと同じです。行動は既定姿勢からの目標角オフセット（`0.25 rad`倍）で、
+  PD制御を200 Hzで実行し、方策は50 Hzで動きます。
+- 観測は胴体速度、ピッチ角速度、重力方向、速度指令、関節角・角速度、前回行動です。
+  G1にはこれに歩容位相が加わります。
+- 報酬項はlegged_gymの定義に合わせ、各項を制御周期（0.02 s）倍しています。
+  このため重みはlegged_gymやunitree_rl_gymの設定とそのまま行き来できます。
+  利用できる項は `tracking_lin_vel`、`lin_vel_z`、`ang_vel_pitch`、`orientation`、
+  `base_height`、`torques`、`dof_vel`、`dof_acc`、`action_rate`、`dof_pos_limits`、
+  `collision`、`feet_air_time`、`contact_no_vel`、`feet_swing_height`、`contact`、
+  `alive`、`termination` です。
+
+重みや速度指令はTOMLの `[environment_options]` で上書きできます。
+
+```powershell
+uv run --project lab train --config experiments/a2_2d_actor_critic.toml
+uv run --project lab train --config experiments/g1_2d_actor_critic.toml
+```
+
+報酬の項目別内訳と実行速度を確認し、GIFを保存します。`--model` を省略すると
+行動0（既定姿勢で立つ）で実行します。
+
+```powershell
+uv run --project lab locomotion-rollout --config experiments/g1_2d_actor_critic.toml `
+    --model runs/<run-directory>/mlp_64x64/seed-42/model.pt --gif runs/g1.gif
+```
+
+Box2DのwheelはPython 3.12までしか配布されていないため、`lab/.python-version` で
+3.12に固定しています。

@@ -1,10 +1,20 @@
+from typing import Any
+
 from .base import Environment
 from .cartpole import CartPoleEnvironment
 from .cartpole_pixels import CartPolePixelsEnvironment
 from .point_maze import PointMazeEnvironment
 
+LOCOMOTION_2D = {"a2_2d": "a2", "g1_2d": "g1"}
 
-def make_environment(name: str) -> Environment:
+
+def make_environment(name: str, options: dict[str, Any] | None = None) -> Environment:
+    if name in LOCOMOTION_2D:
+        from .box2d_locomotion import Box2DLocomotionEnvironment
+
+        return Box2DLocomotionEnvironment(LOCOMOTION_2D[name], options)
+    if options:
+        raise ValueError(f"{name} does not take environment options")
     if name == "cartpole":
         return CartPoleEnvironment()
     if name == "cartpole_pixels":

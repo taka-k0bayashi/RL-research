@@ -5,7 +5,7 @@ import csv
 import json
 import statistics
 import tomllib
-from dataclasses import asdict, dataclass, replace
+from dataclasses import asdict, dataclass, field, replace
 from datetime import datetime
 from pathlib import Path
 
@@ -33,6 +33,7 @@ class Config:
     max_gradient_norm: float
     episodes_per_update: int
     evaluate_episodes: int
+    environment_options: dict[str, object] = field(default_factory=dict)
 
 
 def load_config(path: Path) -> Config:
@@ -57,6 +58,7 @@ def load_config(path: Path) -> Config:
         max_gradient_norm=training.get("max_gradient_norm", 0.0),
         episodes_per_update=training.get("episodes_per_update", 1),
         evaluate_episodes=raw["evaluate"]["episodes"],
+        environment_options=raw.get("environment_options", {}),
     )
 
 
@@ -165,7 +167,7 @@ def main() -> None:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     device_name = torch.cuda.get_device_name(device) if device.type == "cuda" else "CPU"
     print(f"device={device} ({device_name})")
-    environment = make_environment(config.environment)
+    environment = make_environment(config.environment, config.environment_options)
     try:
         observation_shape = environment.observation_shape
         actions = environment.action_size
@@ -241,6 +243,7 @@ def main() -> None:
                     config.learning_rate,
                     model_name,
                     **resume_arguments,
+                    environment_options=config.environment_options,
                 )
             else:
                 train_scores, interrupted, checkpoint_state = train_actor_critic(
@@ -258,6 +261,7 @@ def main() -> None:
                     config.episodes_per_update,
                     model_name,
                     **resume_arguments,
+                    environment_options=config.environment_options,
                 )
             if interrupted:
                 output = run_dir / model_name / f"seed-{seed}"
@@ -280,6 +284,7 @@ def main() -> None:
                 seed,
                 config.evaluate_episodes,
                 config.episodes_per_update,
+                environment_options=config.environment_options,
             )
             save_run(
                 run_dir / model_name / f"seed-{seed}",

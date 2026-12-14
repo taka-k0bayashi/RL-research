@@ -42,6 +42,7 @@ def train(
     optimizer_state: dict[str, object] | None = None,
     torch_rng_state: torch.Tensor | None = None,
     cuda_rng_states: list[torch.Tensor] | None = None,
+    environment_options: dict[str, object] | None = None,
 ) -> tuple[list[float], bool, dict[str, object]]:
     torch.manual_seed(seed)
     device = next(policy.parameters()).device
@@ -51,7 +52,7 @@ def train(
     if episodes_per_update < 1:
         raise ValueError("episodes_per_update must be positive")
     environments = [
-        make_environment(environment_name)
+        make_environment(environment_name, environment_options)
         for _ in range(min(episodes_per_update, episodes - start_episode))
     ]
     optimizer = torch.optim.Adam(policy.parameters(), lr=learning_rate)
@@ -209,12 +210,13 @@ def evaluate(
     seed: int,
     episodes: int,
     parallel_environments: int = 1,
+    environment_options: dict[str, object] | None = None,
 ) -> list[float]:
     if parallel_environments < 1:
         raise ValueError("parallel_environments must be positive")
     device = next(policy.parameters()).device
     environments = [
-        make_environment(environment_name)
+        make_environment(environment_name, environment_options)
         for _ in range(min(parallel_environments, episodes))
     ]
     scores: list[float] = []
