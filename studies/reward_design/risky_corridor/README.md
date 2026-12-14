@@ -200,3 +200,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 [PBRS機構の比較](pbrs_mechanism/README.md)ではP0〜P5と同一Rollout上の勾配・実Adam更新を分けて検証します。
 
 [PBRSの観測・学習速度・信号制御](pbrs_control/README.md)ではCritic位置観測、補助Optimizer、補助維持・途中除去を全状態からの分岐で比較します。
+
+[補助GAEとPBRSの自動除去](pbrs_horizon/README.md)ではActor側λとCritic targetを分離し、新規seedで固定40更新と自動判定を評価費用込みで比較します。

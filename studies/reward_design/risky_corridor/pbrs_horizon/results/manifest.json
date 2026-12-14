@@ -1,0 +1,13 @@
+{
+  "decisions.csv": "018e512dc73c004a28cbcc5803799f990df9ac2ffd0d3d55518e3f72eeaa84a4",
+  "evaluation.csv": "b4dc9f38a2880a0d55dbde44d509502464c01309e04e22a16a5d6660ce083ff3",
+  "experience.csv": "eb62527152c1c0a776bf8d01712c4f80c3e27184fe0804709d0e390c3a612f61",
+  "finite_horizon_weights.csv": "cf0c7770b2f75999014785b97d53fdc59537df89ff6d3b666b2aaf9101960918",
+  "learning_curves.png": "44737ec59b4e14d50d8df232f22a0d4a9ebdffea165e05e490b6b6d86a616e1a",
+  "learning_metrics.csv": "1585cfe131b30c59653d1f083ca5941bfb6dcc345269a573de738f68d611dc05",
+  "paired_differences.csv": "1d39e9c82edf21de8f2e132ef2fbbf3aa9b7cc6a4cc17164029e33d5f1fd11f8",
+  "provenance.json": "80a405bec4c8e7fcadc818922e5c1a78313a06a79d195aee09842a485b4487a6",
+  "RESULTS.md": "d5e87d3427074cfd6f636b10694aa188e1aa90682ec712ab2f9d43115577dfd0",
+  "signal_traces.csv": "2e835f4a5664a7907e77fc112570daa9a79dbe818ff7eb08c40d29907e25db32",
+  "summary.csv": "dad441d1bc70b22cc192ab573074a396c11bf5b55ae1770b11c18ca889bf8f3a"
+}

@@ -43,3 +43,5 @@
 - [Risky Corridor：PBRSの補助価値とGAE](risky_corridor/pbrs_mechanism/README.md)
 
 - [Risky Corridor：PBRSの観測・学習速度・信号制御](risky_corridor/pbrs_control/README.md)
+
+- [Risky Corridor：補助GAEとPBRSの自動除去](risky_corridor/pbrs_horizon/README.md)
