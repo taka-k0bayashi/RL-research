@@ -198,3 +198,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 [疎なゴール報酬とPBRS](sparse_shaping/README.md)はゴール到達確率を最大化する別タスクです。前進補助とPBRSの終端補正・学習経路を比較します。
 
 [PBRS機構の比較](pbrs_mechanism/README.md)ではP0〜P5と同一Rollout上の勾配・実Adam更新を分けて検証します。
+
+[PBRSの観測・学習速度・信号制御](pbrs_control/README.md)ではCritic位置観測、補助Optimizer、補助維持・途中除去を全状態からの分岐で比較します。

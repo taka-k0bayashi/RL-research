@@ -72,3 +72,5 @@
 [疎なゴール報酬と補助報酬](reward_design/risky_corridor/sparse_shaping/README.md)を追加しました。
 
 [PBRSの補助価値・GAEの機構比較](reward_design/risky_corridor/pbrs_mechanism/README.md)を追加しました。
+
+[PBRSの観測・学習速度・信号制御](reward_design/risky_corridor/pbrs_control/README.md)を追加しました。

@@ -1,0 +1,6 @@
+{
+  "V1": "L3",
+  "rho_linear": "linear",
+  "alpha_effective_one": "rho-half",
+  "notes": "Aliases are the same trajectory, not independent experiments"
+}
