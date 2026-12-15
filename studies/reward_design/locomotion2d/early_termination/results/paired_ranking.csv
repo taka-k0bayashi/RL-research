@@ -1,0 +1,3 @@
+metric,seeds,mean_difference,unadjusted_t95_low,unadjusted_t95_high
+discounted_fall_minus_walk,3,2.8604858045241497,2.1105487685009487,3.6104228405473506
+undiscounted_fall_minus_walk,3,13.572309183196019,10.71986830644579,16.42475005994625

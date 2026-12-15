@@ -84,3 +84,5 @@
 [技能条件付き後半学習の安全余裕と通常PPO](reward_design/risky_corridor/safety_margin/README.md)を追加しました。
 
 [A2平地歩行のPPO基準](reward_design/locomotion2d/flat_ground/README.md)を追加しました。
+
+[A2の報酬内訳と早期終了](reward_design/locomotion2d/early_termination/README.md)を追加しました。

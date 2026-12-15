@@ -1,0 +1,28 @@
+{
+  "run_conditional": true,
+  "cost_per_step": 0.02917721816292181,
+  "conditional_methods": [
+    "B1",
+    "B2",
+    "B3"
+  ],
+  "rule": "stochastic gamma.99 composite256-minus-goal256 mean>0 and positive>=2/3seeds",
+  "calibration": "max(0,-sum(initial_discounted_composite)/sum(initial_discounted_survived_step_mass))",
+  "seed_differences": [
+    {
+      "seed": 0,
+      "discounted_fall_minus_walk": 2.526579740387473,
+      "undiscounted_fall_minus_walk": 12.707721450338054
+    },
+    {
+      "seed": 1,
+      "discounted_fall_minus_walk": 3.114144072981218,
+      "undiscounted_fall_minus_walk": 14.875161263518615
+    },
+    {
+      "seed": 2,
+      "discounted_fall_minus_walk": 2.940733600203758,
+      "undiscounted_fall_minus_walk": 13.134044835731386
+    }
+  ]
+}

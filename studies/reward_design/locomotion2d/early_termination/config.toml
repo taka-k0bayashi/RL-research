@@ -1,0 +1,9 @@
+seeds = [0,1,2]
+audit_episodes = 64
+audit_batch = 16
+audit_gamma = 0.99
+audit_seed = 83000000
+audit_reset_seed = 88000000
+groups = ["A2", "A3", "A4", "A5"]
+conditional_methods = ["B1", "B2", "B3"]
+conditional_gate = "mean_positive_and_two_of_three_seed_positive_discounted_fall_minus_walk"
