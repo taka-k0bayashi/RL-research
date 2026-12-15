@@ -18,13 +18,14 @@ def train(
     optimizer_state: dict[str, object] | None = None,
     torch_rng_state: torch.Tensor | None = None,
     cuda_rng_states: list[torch.Tensor] | None = None,
+    environment_options: dict[str, object] | None = None,
 ) -> tuple[list[float], bool, dict[str, object]]:
     torch.manual_seed(seed)
     device = next(policy.parameters()).device
     scores = list(initial_scores or [])
     if len(scores) != start_episode:
         raise ValueError("start_episode must match the number of existing scores")
-    environment = make_environment(environment_name)
+    environment = make_environment(environment_name, environment_options)
     optimizer = torch.optim.Adam(
         (parameter for parameter in policy.parameters() if parameter.requires_grad),
         lr=learning_rate,

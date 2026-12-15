@@ -144,3 +144,15 @@ uv run --project lab distill-cartpole `
 - [CarRacing：報酬設計と条件付き相対評価の統合研究報告](studies/reward_design/car_racing/README.md)
 - [標準手法の再現](studies/baselines/README.md)
 - [論文の再現](studies/papers/README.md)
+
+## 2D歩行（Box2D）
+
+A2・G1の矢状面モデルを使った平地歩行環境です。関節目標角をPD制御し、速度追従や接触などの報酬内訳を記録できます。
+
+```powershell
+uv run --project lab train --config experiments/a2_2d_actor_critic.toml
+uv run --project lab train --config experiments/g1_2d_actor_critic.toml
+uv run --project lab locomotion-rollout --config experiments/a2_2d_actor_critic.toml
+```
+
+既定のPythonは3.12です。環境の動作テストと歩行学習の成立確認は別に扱います。

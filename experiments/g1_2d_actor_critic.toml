@@ -1,0 +1,40 @@
+algorithm = "actor_critic"
+models = ["mlp_64x64"]
+
+[train]
+environment = "g1_2d"
+seeds = [42]
+episodes = 20000
+gamma = 0.99
+gae_lambda = 0.95
+learning_rate = 0.0003
+entropy_coefficient_start = 0.001
+entropy_coefficient_end = 0.0
+value_loss_coefficient = 0.5
+max_gradient_norm = 1.0
+episodes_per_update = 16
+
+[evaluate]
+episodes = 20
+
+# Everything below is optional; omitted values use the robot's defaults
+# (unitree_rl_gym G1-style weights, see lab/src/rl_lab/envs/robots2d.py).
+[environment_options]
+command_range = [0.3, 0.8]   # Forward velocity command [m/s], sampled per episode.
+episode_seconds = 20.0
+
+# Weights are per second: each term is multiplied by the 0.02 s control period.
+[environment_options.reward_weights]
+tracking_lin_vel = 1.0
+lin_vel_z = -2.0
+ang_vel_pitch = -0.05
+orientation = -1.0
+base_height = -10.0
+dof_vel = -1e-3
+dof_acc = -2.5e-7
+action_rate = -0.01
+dof_pos_limits = -5.0
+contact_no_vel = -0.2
+feet_swing_height = -20.0
+contact = 0.18
+alive = 0.15
