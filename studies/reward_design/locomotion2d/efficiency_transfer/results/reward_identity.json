@@ -1,0 +1,9 @@
+{
+  "gamma": 0.99,
+  "horizon": 500,
+  "cost_per_step": 0.02917721816292181,
+  "constant_return_difference": 2.8985509745757474,
+  "max_identity_error": 4.440892098500626e-16,
+  "critical_cost": 0.043189696646170214,
+  "interpretation": "Sampled policy rankings and return identity, not equivalence of PPO updates or optimality of these policies."
+}

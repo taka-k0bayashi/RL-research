@@ -86,3 +86,5 @@
 [A2平地歩行のPPO基準](reward_design/locomotion2d/flat_ground/README.md)を追加しました。
 
 [A2の報酬内訳と早期終了](reward_design/locomotion2d/early_termination/README.md)を追加しました。
+
+[A2のコスト分解と技能獲得後の効率化](reward_design/locomotion2d/efficiency_transfer/README.md)を追加しました。

@@ -1,0 +1,11 @@
+seeds = [0,1,2]
+cold_methods = ["C1","C2","C3","C4","C5"]
+late_methods = ["D0","D1","D2","D3","D4"]
+cold_updates = 256
+late_updates = 128
+audit_episodes = 64
+audit_batch = 16
+audit_reset_seed = 93000000
+audit_noise_seed = 94000000
+minimum_matched_bin_steps = 100
+late_reset_seed_offset = 100

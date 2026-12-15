@@ -1,0 +1,16 @@
+method,seed,reference_success,final_success,difference_from_reference,difference_from_D0,eligible_reference,acquired_skill_loss
+D0,0,0.984375,1.0,0.015625,0.0,True,False
+D0,1,0.6875,1.0,0.3125,0.0,False,False
+D0,2,0.765625,1.0,0.234375,0.0,False,False
+D1,0,0.984375,0.984375,0.0,-0.015625,True,False
+D1,1,0.6875,0.0,-0.6875,-1.0,False,False
+D1,2,0.765625,0.0,-0.765625,-1.0,False,False
+D2,0,0.984375,1.0,0.015625,0.0,True,False
+D2,1,0.6875,1.0,0.3125,0.0,False,False
+D2,2,0.765625,1.0,0.234375,0.0,False,False
+D3,0,0.984375,1.0,0.015625,0.0,True,False
+D3,1,0.6875,1.0,0.3125,0.0,False,False
+D3,2,0.765625,0.953125,0.1875,-0.046875,False,False
+D4,0,0.984375,0.0,-0.984375,-1.0,True,True
+D4,1,0.6875,0.0,-0.6875,-1.0,False,False
+D4,2,0.765625,0.0,-0.765625,-1.0,False,False
