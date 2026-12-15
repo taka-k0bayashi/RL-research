@@ -80,3 +80,5 @@
 [目的・補助・排除型信号の統合](reward_design/risky_corridor/reward_integration/README.md)を追加しました。
 
 [技能条件付き段階移行と安価な後半更新](reward_design/risky_corridor/skill_gated_updates/README.md)を追加しました。
+
+[技能条件付き後半学習の安全余裕と通常PPO](reward_design/risky_corridor/safety_margin/README.md)を追加しました。

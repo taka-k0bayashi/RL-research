@@ -1,0 +1,546 @@
+{
+  "preliminary": [
+    {
+      "method": "T0",
+      "seed": 70,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J5-seed70",
+      "manifest_sha256": "711fb0a2861c489c72b8dac440b9043d48fa0d46bfa8af33acf45a36ed873b91",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 70,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T1-seed70",
+      "manifest_sha256": "c0a209dbc777c503c7188d78756d4bc089ea22962c94227cd712c2717e0d137f",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T2",
+      "seed": 70,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T2-seed70",
+      "manifest_sha256": "a35564f0c90c0f86d49a381f0299409462808b3cb0acf1fc5db1ef50c7519a36",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T3",
+      "seed": 70,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T3-seed70",
+      "manifest_sha256": "d45307ffc4f56906cf526541cf8b4d4a43d0e3ffb30e69fe8b5f5d103ad00e09",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T4",
+      "seed": 70,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T4-seed70",
+      "manifest_sha256": "caa7dd8ce11dab8281351dc81a2f898430b824d535d2b245aeb4fd6b9b62835e",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T5",
+      "seed": 70,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J6-seed70",
+      "manifest_sha256": "6a6e3830a0f360ee3b0da37d3a8361f5c1464268a1f56711127bd5c3a19316b2",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 71,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J5-seed71",
+      "manifest_sha256": "51ae4bd2885863196f5e1be247effc7741b689e781a5d7ab4e370b4b8f883d71",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 71,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T1-seed71",
+      "manifest_sha256": "0c82afbeb83db2a5fdaa23595d80e50e2dfea59f62ef0dbd8398cce1cc7fb4ad",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T2",
+      "seed": 71,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T2-seed71",
+      "manifest_sha256": "ed0b3624685ce38de5e9723b12cd195aead20b5489ff62aac6900fa46d536dba",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T3",
+      "seed": 71,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T3-seed71",
+      "manifest_sha256": "1671e12353f2d15512ffa8b28edd9b1ad18d15ea8552cde654b6e59c5c970de7",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T4",
+      "seed": 71,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T4-seed71",
+      "manifest_sha256": "55e8c42326b1400ae4c42baaa54d28bdb17f2e4e784a354a8e42ce143693d211",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T5",
+      "seed": 71,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J6-seed71",
+      "manifest_sha256": "93fc49c76fe23079b99a1be3d4effb7de1c1c001cc1ce75d244f911ce1519823",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 72,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J5-seed72",
+      "manifest_sha256": "f6911272aa290edc58ee6e07cc2d9b5a3475695218d5ce6f2368ba87a78dcadf",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 72,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T1-seed72",
+      "manifest_sha256": "75d2dd7bca31976d6f007a6dddefbd4a380e0fe2fbe957aff137ee7539cc3b4d",
+      "prefix_updates": 100
+    },
+    {
+      "method": "T2",
+      "seed": 72,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T2-seed72",
+      "manifest_sha256": "fdff5f18237d1611fbc7a9326d8a5f2178858313176d18fa6225172da5be7147",
+      "prefix_updates": 100
+    },
+    {
+      "method": "T3",
+      "seed": 72,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T3-seed72",
+      "manifest_sha256": "db92607392460c6c47a94d6bf7c315f5517b43504be1fa5f9a3f15e52b53836c",
+      "prefix_updates": 100
+    },
+    {
+      "method": "T4",
+      "seed": 72,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T4-seed72",
+      "manifest_sha256": "f2bae75eb98380744e2818c37aa8bffd79d55d7fee717676652b204053d62a0f",
+      "prefix_updates": 100
+    },
+    {
+      "method": "T5",
+      "seed": 72,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J6-seed72",
+      "manifest_sha256": "e76f4010d6eceb5b9dd4ca34f6780cb33ac54c615d4d948bc735bbee57771258",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 73,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J5-seed73",
+      "manifest_sha256": "0aa614cd106ecd2bc9355e913869e7f9c166d32776d098b4585e17b007cf4a8f",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 73,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T1-seed73",
+      "manifest_sha256": "168cb9214d3b73c8ec2d93f00be2614bf36e885b1dcaa1cd4287489950933cd8",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T2",
+      "seed": 73,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T2-seed73",
+      "manifest_sha256": "6dc969393b203af5cbffab16c5f4a1196e6dbb21b57f281a6eddc2e79889901b",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T3",
+      "seed": 73,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T3-seed73",
+      "manifest_sha256": "1e980a74b9ac8aa7fa167139c967bf57ae10ba391d2778fc133e381b336f3963",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T4",
+      "seed": 73,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T4-seed73",
+      "manifest_sha256": "59edeed387fe4f1c75f12a5d9ce610318eac0b447142b0c76b0e0bbe8d9f5952",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T5",
+      "seed": 73,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J6-seed73",
+      "manifest_sha256": "cb9ebde08143737b0a409da8ba96cbb81529e8bbeb7fd182e5a2acee00f6380f",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 74,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J5-seed74",
+      "manifest_sha256": "be05d85af2d721954a92e4bd9d8634459e02bde58a1eec45e1831acf4f86d208",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 74,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T1-seed74",
+      "manifest_sha256": "f3e2bb2a060d4f9ca208e80a8e699949247fd02b84d11418ee7835a44f806486",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T2",
+      "seed": 74,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T2-seed74",
+      "manifest_sha256": "66b8fd8b3550105eabf8518b8c9525491e9d959ccdee64d1fe57fbe78700e066",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T3",
+      "seed": 74,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T3-seed74",
+      "manifest_sha256": "e83c9365a7e3cddd8a4f68de71a74b4c56794b24fa6acfe0978809c3732e0f2a",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T4",
+      "seed": 74,
+      "cohort": "preliminary",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/preliminary/T4-seed74",
+      "manifest_sha256": "e0c44663c2d5e4bcde8ae5cc07f553dce794d19ae70ad4718d1ce2b07fa88735",
+      "prefix_updates": 80
+    },
+    {
+      "method": "T5",
+      "seed": 74,
+      "cohort": "preliminary",
+      "reused": true,
+      "source": "runs/corridor-skill-gated-updates/paths/J6-seed74",
+      "manifest_sha256": "1a36e0d6b67a247a1a0921dd63beb01e7d4a9b4e53622d49a16e200335ccde92",
+      "prefix_updates": 0
+    }
+  ],
+  "confirmation": [
+    {
+      "method": "T0",
+      "seed": 80,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed80",
+      "manifest_sha256": "52f65cda103ab6f9c01cc3a0d1f78f933038133c099a4fc65a6ad28b9661764f",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 80,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed80",
+      "manifest_sha256": "aabee403c0234837df8107f7105a42f7a122901a9d77e556409c33442fa1aaff",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 80,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed80",
+      "manifest_sha256": "4d708f76071ef3db8ef819becba2ca112a0f12321edcd28ba82cdef7afcb1b13",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 81,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed81",
+      "manifest_sha256": "b6dd75cde42de2427489b1f92e16c47dd8e319a1d104fdc4a4213ce4706dcc13",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 81,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed81",
+      "manifest_sha256": "486ae685b34b29a7cf878974a7c686ddea22f07e6483e576abbf37d211e47f91",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 81,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed81",
+      "manifest_sha256": "af17f9da415128b916c8776f226676afed1ba6a3a8d9907c1b9dc2181f6ae32d",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 82,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed82",
+      "manifest_sha256": "7f61532c3dde4046c9c43df8f7e88297431cb8a90687210ed488f64e0ebe808a",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 82,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed82",
+      "manifest_sha256": "bae63696ef123132441c6735e3c5eac2afc40a873eb56aaff8dd9da9aca96bce",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 82,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed82",
+      "manifest_sha256": "b602f1475994a7273703fcac56e091b1ed5984e44b1f82d64cb3f47113fcf7d3",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 83,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed83",
+      "manifest_sha256": "dcb24b03fa970b5749ddab4d81d3e173908b278ee61a205b6b36140b09e79cf2",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 83,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed83",
+      "manifest_sha256": "6ead9f866771b6b1aec7116a38c029f2b5f19b80f28b499b92419a5ba353f7ad",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 83,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed83",
+      "manifest_sha256": "52776fb5a79b652c3f5932ade08a5c1587c789118964cf20710eed533453c7cc",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 84,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed84",
+      "manifest_sha256": "87473a5b12e261944f3a1312f9d32b69eff9328723077cf84fd6846198552709",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 84,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed84",
+      "manifest_sha256": "5f3d8d883aeb440aa07689c53fb46d6f17c4ad128c4c417c8eeed0e46844291a",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 84,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed84",
+      "manifest_sha256": "20e2188a388224b6ea190e358151946a881c90d4660103e8d0c4a5880b6ca2c0",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 85,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed85",
+      "manifest_sha256": "4148d3bddfa64c43795234b7fd6a4a189a9c3977c998fd283a5d0bfa39da38d0",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 85,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed85",
+      "manifest_sha256": "1765b91b2cfa554f1323dcfcd61834cbd391732fa17ee2f9e49e238fc5b4302b",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 85,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed85",
+      "manifest_sha256": "f5fbd97daee58ae3b278e262273b497bf5732b5f3b27c0d94d33c928baed18f2",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 86,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed86",
+      "manifest_sha256": "56aa84fd23df9bbfebb648ba98c3fedc2cb61583289d38f38728a3ea92a76793",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 86,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed86",
+      "manifest_sha256": "bb97076112fa9d050ee99e5728c87171baad8b4648d7868bc641b67369b460a5",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 86,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed86",
+      "manifest_sha256": "25bc829b11a0453d304265a7dd67a23bab149a13603527ce98c7b5f83a5bf9e2",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 87,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed87",
+      "manifest_sha256": "59ed681f642e0ee76a50346f5e2e8b02d09cea96db27cc1a9899c1c42a9b393b",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 87,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed87",
+      "manifest_sha256": "e80b2810c681dfce3710f1ae89b418ee50db19c48b64b0ebd3e65ab7acfead96",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 87,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed87",
+      "manifest_sha256": "a9f2aef3c560bf6b37db1b2a11e52ad6dd9c4216f22e883b3f27b9e6b4df7a11",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 88,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed88",
+      "manifest_sha256": "bbe70dd502391ddc447d11c214251a8cc8b16849d0629555db5f09715b75de28",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 88,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed88",
+      "manifest_sha256": "3972cd800d806e538468dc88b0631efd76e32b76dcc02b39cbc14667f0d9bd63",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 88,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed88",
+      "manifest_sha256": "7a7a97c88576f57825982978be7db0ea6896fc0be8a5e3c49ac5a06b44c33507",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T0",
+      "seed": 89,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T0-seed89",
+      "manifest_sha256": "7cbdc743fa3334ca0d2cea6342957ceb67be57cb61dd57f6d99a6702f42d8aa5",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T4",
+      "seed": 89,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T4-seed89",
+      "manifest_sha256": "54b4260becb7bfba5c5e22f4bd36ba7d527ffe743f838d9c8982f40c0f045524",
+      "prefix_updates": 0
+    },
+    {
+      "method": "T1",
+      "seed": 89,
+      "cohort": "confirmation",
+      "reused": false,
+      "source": "runs/corridor-safety-margin/paths/T1-seed89",
+      "manifest_sha256": "9cacba405d0d41b199c254cc3797c3d246ebe87714f1fd64692503e0cb65d38a",
+      "prefix_updates": 0
+    }
+  ]
+}

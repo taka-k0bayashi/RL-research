@@ -206,3 +206,5 @@ GPUが使えない場合はエラーにし、CPUへの自動切替はしませ�
 [報酬3成分の統合](reward_integration/README.md)では疎なゴール、PBRS、成功と共存する非終端の危険領域コストを使い、新規seedで6方式を同更新数・共通経験予算で比較しています。
 
 [技能条件付き段階移行](skill_gated_updates/README.md)は固定時点からの前倒しを禁止し、技能不足時に補助除去と制約開始を延期します。MC/合成PPOの固定重みを別枠で選び、CPO・Primal-Dual・目的学習を新規seedと既知seed51で分離して比較します。
+
+[安全余裕と通常PPO](safety_margin/README.md)では技能条件を共通にして、Primal-Dualの訓練目標12%/10%と固定重み1のMC・合成PPOを分岐比較し、新規10seedで確認します。最終評価の制約は15%で共通です。

@@ -1,0 +1,65 @@
+{
+  "confirmation_methods": [
+    "T0",
+    "T4",
+    "T1"
+  ],
+  "selection_seeds": [
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "confirmation_seeds": [
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+  ],
+  "rule": "max(wilson_joint_seeds,joint_seeds,safe_goal,success,-cost,-ID);mandatoryT0,T4",
+  "scores": [
+    {
+      "method": "T1",
+      "setting": "updates160",
+      "seeds": 5,
+      "success": 0.9221599817276,
+      "cost": 0.09251999855041504,
+      "safe_goal": 0.8598799817276002,
+      "joint_seeds": 4,
+      "wilson_joint_seeds": 4,
+      "mean_learning_steps": 2394371.8,
+      "auc_updates": 0.6583399838535116
+    },
+    {
+      "method": "T2",
+      "setting": "updates160",
+      "seeds": 5,
+      "success": 0.8543999671936036,
+      "cost": 0.08507999777793884,
+      "safe_goal": 0.8030799671936035,
+      "joint_seeds": 4,
+      "wilson_joint_seeds": 4,
+      "mean_learning_steps": 2397321.4,
+      "auc_updates": 0.6640949881402776
+    },
+    {
+      "method": "T3",
+      "setting": "updates160",
+      "seeds": 5,
+      "success": 0.8571999788284301,
+      "cost": 0.07479999959468842,
+      "safe_goal": 0.8205199788284302,
+      "joint_seeds": 4,
+      "wilson_joint_seeds": 4,
+      "mean_learning_steps": 2401031.8,
+      "auc_updates": 0.655584982666187
+    }
+  ]
+}
