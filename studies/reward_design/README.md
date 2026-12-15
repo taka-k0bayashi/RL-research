@@ -51,3 +51,5 @@
 - [Risky Corridor：技能条件付き段階移行と後半更新](risky_corridor/skill_gated_updates/README.md)
 
 - [Risky Corridor：安全余裕と技能条件付き通常PPO](risky_corridor/safety_margin/README.md)
+
+- [A2平地歩行：通常PPOと目的報酬のみの成立性確認](locomotion2d/flat_ground/README.md)

@@ -153,6 +153,9 @@ class Box2DLocomotionEnvironment:
         self._rng = np.random.default_rng(0)
         self.reward_terms: dict[str, float] = {}
         self.episode_reward_terms: dict[str, float] = {}
+        self.raw_reward_terms: dict[str, float] = {}
+        self.terminated = False
+        self.truncated = False
 
     # ------------------------------------------------------------------ build
 
@@ -320,6 +323,9 @@ class Box2DLocomotionEnvironment:
         self._torques = np.zeros(self.action_size)
         self.reward_terms = {}
         self.episode_reward_terms = {name: 0.0 for name in self.robot.reward_weights}
+        self.raw_reward_terms = {}
+        self.terminated = False
+        self.truncated = False
         return self._observation()
 
     def step(self, action: list[float] | NDArray[np.float32]) -> tuple[NDArray[np.float32], float, bool]:
@@ -344,6 +350,7 @@ class Box2DLocomotionEnvironment:
         self._step_count += 1
 
         terms, terminated = self._rewards(action)
+        self.raw_reward_terms = dict(terms)
         weights = self.robot.reward_weights
         self.reward_terms = {
             name: weights[name] * value * self.control_dt for name, value in terms.items()
@@ -355,7 +362,23 @@ class Box2DLocomotionEnvironment:
             reward = max(reward, 0.0)
         self._last_action = action
         truncated = self._step_count >= self._max_steps
+        self.terminated = bool(terminated)
+        self.truncated = bool(truncated)
         return self._observation(), float(reward), bool(terminated or truncated)
+
+    def step_detailed(self, action):
+        """Preserve the legacy interface while exposing independent end reasons."""
+        observation, reward, _ = self.step(action)
+        _, forward, _, _, height, _ = self._base_state()
+        return observation, reward, self.terminated, self.truncated, {
+            "raw_reward_terms": dict(self.raw_reward_terms),
+            "weighted_reward_terms": dict(self.reward_terms),
+            "forward_velocity": forward,
+            "base_height": height,
+            "position": float(self._base.position[0]),
+            "command": self.command,
+            "remaining_time": max(0., 1-self._step_count/self._max_steps),
+        }
 
     def _rewards(self, action: NDArray[np.float64]) -> tuple[dict[str, float], bool]:
         angle, forward, upward, angular, height, sin = self._base_state()

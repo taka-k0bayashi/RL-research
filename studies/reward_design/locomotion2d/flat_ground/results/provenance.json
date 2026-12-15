@@ -1,0 +1,38 @@
+[
+  {
+    "method": "composite",
+    "seed": 0,
+    "source": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\locomotion2d-flat-ground\\composite-seed0",
+    "manifest_sha256": "4f8a9f4950e454b4d7691b0ddcf30e542fa2a746abe48526436576e27766b13d"
+  },
+  {
+    "method": "composite",
+    "seed": 1,
+    "source": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\locomotion2d-flat-ground\\composite-seed1",
+    "manifest_sha256": "18e6bec714053873efb3293febdce72e4666f2f70e477cb12db1c2e73c58287e"
+  },
+  {
+    "method": "composite",
+    "seed": 2,
+    "source": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\locomotion2d-flat-ground\\composite-seed2",
+    "manifest_sha256": "2d0ef130031bd254b0370afb14f0a219a5dc075de5d205938db8779d8f61d997"
+  },
+  {
+    "method": "goal_only",
+    "seed": 0,
+    "source": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\locomotion2d-flat-ground\\goal_only-seed0",
+    "manifest_sha256": "b8093fd9b7a93bff8cfe5f69e0897ae5183400c0dacd2627d196effa5ad3903c"
+  },
+  {
+    "method": "goal_only",
+    "seed": 1,
+    "source": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\locomotion2d-flat-ground\\goal_only-seed1",
+    "manifest_sha256": "92adfc05592ec0202ff78aeacdbe8c2ba2384eadfd61e4dd16360516c625d28e"
+  },
+  {
+    "method": "goal_only",
+    "seed": 2,
+    "source": "C:\\Users\\PC2209\\orca\\workspaces\\RL-research\\feature-car-racing\\runs\\locomotion2d-flat-ground\\goal_only-seed2",
+    "manifest_sha256": "f28d225ef4910b8305b1447a0405faed9cf04037f02a0bf4b7de0f97656ef09f"
+  }
+]
