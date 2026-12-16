@@ -1,0 +1,21 @@
+{
+  "acquisition.csv": "7502655ba587865d7a34886b09832e86e0196b607f7fb026c919554886290681",
+  "audit_experience.csv": "d3958e53e46b4febd0b764d197e6783015f3397795d2f2b07475de74b7ec6e65",
+  "audit_map.csv": "269238a2cea3346afc53abb7f421f23f5df59fe1585492cce00b8aeb3e9e7e1e",
+  "cost_ledger.csv": "e059712b050909fc589f15edff3de4fe22644d1dd42da7d59e024034f19a96b1",
+  "decisions.csv": "a68de19170abb69b2d0ff71d4cd8ae101ca865d3fb719d9b2c068a2555a613cd",
+  "development_experience.csv": "36af148d9cb62a29381a488d18932b9f72b3da31c0af30fb5f03883ec16f37d4",
+  "episodes.csv": "f8f787d3a6c9a1a07c64d07e91b7a4496bdcc0f82623bcc66ca99a81d5882b6b",
+  "experience.csv": "292f2959b4b001e828af19224250bd2b199261d0899e8e8e7a4da11091dd2e90",
+  "matched_speed.csv": "0c7e87f5af61cf477bb6c819c6eb8cb3c8b11da87bb467a249704395507ba946",
+  "monitors.csv": "c3a3b6500b0f09516ff0df0efb370a0fe064d81b4f1c91dfa306c4df9691120e",
+  "paired_differences.csv": "8072abf3a82756538aa43238bf592d6c0b32deafa58c60d33c41c8d885367aff",
+  "provenance.json": "28db91d73e20712330d9f12c289cf71292236b48ed752eb720c70007a8eb35ab",
+  "qualification_attempts.csv": "d06e14ff4f49cdf66387bcc9c5617398d1296ae6ac2f9404167ffc35240a4c81",
+  "resets.json": "19a3ecc4860e56b73adcf026fa71356c094f5fe5d2aeadfb2471733aca9d93a9",
+  "RESULTS.md": "5d4d39644f6ea10292e1bf1c1623b67a8aa299a6cf297563d16b57523ab146d5",
+  "seed_metrics.csv": "a22fdf778d0cf8a70920f0f6d6a1f1cb5d49dea85c959f1c1d339dd6220f4118",
+  "source_costs.csv": "f65512d06abb7b7f9d5bc61ef1ea4567a9eeb7556540c10a63bdb7ae7c928375",
+  "speed_bins.csv": "98e411624945dfbc4c2d2a1a78a4eaef6e7066445ced6d775153aaa6836bafa6",
+  "summary.csv": "a331f035bfd2211bbbd5f97b39c85370475b8b50965bdabf5e1e7eff652ab01c"
+}

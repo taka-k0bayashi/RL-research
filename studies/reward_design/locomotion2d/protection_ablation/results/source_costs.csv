@@ -1,0 +1,14 @@
+seed,source_updates,training,training_steps,monitor_steps,qualification_steps,seconds
+100,384,runs\locomotion2d-protection-ablation\source\S384-seed100,786432,93918,63944,435.9944860999967
+100,512,runs\locomotion2d-protection-ablation\source\S512-seed100,262144,40000,64000,154.35286610000185
+101,384,runs\locomotion2d-protection-ablation\source\S384-seed101,786432,97323,63231,426.6275652999975
+102,384,runs\locomotion2d-protection-ablation\source\S384-seed102,786432,95348,64000,440.6381846999939
+103,384,runs\locomotion2d-protection-ablation\source\S384-seed103,786432,79523,61147,435.50209840000025
+103,512,runs\locomotion2d-protection-ablation\source\S512-seed103,262144,39684,64000,155.64931020000222
+104,384,runs\locomotion2d-protection-ablation\source\S384-seed104,786432,76693,64000,425.0871901999999
+105,384,runs\locomotion2d-protection-ablation\source\S384-seed105,786432,78259,64000,424.1361798999933
+106,384,runs\locomotion2d-protection-ablation\source\S384-seed106,786432,99839,63705,438.3163660999926
+107,384,runs\locomotion2d-protection-ablation\source\S384-seed107,786432,103028,64000,429.5591010000062
+108,384,runs\locomotion2d-protection-ablation\source\S384-seed108,786432,94051,62507,433.9304287999985
+108,512,runs\locomotion2d-protection-ablation\source\S512-seed108,262144,39637,64000,159.71659639999416
+109,384,runs\locomotion2d-protection-ablation\source\S384-seed109,786432,75793,63771,421.6542128000001

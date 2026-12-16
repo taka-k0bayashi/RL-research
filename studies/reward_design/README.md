@@ -59,3 +59,5 @@
 - [A2：コスト個別成分と技能獲得後の効率化](locomotion2d/efficiency_transfer/README.md)
 
 - [A2の段階導入と性能保護付き効率化](locomotion2d/performance_protection/results/RESULTS.md)
+
+- [A2の性能余裕と更新棄却：新規seed確認](locomotion2d/protection_ablation/results/RESULTS.md)

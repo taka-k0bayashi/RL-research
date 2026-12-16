@@ -1,0 +1,11 @@
+seed,eligible,attempts,source_updates,checkpoint,training_steps,monitor_steps,qualification_steps
+100,True,2,512,runs\locomotion2d-protection-ablation\source\S512-seed100\step128.pt,1048576,133918,127944
+101,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed101\step384.pt,786432,97323,63231
+102,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed102\step384.pt,786432,95348,64000
+103,True,2,512,runs\locomotion2d-protection-ablation\source\S512-seed103\step128.pt,1048576,119207,125147
+104,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed104\step384.pt,786432,76693,64000
+105,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed105\step384.pt,786432,78259,64000
+106,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed106\step384.pt,786432,99839,63705
+107,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed107\step384.pt,786432,103028,64000
+108,True,2,512,runs\locomotion2d-protection-ablation\source\S512-seed108\step128.pt,1048576,133688,126507
+109,True,1,384,runs\locomotion2d-protection-ablation\source\S384-seed109\step384.pt,786432,75793,63771

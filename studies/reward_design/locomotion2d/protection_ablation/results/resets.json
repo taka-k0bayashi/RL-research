@@ -1,0 +1,856 @@
+[
+  {
+    "method": "G5",
+    "seed": 100,
+    "update": 24,
+    "reset_seed": 24300,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 100,
+    "update": 40,
+    "reset_seed": 40300,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 100,
+    "update": 48,
+    "reset_seed": 48300,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 101,
+    "update": 24,
+    "reset_seed": 24301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 101,
+    "update": 56,
+    "reset_seed": 56301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 101,
+    "update": 112,
+    "reset_seed": 112301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 16,
+    "reset_seed": 16301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 24,
+    "reset_seed": 24301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 32,
+    "reset_seed": 32301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 40,
+    "reset_seed": 40301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 48,
+    "reset_seed": 48301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 56,
+    "reset_seed": 56301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 64,
+    "reset_seed": 64301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 72,
+    "reset_seed": 72301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 80,
+    "reset_seed": 80301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 88,
+    "reset_seed": 88301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 96,
+    "reset_seed": 96301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 104,
+    "reset_seed": 104301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 112,
+    "reset_seed": 112301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 120,
+    "reset_seed": 120301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 101,
+    "update": 128,
+    "reset_seed": 128301,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 102,
+    "update": 48,
+    "reset_seed": 48302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 102,
+    "update": 96,
+    "reset_seed": 96302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 16,
+    "reset_seed": 16302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 32,
+    "reset_seed": 32302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 40,
+    "reset_seed": 40302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 48,
+    "reset_seed": 48302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 64,
+    "reset_seed": 64302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 72,
+    "reset_seed": 72302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 96,
+    "reset_seed": 96302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 112,
+    "reset_seed": 112302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 120,
+    "reset_seed": 120302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 102,
+    "update": 128,
+    "reset_seed": 128302,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 103,
+    "update": 24,
+    "reset_seed": 24303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 103,
+    "update": 48,
+    "reset_seed": 48303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 103,
+    "update": 24,
+    "reset_seed": 24303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 103,
+    "update": 40,
+    "reset_seed": 40303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 103,
+    "update": 48,
+    "reset_seed": 48303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 103,
+    "update": 72,
+    "reset_seed": 72303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 103,
+    "update": 96,
+    "reset_seed": 96303,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 104,
+    "update": 40,
+    "reset_seed": 40304,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 104,
+    "update": 48,
+    "reset_seed": 48304,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 104,
+    "update": 56,
+    "reset_seed": 56304,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 104,
+    "update": 96,
+    "reset_seed": 96304,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 104,
+    "update": 104,
+    "reset_seed": 104304,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 8,
+    "reset_seed": 8305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 16,
+    "reset_seed": 16305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 24,
+    "reset_seed": 24305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 32,
+    "reset_seed": 32305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 40,
+    "reset_seed": 40305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 48,
+    "reset_seed": 48305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 56,
+    "reset_seed": 56305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 64,
+    "reset_seed": 64305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 72,
+    "reset_seed": 72305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 80,
+    "reset_seed": 80305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 88,
+    "reset_seed": 88305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 96,
+    "reset_seed": 96305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 104,
+    "reset_seed": 104305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 112,
+    "reset_seed": 112305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 120,
+    "reset_seed": 120305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 105,
+    "update": 128,
+    "reset_seed": 128305,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 106,
+    "update": 120,
+    "reset_seed": 120306,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 106,
+    "update": 40,
+    "reset_seed": 40306,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 106,
+    "update": 112,
+    "reset_seed": 112306,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 8,
+    "reset_seed": 8307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 16,
+    "reset_seed": 16307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 24,
+    "reset_seed": 24307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 32,
+    "reset_seed": 32307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 40,
+    "reset_seed": 40307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 48,
+    "reset_seed": 48307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 56,
+    "reset_seed": 56307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 64,
+    "reset_seed": 64307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 72,
+    "reset_seed": 72307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 80,
+    "reset_seed": 80307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 88,
+    "reset_seed": 88307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 96,
+    "reset_seed": 96307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 104,
+    "reset_seed": 104307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 107,
+    "update": 112,
+    "reset_seed": 112307,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 108,
+    "update": 96,
+    "reset_seed": 96308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 108,
+    "update": 112,
+    "reset_seed": 112308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 8,
+    "reset_seed": 8308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 16,
+    "reset_seed": 16308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 24,
+    "reset_seed": 24308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 32,
+    "reset_seed": 32308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 40,
+    "reset_seed": 40308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 48,
+    "reset_seed": 48308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 56,
+    "reset_seed": 56308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 64,
+    "reset_seed": 64308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 72,
+    "reset_seed": 72308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 80,
+    "reset_seed": 80308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 88,
+    "reset_seed": 88308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 96,
+    "reset_seed": 96308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 104,
+    "reset_seed": 104308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 112,
+    "reset_seed": 112308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 120,
+    "reset_seed": 120308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 108,
+    "update": 128,
+    "reset_seed": 128308,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 32,
+    "reset_seed": 32309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 40,
+    "reset_seed": 40309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 48,
+    "reset_seed": 48309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 56,
+    "reset_seed": 56309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 64,
+    "reset_seed": 64309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 72,
+    "reset_seed": 72309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 80,
+    "reset_seed": 80309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 88,
+    "reset_seed": 88309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 96,
+    "reset_seed": 96309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 104,
+    "reset_seed": 104309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G3",
+    "seed": 109,
+    "update": 112,
+    "reset_seed": 112309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 8,
+    "reset_seed": 8309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 16,
+    "reset_seed": 16309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 24,
+    "reset_seed": 24309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 32,
+    "reset_seed": 32309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 40,
+    "reset_seed": 40309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 48,
+    "reset_seed": 48309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 56,
+    "reset_seed": 56309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 64,
+    "reset_seed": 64309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 72,
+    "reset_seed": 72309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 88,
+    "reset_seed": 88309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 96,
+    "reset_seed": 96309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 104,
+    "reset_seed": 104309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 112,
+    "reset_seed": 112309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 120,
+    "reset_seed": 120309,
+    "discarded_partial_episodes": 16
+  },
+  {
+    "method": "G5",
+    "seed": 109,
+    "update": 128,
+    "reset_seed": 128309,
+    "discarded_partial_episodes": 16
+  }
+]

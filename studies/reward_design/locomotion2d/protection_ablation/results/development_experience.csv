@@ -1,0 +1,12 @@
+run,training_steps,monitor_steps,selection_steps,qualification_steps,detailed_audit_steps
+pilot\forced_rejection,4096,2000,2000,0,0
+pilot\G0,4096,2000,0,0,0
+pilot\G1,4096,2000,0,0,0
+pilot\G2,4096,2000,2000,0,0
+pilot\G3,4096,2000,2000,0,0
+pilot\G4,4096,2000,2000,0,0
+pilot\G5,4096,2000,2000,0,0
+pilot\S4,4096,2000,0,0,0
+pilot\source_extension,4096,2000,0,0,0
+pilot\audit16,0,0,0,0,8000
+pilot_old_seed0_source_qualification,0,0,0,64000,0
