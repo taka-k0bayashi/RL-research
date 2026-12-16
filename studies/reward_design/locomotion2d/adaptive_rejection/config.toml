@@ -1,0 +1,16 @@
+seeds = [100,101,102,103,104,105,106,107,108,109]
+methods = ["H0","H1","H2","H3","H4","H5"]
+suffix_updates = 128
+selection_interval = 8
+selection_episodes = 64
+monitor_interval = 32
+monitor_episodes = 16
+final_episodes = 128
+experience_budget = 320000
+success_min = 0.95
+fall_max = 0.05
+dense_retention = 0.95
+confidence_shrink = 0.5
+confidence_recover = 1.1
+confidence_min = 0.001
+target_kl = 0.01

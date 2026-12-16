@@ -1,0 +1,4 @@
+method,seed,training_steps,monitor_steps,selection_steps,seconds,status,result_sha256,archive
+H0,100,262144,40000,0,145.16837769999984,validated_before_interruption,867f9b234f19a982d1e797566a93c4ec04ba457ddbfef390dd084e2c7580774b,runs\locomotion2d-adaptive-rejection\serialization-interruption-v1\H0-seed100
+H4,100,262144,40000,511266,371.6456220999971,validated_before_interruption,5fd120774c70163b7fc11c47567a262f5ae80fda269125e721bd761dcdacbd55,runs\locomotion2d-adaptive-rejection\serialization-interruption-v1\H4-seed100
+H5,100,262144,40000,510870,368.37194779999845,trained_checkpoint_validation_failed,08018c91e8c9d178a17687a330c323dd76a6452c22f6d8376446371b29713efc,runs\locomotion2d-adaptive-rejection\serialization-interruption-v1\H5-seed100

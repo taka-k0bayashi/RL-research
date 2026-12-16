@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "interrupted_training_steps": 786432,
+  "interrupted_physical_steps": 1928568,
+  "development_training_steps": 49152,
+  "actual_device": "cuda:0",
+  "device_name": "NVIDIA RTX A2000",
+  "parallelism": 1,
+  "new_training_conditions": 30,
+  "reused_training_conditions": 30,
+  "new_training_updates": 3840,
+  "new_training_steps": 7864320,
+  "audit_pools": 100,
+  "new_audit_pools": 50,
+  "new_audit_steps": 3181751,
+  "seconds": 10885.306946600002
+}

@@ -1,0 +1,17 @@
+{
+  "audit_map.csv": "fe805e88fb21a4488fed54be1134c3fd76b0e186c40172401b5099c1979eea21",
+  "completion.json": "331ed79d4392dce8809caa30f1e504376d56fd290887ad0706417b74211314ee",
+  "cost_ledger.csv": "48678f124f9c0ecafeb95a3f3602cf3325a7db8efa33ff31c22a908d04daabcb",
+  "decisions.csv": "9b89bb5e9f51795c2b8ff647ae65ac1ded4167aec95a96cfa4d57099c9714809",
+  "development_experience.csv": "63524ef7cfca7b03568f6f027b56b6bd9e42c3f51ef2df05fbfcb977547a458f",
+  "episodes.csv": "6d4e1e51e6daa7c5d7e042eba7f8f5b9f1ef93e42e487a0c4b97727765a55c8c",
+  "experience.csv": "f864407d1233949b839e7747d4afc5bf634e0999210475e6447d0581156ec4e0",
+  "interrupted_experience.csv": "812ef06b2b83ee3c732b57ffd318fd043775e90b738b6041f8b8973347bd9b0e",
+  "matched_speed.csv": "46169f9e787ae1a550b17b1d0cb9f9f635744a0074cc6ac207e6af063a5480d3",
+  "paired_differences.csv": "b5e8ddce8d638f171533f4c558c9a995bdb67b28954f2c0065ab7c5f14cafa06",
+  "provenance.json": "01f38debfd9650c7bc6dc13986476e040d7a129c1611d4d75a2c01c4855a5772",
+  "RESULTS.md": "2fe26c4beea297dc126f2354df53dfe9d32ecca5ccdeb6ee2facaafa1c752ebb",
+  "seed_metrics.csv": "ead304caecf8db7a290650fd27cf19507e642a79f326e9fbc587fb6e932a66c1",
+  "speed_bins.csv": "04a7ac5b9b90ad273c976929421424fe521ad6e7cd5486d02293b0c4b276d17c",
+  "summary.csv": "41b6bbd19ae12efc3979e2473780c1ca619c5ceb295398a9a13936a8b8508e7a"
+}
