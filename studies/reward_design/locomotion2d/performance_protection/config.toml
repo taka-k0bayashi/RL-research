@@ -1,0 +1,14 @@
+seeds = [0, 1, 2]
+suffix_updates = 128
+cold_updates = 384
+selection_interval = 8
+selection_episodes = 64
+source_episodes = 128
+final_episodes = 128
+success_min = 0.95
+fall_max = 0.05
+dense_retention = 0.95
+maximum_margin_weight = 0.3
+dual_initial_nu = 3.3333333333333335
+dual_goal_rate = 5.0
+dual_fall_rate = 1.0

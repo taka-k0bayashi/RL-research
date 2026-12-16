@@ -57,3 +57,5 @@
 - [A2：全報酬項・グループ・早期終了の診断](locomotion2d/early_termination/README.md)
 
 - [A2：コスト個別成分と技能獲得後の効率化](locomotion2d/efficiency_transfer/README.md)
+
+- [A2の段階導入と性能保護付き効率化](locomotion2d/performance_protection/results/RESULTS.md)
