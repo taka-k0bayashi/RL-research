@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "new_training_paths": 20,
+  "new_training_steps": 5242880,
+  "new_audits": 100,
+  "new_audit_episodes": 1600,
+  "total_integrated_episodes": 5600,
+  "seed_metric_rows": 350,
+  "saved_J_kappa_rows": 100,
+  "max_kappa_identity_error": 1.1368683772161603e-13
+}

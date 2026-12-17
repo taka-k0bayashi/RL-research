@@ -1,0 +1,18 @@
+{
+  "action_noise.csv": "72cdf89868a35ae32b46d01dea5a23064ea97a34906b1c8a4756da1c5d795c73",
+  "action_noise.png": "72d75f783cdc66a1c6523a163532aa6a4a60280d5093d5f586e74f1523055e51",
+  "action_noise_joints.csv": "29e7c4e18b884c7bdb3ec60f507599ecc1b54eb20eda6d1300e3e589568d0009",
+  "completion.json": "c3de6c83b357d973eaa147c62425ba73d7f1001c2d3eb86453cd5f0cad6bab1b",
+  "episodes.csv": "7cc4b34a570893152a4e21d7786d1ddc776f9b97cb455cdea8200d5166ff5144",
+  "experience.csv": "17bef32658b40f1ab4e6213d7f84c20f633cf387bfd300dd274f57048bb7f5fc",
+  "paired_differences.csv": "320e2a091e96bad92a56082065e1c43c49d7e8fc738cafa7fd5af220073d64f6",
+  "provenance.json": "7bfefe20c56a5b4783c2431f5998ccd60c7db09b628731642cbc83b9472d5948",
+  "purpose_control_curves.png": "c022b6a5ac92bad39952aef46c40b9814e23d896ff4eeb46e7f2bb2b99b905fa",
+  "RESULTS.md": "5fd2c62884795ed7576f71dcbaeab50dc6b951a5d265acd444f59a4e57be4a16",
+  "saved_J_kappa.csv": "11f7171b30266d5ed42efb5abbd692d64f1770ae115f93962c90de8ea8c0a13d",
+  "saved_J_log_work_decomposition.csv": "5efe6aa0e0fbd83083bba97bab3fe4fd1ab65a992126c011a4a28ffaa2047639",
+  "seed_metrics.csv": "7a9a863fe1946492dbf504907fec37756d6eed6d834962dd58a1ba24dc6b5925",
+  "summary.csv": "96a53542088f36017f9473dabd81fbff55baf98b999355ca88dbeacb6f53ca67",
+  "training_diagnostics.csv": "8f1693c97be63d7eec99cec74596658ea73960b3f62edb1cab40ff3ca3e050e4",
+  "verification.json": "7e9c3b64f45597a572536d81affbc5a34bdb7adf76d80dbb23c023817d13d1c5"
+}

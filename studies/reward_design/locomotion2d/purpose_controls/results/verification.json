@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "new_training_paths": 20,
+  "new_training_steps": 5242880,
+  "new_audits": 100,
+  "new_audit_episodes": 1600,
+  "integrated_episodes": 5600,
+  "seed_metric_rows": 350,
+  "actual_source_inheritance_verified": 20,
+  "actual_cuda_updates_verified": true,
+  "identical_training_settings_verified": true,
+  "heldout_geometry_noise_pairing_verified": true,
+  "audit_steps": 730493,
+  "saved_J_kappa_bounds_and_identity_verified": true,
+  "experiment_B_executed": false,
+  "experiment_C_executed": false
+}

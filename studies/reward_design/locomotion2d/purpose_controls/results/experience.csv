@@ -1,0 +1,23 @@
+stage,method,seed,training_steps,audit_steps,updates,training_seconds,completed_training_falls,source,source_sha256,note
+new_main,K0,100,262144,36349,128,180.59260830000858,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed100\step128.pt,6fbdc946c88f4c23882d340b9d80a8500961c12f3c3f32a845ed9c835cbfa0aa,
+new_main,K1,100,262144,36092,128,242.56705129999318,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed100\step128.pt,6fbdc946c88f4c23882d340b9d80a8500961c12f3c3f32a845ed9c835cbfa0aa,
+new_main,K0,101,262144,32564,128,184.47814679998555,3,runs\locomotion2d-adaptive-rejection\paths\H0-seed101\step128.pt,eb9b8fb8376e305c01cf8c084777a4157b6348398e4fc459dcb4d5ef6480ee71,
+new_main,K1,101,262144,36119,128,243.62256859999616,3,runs\locomotion2d-adaptive-rejection\paths\H0-seed101\step128.pt,eb9b8fb8376e305c01cf8c084777a4157b6348398e4fc459dcb4d5ef6480ee71,
+new_main,K0,102,262144,34702,128,178.04079420000198,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed102\step128.pt,a9c515fcbd4259c1d92d473d24855b098f5d7496dffee4cc53113027c4e3d53a,
+new_main,K1,102,262144,36073,128,230.23057549999794,1,runs\locomotion2d-adaptive-rejection\paths\H0-seed102\step128.pt,a9c515fcbd4259c1d92d473d24855b098f5d7496dffee4cc53113027c4e3d53a,
+new_main,K0,103,262144,32607,128,183.0120327999757,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed103\step128.pt,24643a9d9d296cb0ecb308d4fa6dd105e5dc87086c56c741aad2bc675d256969,
+new_main,K1,103,262144,32205,128,235.429326100013,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed103\step128.pt,24643a9d9d296cb0ecb308d4fa6dd105e5dc87086c56c741aad2bc675d256969,
+new_main,K0,104,262144,37870,128,176.8760634000064,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed104\step128.pt,e51e5df3102d6c548d01115e6c306de82ad641eccb46e531f17e9e19a9f4c48b,
+new_main,K1,104,262144,38711,128,240.57642659998965,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed104\step128.pt,e51e5df3102d6c548d01115e6c306de82ad641eccb46e531f17e9e19a9f4c48b,
+new_main,K0,105,262144,36054,128,185.4691743000003,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed105\step128.pt,1c5ae2268635ffec51f133d1d3b52fb6f777f1e940497bba6e1957dbb37ef613,
+new_main,K1,105,262144,35629,128,237.37818059997517,1,runs\locomotion2d-adaptive-rejection\paths\H0-seed105\step128.pt,1c5ae2268635ffec51f133d1d3b52fb6f777f1e940497bba6e1957dbb37ef613,
+new_main,K0,106,262144,38937,128,175.57548840000527,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed106\step128.pt,bee031f0c1a4ba27c4f92e27d6f2bea100fde629d8eecf5ff8e5c7433573da89,
+new_main,K1,106,262144,39681,128,237.37020119998488,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed106\step128.pt,bee031f0c1a4ba27c4f92e27d6f2bea100fde629d8eecf5ff8e5c7433573da89,
+new_main,K0,107,262144,39219,128,183.75201019999804,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed107\step128.pt,7569f612fdca74e371c6d7acb3aef5c517f744a941f41fda6334693d5761c227,
+new_main,K1,107,262144,39847,128,252.19838869999512,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed107\step128.pt,7569f612fdca74e371c6d7acb3aef5c517f744a941f41fda6334693d5761c227,
+new_main,K0,108,262144,35142,128,184.18432010000106,1,runs\locomotion2d-adaptive-rejection\paths\H0-seed108\step128.pt,066e641a683bdf1efeb189ee05080eaab2e2fa3ce7a8074a0de26daeed4b8999,
+new_main,K1,108,262144,35053,128,239.2368667999981,0,runs\locomotion2d-adaptive-rejection\paths\H0-seed108\step128.pt,066e641a683bdf1efeb189ee05080eaab2e2fa3ce7a8074a0de26daeed4b8999,
+new_main,K0,109,262144,38206,128,175.98915039998246,3,runs\locomotion2d-adaptive-rejection\paths\H0-seed109\step128.pt,2d97af14d215b30f10804951dcbe1f04cd4fc687e1c39a0c9d360055cf7e0f61,
+new_main,K1,109,262144,39433,128,211.20278720001807,5,runs\locomotion2d-adaptive-rejection\paths\H0-seed109\step128.pt,2d97af14d215b30f10804951dcbe1f04cd4fc687e1c39a0c9d360055cf7e0f61,
+development,K0/K1,100,32768,9679,16,26.184214900014922,0,,,Additional reward-route equivalence costs are recorded separately:8192 physical steps
+reward_route_validation,both,100,0,8192,0,0,,,,Paired identical rollouts only; no optimizer updates; fall count not separately persisted
