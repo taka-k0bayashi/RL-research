@@ -1,0 +1,918 @@
+{
+  "records": [
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed100\\audit\\flat\\result.json",
+      "sha256": "8bc6585dce7fd22db8e68d72ecac0c514567a68f8bcef3079aa9dbeb847e4586",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed100\\audit\\forward06\\result.json",
+      "sha256": "ba37b5453f41c6cf8a34ebecd4009782caeac69667477c7b96b0e187e9381c1f",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed100\\audit\\rough3\\result.json",
+      "sha256": "7f18c8421c5d708ac185b44d81939b1f50b40cfd13744a9c9e6fb5fe59bc99ee",
+      "training_steps": 0,
+      "physical_steps": 3900,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed100\\result.json",
+      "sha256": "62317cc95e550d24ebc5fae644e06ce62f3e15874f6d02e398b574863102dd3e",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed106\\audit\\flat\\result.json",
+      "sha256": "3d9d1ce8f561a6d93b4e8ca371a8d78d2e6e09bb1f51f99eacf9f5f16a92ba7c",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed106\\audit\\forward06\\result.json",
+      "sha256": "962574244aec557c0abbe60d2facecd8f755b414043e678ed56d604b8ebbad1c",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed106\\audit\\rough3\\result.json",
+      "sha256": "2746e381f9214ccc8e12e10c79bb3ac4f71e9084e725fb86089ff1b711fd4ebb",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L0-seed106\\result.json",
+      "sha256": "672088c116f54c1fc84a762c8d0486ec6fe8cca331910c4e5cc956416f0a6f50",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed100\\audit\\flat\\result.json",
+      "sha256": "eeaf26231536a4ed2c2f3736d8d1987cb10119fe55042c137691d6592374374d",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed100\\audit\\forward06\\result.json",
+      "sha256": "702cd1e1ecab150c4904ce67541c05ade1938ea4a5f5fb4b315226ac24cb53b9",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed100\\audit\\rough3\\result.json",
+      "sha256": "f718a0e6701b13a467c207e053b629782ac1fe04dfe3144136bfe004cceafc33",
+      "training_steps": 0,
+      "physical_steps": 3411,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed100\\result.json",
+      "sha256": "73afbb501f64f021f169cc74fb48150ce17cdc69b759e46db9f942233fba56ca",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed106\\audit\\flat\\result.json",
+      "sha256": "77e324c78c3c8a7dda460c41bfa0a789b7ff9f97ff8e0b595acf930897c6b841",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed106\\audit\\forward06\\result.json",
+      "sha256": "7f15861b973279943d9104af8d62b2593b70fa6b85e30fe3ca0f08a0e0490994",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed106\\audit\\rough3\\result.json",
+      "sha256": "de5091f84943ffd482719312883b63d4f6b840bade03e7a103f169d4c1f70f42",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L1-seed106\\result.json",
+      "sha256": "104a1335b211482b3a532dc7880bc11bc183f15506948f8d450d22a938ada31e",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed100\\audit\\flat\\result.json",
+      "sha256": "0182ad63e7db4f2f5646d72266712958893b7570718a1ef69b2385549640c84f",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed100\\audit\\forward06\\result.json",
+      "sha256": "f96da9eea81229bbae405cfac7b2d015b277d5fef4d3b9485e534705e4c30c77",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed100\\audit\\rough3\\result.json",
+      "sha256": "4ff2992944da5b2b055493c3928e25ae2efb2b6173b1cb5e01811ac8ac616c19",
+      "training_steps": 0,
+      "physical_steps": 3411,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed100\\result.json",
+      "sha256": "1295f922ef039eb13059abc01450ae65854342ab49c645f8c1b0e182714e7ff2",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 8000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed100\\selection\\block1\\flat\\result.json",
+      "sha256": "6cfb5288d3ac79a8a2dc179ff318d4b2a89ced5bd0f6e45164f4a289d2d12fa5",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed106\\audit\\flat\\result.json",
+      "sha256": "7a81a6642f491db2a7bbe23d8cb301c0056a6a6284656eb22fecbca516948708",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed106\\audit\\forward06\\result.json",
+      "sha256": "761c1284b1c023ca933ab39800df6733021f166e9e322f82307460b572e4afb2",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed106\\audit\\rough3\\result.json",
+      "sha256": "364cca54dbd5fcc308be8258121db051fd1223fb6b22b114b61bf26ab82a5b21",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed106\\result.json",
+      "sha256": "f58ccd21dd130a1a0147c16bb20e232742f3f9104449291a62b59007ee651083",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 8000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L2-seed106\\selection\\block1\\flat\\result.json",
+      "sha256": "2e3728c1acc632f79176cf95265eb9c82c047aa42e5aca832b0ca991a14b4b3c",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\audit\\flat\\result.json",
+      "sha256": "9504eae5443c65db2584e0314522a1bcfe4c1b26c51bc7f05c541f899b483c7c",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\audit\\forward06\\result.json",
+      "sha256": "7cf39548fe212a29d5ac0c183f553ad16ec1ac0cf391a3b2b095653b3c497df7",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\audit\\rough3\\result.json",
+      "sha256": "1799b5cc5e4b56da489fd2de5e63cb14546bec4a1c48c2ebea5a10140b4385ec",
+      "training_steps": 0,
+      "physical_steps": 3739,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\result.json",
+      "sha256": "02e403557eb5aab9ffde862da4ff02d631a49b911775c2a31982b96e74aa1134",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 23474
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\selection\\block1\\flat\\result.json",
+      "sha256": "ff1b5c02b73f61697ecececc26fcf7f5c674dedb349e8296423020eacdfb51e7",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\selection\\block1\\rough1\\result.json",
+      "sha256": "482c653de6b5a7a779b47519784065d62f1d9446150aec0adc8993742fbc46e0",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed100\\selection\\block1\\rough3\\result.json",
+      "sha256": "73f20c5decfc8c365305ba9f6f533d0bd35bb73d6b924381e7c9286a4bbd940c",
+      "training_steps": 0,
+      "physical_steps": 7474,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\audit\\flat\\result.json",
+      "sha256": "c917e94b510cd999338b676c19136fcf5ae0d97c8a020f43649d0245368bbf51",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\audit\\forward06\\result.json",
+      "sha256": "c9692ba2be9c9d526f8a60756ab67021a5b19dbd1c4645435307ed1b0438c9b7",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\audit\\rough3\\result.json",
+      "sha256": "2412bf72c4340c4865c696b6be262fc5387809995e30bb1d5b7a700028923d5c",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\result.json",
+      "sha256": "90e0f721a887a75c77c925e07e058c702c5d8edb039ed7302cd432ff4db73503",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 24000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\selection\\block1\\flat\\result.json",
+      "sha256": "480b6143c34e4a29d3dcba9574a7947e8af721110d63f608a23c32aca0d23364",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\selection\\block1\\rough1\\result.json",
+      "sha256": "b483ff6922a2767d078646bf52fde85c1838a75a72dcb29d77b18cdf2304f023",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L3-seed106\\selection\\block1\\rough3\\result.json",
+      "sha256": "50db05d8e653c45e4202b90d7e923f2b78b91d3dc9b06ac7b433034a2005000e",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\audit\\flat\\result.json",
+      "sha256": "bc9c73fec3f93f9a364481f6cf1f26d4e547e374fb3a685fbef11a1b1be549f9",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\audit\\forward06\\result.json",
+      "sha256": "744bd5759ce5b6509afc690ff6241d26cec7b0cf67e24950a8298638c333bed3",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\audit\\rough3\\result.json",
+      "sha256": "707b7e3e9d06233bc97fed0880819b116e2d3c3d1978cad3a9b337cbd37cd7bc",
+      "training_steps": 0,
+      "physical_steps": 3739,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\result.json",
+      "sha256": "49a014452a109f92950848803db5b4cc1b129583f38f83a102af09cebdbbffe9",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 39474
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\selection\\block1\\backward06\\result.json",
+      "sha256": "0875ad1ab801356c997868be0c82a947ee54aa72fa7e2659f7999e655cf738f5",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\selection\\block1\\flat\\result.json",
+      "sha256": "14842ca34658c1b2039c729f26b7ce92cb74a314c2e5a9bce59261e54ead9da3",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\selection\\block1\\forward06\\result.json",
+      "sha256": "08f40316af2a80f51381e1279ad3cd508467c0b45dd096b10164a35896da3372",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\selection\\block1\\rough1\\result.json",
+      "sha256": "f76c8ddd935441bd8b4c78c528824d72dbf8e2518b87a96998e3be5ec07ee461",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed100\\selection\\block1\\rough3\\result.json",
+      "sha256": "1cb5aabf1fb2377a2a267c43d85159a4a3c3ea7435bf5397acad8b41add1b1ce",
+      "training_steps": 0,
+      "physical_steps": 7474,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\audit\\flat\\result.json",
+      "sha256": "a0fe62a5dbdd1d74ad865c1f3bab504388e56a87df9659621defdb8b22c872e7",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\audit\\forward06\\result.json",
+      "sha256": "6d45d7386304e7fd5ee907016016b84c4340e51b49b21af605684947f6f8c089",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\audit\\rough3\\result.json",
+      "sha256": "41120db61c11737474b06bddebf23042db4a0bdfa71f09c65184b18f9b6bfc39",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\result.json",
+      "sha256": "e9c0d1c7f0c2646ffef56ec1235f293e03c4fc91154bfed5c510bbd4c55afd78",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 40000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\selection\\block1\\backward06\\result.json",
+      "sha256": "fed3855a4418f87032a5bf4c659d9aff9b5081f25e0418554054b704c3476f05",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\selection\\block1\\flat\\result.json",
+      "sha256": "fdcf927ff21aa1444c2eb82e129ab6425ecf3b23a0fe235f9606cee71d0ff7dc",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\selection\\block1\\forward06\\result.json",
+      "sha256": "7bddee5054a8cf7b72353eb7c75d0a03c189168504c71c2a398426d463c11b68",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\selection\\block1\\rough1\\result.json",
+      "sha256": "352f7df5d817f5c2f546bd9e417149dfc388e965ab978bff495db711982ed3ee",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\paths\\L4-seed106\\selection\\block1\\rough3\\result.json",
+      "sha256": "f2b4010fbbc7c11af7ab75502ad8c0972fec54756c767a5802a35ed93d02440d",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\block1\\backward06\\result.json",
+      "sha256": "72069a82a33814b75c3e2277021fbdd4b6cc8afdab664c234c68e85b23e27aa0",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\block1\\flat\\result.json",
+      "sha256": "87514a7e069d4fe8da59f0bd33b6294cf448c6014b9ccb79327c15b6b281dd43",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\block1\\forward06\\result.json",
+      "sha256": "315a2ced600b6999e4ad621d08746f0cea0afe36d908f97838085a30c220df68",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\block1\\rough1\\result.json",
+      "sha256": "a2c1a380f608c710782e369ff766813994f67dd71c3c6ee5f41c0b4585a13880",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\block1\\rough3\\result.json",
+      "sha256": "7865cdf41c8d3431c129540f9042ade1266bbe64db72a0b52e28e1ed10c08a33",
+      "training_steps": 0,
+      "physical_steps": 7772,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\qualification\\result.json",
+      "sha256": "c416668781e173cfd086899bd223523e6fe787395855af254d297f254fb038fe",
+      "training_steps": 0,
+      "physical_steps": 16000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed100\\result.json",
+      "sha256": "415968bc603389e319870a00f6a1acb7bf7116e53dd7263cbd215ca9d1174736",
+      "training_steps": 0,
+      "physical_steps": 55772,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\block1\\backward06\\result.json",
+      "sha256": "532d74b00ed5e9c52434a0bca7db91fdcb74aea4228b186286cf961356bd41bc",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\block1\\flat\\result.json",
+      "sha256": "ed884c6738c6bf841f4a5cab92730684c5a9bee31119a83e5d9faea23d562c12",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\block1\\forward06\\result.json",
+      "sha256": "c4541dd12e7c9ce116ce33da83f95c5cfe67bb668d2420a94d64d9397f8f7bfc",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\block1\\rough1\\result.json",
+      "sha256": "cde2a3321b9e8ae226d8ea9d56599f2af849c61ffdad96bb367110f524f73321",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\block1\\rough3\\result.json",
+      "sha256": "1523aa4b03a615e2ede78c90297aef442d4b34104e194a8a8ddb445aa1a164b3",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\qualification\\result.json",
+      "sha256": "ef71807349ef92b475a46a5fd7b1fb89d5960d05420e52a1a9a0dc97126879a2",
+      "training_steps": 0,
+      "physical_steps": 16000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot\\references\\seed106\\result.json",
+      "sha256": "795f5a25d8a739ba969bf743b449b606ac6b3890663cf3d82f2e598a587ed7ea",
+      "training_steps": 0,
+      "physical_steps": 56000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed100\\audit\\flat\\result.json",
+      "sha256": "23803e5a8719d55c7014695538e72e31fea8c6256dbabb2ec350b4d0415551a6",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed100\\audit\\forward06\\result.json",
+      "sha256": "90732b1368825a292c358c58bcd429272a4463faa2e5421d06a90b73bebd6db6",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed100\\audit\\rough3\\result.json",
+      "sha256": "c2a7ef292e74e0f5e1cf8d0478d2450198747740c95e04c3d3e61792f08fbeb0",
+      "training_steps": 0,
+      "physical_steps": 3900,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed100\\result.json",
+      "sha256": "c8e8cd9c07502e785ad0ad101e81e46dcafda94f0a9b777c2a3721023b9f5ba3",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed106\\audit\\flat\\result.json",
+      "sha256": "73d9ead8b229847e46184291eeac8489d58f46f88cea24e18d2f3381b705b326",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed106\\audit\\forward06\\result.json",
+      "sha256": "4c66cc46eddfecd822e98d6f447bca7535d9924e997eb158f6468fc403e0530c",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed106\\audit\\rough3\\result.json",
+      "sha256": "d38fb9dfc8e52623bcb5d126d0c51985039cd7e41fae02eaf3890f749a662d38",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L0-seed106\\result.json",
+      "sha256": "ca062f4d4ce941318cc466ed2db39bbf6e9c117b8bd787582d7027ac2d307298",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed100\\audit\\flat\\result.json",
+      "sha256": "d134b6e28ee017ed893398e82764de71a9623e9c0a243e20c54a10856721b06f",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed100\\audit\\forward06\\result.json",
+      "sha256": "a2e88001531bac25f87ce8fccaf9034cda2b0b9d43697f384e7febef74a4431a",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed100\\audit\\rough3\\result.json",
+      "sha256": "4f2bde027f81a7d355c22aa66b96342631948be18823701b4e378a714a3f1020",
+      "training_steps": 0,
+      "physical_steps": 3411,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed100\\result.json",
+      "sha256": "6104fcc6187a1200c7aa49d51b8b786985266b5337b7188003540505427823eb",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed106\\audit\\flat\\result.json",
+      "sha256": "8a5bdf9b78ac0fac4de5fce38636aa786f01a5243267ed19b23fa8be8f15f3b9",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed106\\audit\\forward06\\result.json",
+      "sha256": "e9f86b6854c2bc837f9a1a2d9357880072261ee9fff506ea21776ebbd35b8384",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed106\\audit\\rough3\\result.json",
+      "sha256": "1b4831e5f7849470e118b0e7f7bd79257650a8561bce924d1aa32101cbdcbea4",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L1-seed106\\result.json",
+      "sha256": "7d0679517575abf60c90e4a8db4ae96a62490eb06c783ffd53a88d178f567e6b",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed100\\audit\\flat\\result.json",
+      "sha256": "fcdba623caba754e289e48815738fdf4cece8b74283c74df51207450eb9c0044",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed100\\audit\\forward06\\result.json",
+      "sha256": "c58f3d0fc4800e3e8a898566c6fcb88b3c091ee5db3afbd69eeb7b8783810439",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed100\\audit\\rough3\\result.json",
+      "sha256": "fe4e6b6dcaeda5f4d60462829e68f75e176ebffc266c89e68a929a64a47d65f0",
+      "training_steps": 0,
+      "physical_steps": 3411,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed100\\result.json",
+      "sha256": "cfcd7c494ca52a629d940b52253fa503e0b932b930a9b87379167e3736052e58",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 8000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed100\\selection\\block1\\flat\\result.json",
+      "sha256": "eff206480ecaae6b6ec39c5e34f49f386648426cb02b8daf09278a2f4eec4020",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed106\\audit\\flat\\result.json",
+      "sha256": "ba0ed2e5b4ee78aba8f20c1fcbbbd2e80e312d4b1390b50cacbac7fb26b7e7a7",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed106\\audit\\forward06\\result.json",
+      "sha256": "7404fb0e2f4fc40855ed3eee657c775a514d8e29509e09464b50a9246e31d4a2",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed106\\audit\\rough3\\result.json",
+      "sha256": "4d534252a93003c94139838f5ba1835dc404717d42a66b544262536fcbff9681",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed106\\result.json",
+      "sha256": "5ec8acb957053c6747bae0f6d86f40e0a235fb30908041699b58d573fd4d4acd",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 8000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L2-seed106\\selection\\block1\\flat\\result.json",
+      "sha256": "3f3b4002a6905ecb79186feaea032af7d59cc983d8d234894169c32e55227232",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\audit\\flat\\result.json",
+      "sha256": "d09d895a3fb23ca9fdfae8f74f693d0c5f1c0ebd878674e5921bc7f56443cea4",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\audit\\forward06\\result.json",
+      "sha256": "2a14251b9fcb1ae635499ba0dc984ed8379d97c09b9c5185c3998715e558c6c8",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\audit\\rough3\\result.json",
+      "sha256": "38541d6e74ee414a479978e423b85f86759d810f196b52f8cd2656c9ae35866f",
+      "training_steps": 0,
+      "physical_steps": 3739,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\result.json",
+      "sha256": "019d3eba5fcf83d1436ef03e7f4f440628a9cd8d0c0ab7ad8ce8d8729111ab2b",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 23474
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\selection\\block1\\flat\\result.json",
+      "sha256": "0507e08fb1d1015620a114cd644c06d220321346e45a08f7c4c1fd9d37f59c8a",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\selection\\block1\\rough1\\result.json",
+      "sha256": "0a257a9ee714f7980b20d44dc298fc2fc44c922be7c54e76c1d45d6fab71baee",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed100\\selection\\block1\\rough3\\result.json",
+      "sha256": "9f8f19f2073d7d1641cc1f833138fb735ab696e05225eccc7f8afbf91ffc2c90",
+      "training_steps": 0,
+      "physical_steps": 7474,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\audit\\flat\\result.json",
+      "sha256": "10736c79f3eacfcaa848aadf7b1b0ce03d213315194ebb6aa3a7e56d165aa816",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\audit\\forward06\\result.json",
+      "sha256": "db6ef46806c4fab027bf189b9c5ecd601def9ab16606633c28b8e4edee30e6b4",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\audit\\rough3\\result.json",
+      "sha256": "2405612f2d3325a449309052fc5336a0a8860ededbcfd22a6b7d16602d10dd64",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\result.json",
+      "sha256": "ac2c296e6baca8c6e138425814a0c21a74ecf4edd28cfb7d688c2456d918573b",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 24000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\selection\\block1\\flat\\result.json",
+      "sha256": "5aa1bb597f2fc2d5fa64cf1b88abee01a460384918316bfb3070095426c8fe13",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\selection\\block1\\rough1\\result.json",
+      "sha256": "bf57d1c5d66b4b3a279ddcdd47fac0037047baabf610d046b55a73dd3ae0eb07",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L3-seed106\\selection\\block1\\rough3\\result.json",
+      "sha256": "d2ed2738338d1cdbf427324d99b9af632da30d161e08a3978d8c4cd0f2fa2ac9",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\audit\\flat\\result.json",
+      "sha256": "21727fc1490e526f4ce1e33447c6d01362d4d28f3d2c8f0848d75ef85003bf5b",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\audit\\forward06\\result.json",
+      "sha256": "158611262a7b15caa54ca6e4214662c1ec154b089f9af52b13dbbd06f5624f91",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\audit\\rough3\\result.json",
+      "sha256": "051d65c5ab14927f8f77ebd5c3a3e3222eddd4925ddc6fca0b39a0950b02e7f0",
+      "training_steps": 0,
+      "physical_steps": 3739,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\result.json",
+      "sha256": "b8d0b2d8b0ca8e4e6810dc6cd04ac8187fde78f8c56a79e55a865c95d8a307c9",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 39474
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\selection\\block1\\backward06\\result.json",
+      "sha256": "bbd2a82505c2082317e184c91c626deca51415150972cb5e33ab797eaf024246",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\selection\\block1\\flat\\result.json",
+      "sha256": "3f3f7f30b8ca64fb67383875b9b7037b842bc5a1035d881297847383ed4823bf",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\selection\\block1\\forward06\\result.json",
+      "sha256": "6814a91577f9545df4ba92d42be0f53a22094a13f99217f401f8d5b9f6c3499d",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\selection\\block1\\rough1\\result.json",
+      "sha256": "9a3be6462a05f024eacf9441d5d18a68e270318f077856e2dd2f147a58906e73",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed100\\selection\\block1\\rough3\\result.json",
+      "sha256": "74ff984ab6f925762490bab509e8ee879ccad799329ba03028f8ca3fb0915bca",
+      "training_steps": 0,
+      "physical_steps": 7474,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\audit\\flat\\result.json",
+      "sha256": "204869fc2d1700fb4e7c4b29d27f3ba1faea360b5c4d5072a9f93ee25f718583",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\audit\\forward06\\result.json",
+      "sha256": "c72bded88425b4f7668f63fd223d4c95449311274b30ee358ba4720fb7a0bc10",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\audit\\rough3\\result.json",
+      "sha256": "b0826e96d253c436658b2590ed57248d6d0029a304eeec5018ba9312d37f6028",
+      "training_steps": 0,
+      "physical_steps": 4000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\result.json",
+      "sha256": "666e1797daf7be7f037c7a3403779bce52d5e8c96d5cc9a2316f5971f61e218c",
+      "training_steps": 32768,
+      "physical_steps": null,
+      "selection_steps": 40000
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\selection\\block1\\backward06\\result.json",
+      "sha256": "18feb96c1cff1a4aa060cf7cc70293678062ec8bfb4c30b5463cd7eb28ec9327",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\selection\\block1\\flat\\result.json",
+      "sha256": "22fff09b030951d37a31c4f30cf8965b88a0224b6c211c56855302e71dc23d3c",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\selection\\block1\\forward06\\result.json",
+      "sha256": "6afae7f1b27c7a406409852d3b2715bc05eebb93a833dbf1bb0bc01e3bb0f031",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\selection\\block1\\rough1\\result.json",
+      "sha256": "4ab6a9ef3415fa571e3e1e82c18839f0f1cbae2e497b3c96fb50986ae4241af9",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    },
+    {
+      "path": "runs\\locomotion2d-robust-efficiency\\pilot-8\\paths\\L4-seed106\\selection\\block1\\rough3\\result.json",
+      "sha256": "07aa6d412e8647e6723cdfece893242fa74a690dd5e9859d9cb939a16391ad4a",
+      "training_steps": 0,
+      "physical_steps": 8000,
+      "selection_steps": 0
+    }
+  ],
+  "actual_training_steps": 655360,
+  "actual_evaluation_steps": 634068,
+  "actual_total_steps": 1289428,
+  "note": "Evaluation leaves counted once; reference summaries and selection totals are not added twice."
+}

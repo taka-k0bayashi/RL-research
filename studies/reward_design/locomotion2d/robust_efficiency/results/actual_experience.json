@@ -1,0 +1,512 @@
+{
+  "reference_records": [
+    {
+      "seed": 100,
+      "physical_steps": 334005,
+      "seconds": 255.7945943000086
+    },
+    {
+      "seed": 101,
+      "physical_steps": 304158,
+      "seconds": 236.05201630000374
+    },
+    {
+      "seed": 102,
+      "physical_steps": 329380,
+      "seconds": 248.89589340001112
+    },
+    {
+      "seed": 103,
+      "physical_steps": 315648,
+      "seconds": 236.87660560000222
+    },
+    {
+      "seed": 104,
+      "physical_steps": 336000,
+      "seconds": 257.0132840999868
+    },
+    {
+      "seed": 105,
+      "physical_steps": 335896,
+      "seconds": 257.25220369998715
+    },
+    {
+      "seed": 106,
+      "physical_steps": 335402,
+      "seconds": 262.14628919999814
+    },
+    {
+      "seed": 107,
+      "physical_steps": 335214,
+      "seconds": 266.7408403000154
+    },
+    {
+      "seed": 108,
+      "physical_steps": 335532,
+      "seconds": 296.7340909000195
+    },
+    {
+      "seed": 109,
+      "physical_steps": 333097,
+      "seconds": 287.0486698000168
+    }
+  ],
+  "path_records": [
+    {
+      "method": "L1",
+      "seed": 101,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 240.1965702000016,
+      "audit_steps": 39184
+    },
+    {
+      "method": "L0",
+      "seed": 101,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 237.38313569998718,
+      "audit_steps": 47508
+    },
+    {
+      "method": "L1",
+      "seed": 100,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 240.23336039998685,
+      "audit_steps": 51866
+    },
+    {
+      "method": "L0",
+      "seed": 100,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 240.43744529999094,
+      "audit_steps": 53110
+    },
+    {
+      "method": "L2",
+      "seed": 101,
+      "training_steps": 262144,
+      "selection_steps": 62767,
+      "reference_charge": 63664,
+      "training_selection_seconds": 285.95822179998504,
+      "audit_steps": 90449
+    },
+    {
+      "method": "L2",
+      "seed": 100,
+      "training_steps": 262144,
+      "selection_steps": 63720,
+      "reference_charge": 64000,
+      "training_selection_seconds": 283.9607524999883,
+      "audit_steps": 104835
+    },
+    {
+      "method": "L3",
+      "seed": 100,
+      "training_steps": 262144,
+      "selection_steps": 187112,
+      "reference_charge": 190005,
+      "training_selection_seconds": 411.98171469999943,
+      "audit_steps": 105013
+    },
+    {
+      "method": "L0",
+      "seed": 102,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 229.07323419998283,
+      "audit_steps": 50717
+    },
+    {
+      "method": "L1",
+      "seed": 102,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 231.78429810001398,
+      "audit_steps": 49485
+    },
+    {
+      "method": "L4",
+      "seed": 100,
+      "training_steps": 262144,
+      "selection_steps": 315112,
+      "reference_charge": 318005,
+      "training_selection_seconds": 503.63714239999535,
+      "audit_steps": 105013
+    },
+    {
+      "method": "L2",
+      "seed": 102,
+      "training_steps": 262144,
+      "selection_steps": 63967,
+      "reference_charge": 64000,
+      "training_selection_seconds": 279.72327420001966,
+      "audit_steps": 96544
+    },
+    {
+      "method": "L3",
+      "seed": 101,
+      "training_steps": 262144,
+      "selection_steps": 170408,
+      "reference_charge": 170753,
+      "training_selection_seconds": 393.40196720001404,
+      "audit_steps": 91895
+    },
+    {
+      "method": "L0",
+      "seed": 103,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 226.88057589999516,
+      "audit_steps": 45673
+    },
+    {
+      "method": "L1",
+      "seed": 103,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 228.52441139999428,
+      "audit_steps": 50374
+    },
+    {
+      "method": "L4",
+      "seed": 101,
+      "training_steps": 262144,
+      "selection_steps": 287794,
+      "reference_charge": 288236,
+      "training_selection_seconds": 483.3534726999933,
+      "audit_steps": 94113
+    },
+    {
+      "method": "L3",
+      "seed": 102,
+      "training_steps": 262144,
+      "selection_steps": 184016,
+      "reference_charge": 185380,
+      "training_selection_seconds": 400.80306330000167,
+      "audit_steps": 102539
+    },
+    {
+      "method": "L2",
+      "seed": 103,
+      "training_steps": 262144,
+      "selection_steps": 63249,
+      "reference_charge": 63841,
+      "training_selection_seconds": 270.52988379998715,
+      "audit_steps": 97568
+    },
+    {
+      "method": "L4",
+      "seed": 102,
+      "training_steps": 262144,
+      "selection_steps": 311825,
+      "reference_charge": 313380,
+      "training_selection_seconds": 493.0662299999967,
+      "audit_steps": 102539
+    },
+    {
+      "method": "L0",
+      "seed": 104,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 225.066750100028,
+      "audit_steps": 53696
+    },
+    {
+      "method": "L1",
+      "seed": 104,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 225.75088730000425,
+      "audit_steps": 47706
+    },
+    {
+      "method": "L2",
+      "seed": 104,
+      "training_steps": 262144,
+      "selection_steps": 63737,
+      "reference_charge": 64000,
+      "training_selection_seconds": 277.01495169999544,
+      "audit_steps": 105355
+    },
+    {
+      "method": "L3",
+      "seed": 103,
+      "training_steps": 262144,
+      "selection_steps": 183072,
+      "reference_charge": 179342,
+      "training_selection_seconds": 397.64218970001093,
+      "audit_steps": 95352
+    },
+    {
+      "method": "L4",
+      "seed": 103,
+      "training_steps": 262144,
+      "selection_steps": 300598,
+      "reference_charge": 299649,
+      "training_selection_seconds": 484.9688074000005,
+      "audit_steps": 95222
+    },
+    {
+      "method": "L3",
+      "seed": 104,
+      "training_steps": 262144,
+      "selection_steps": 188142,
+      "reference_charge": 192000,
+      "training_selection_seconds": 401.284435700014,
+      "audit_steps": 106898
+    },
+    {
+      "method": "L1",
+      "seed": 105,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 225.91356089999317,
+      "audit_steps": 47766
+    },
+    {
+      "method": "L0",
+      "seed": 105,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 228.7488188999996,
+      "audit_steps": 53820
+    },
+    {
+      "method": "L2",
+      "seed": 105,
+      "training_steps": 262144,
+      "selection_steps": 63319,
+      "reference_charge": 64000,
+      "training_selection_seconds": 271.62485079999897,
+      "audit_steps": 97879
+    },
+    {
+      "method": "L4",
+      "seed": 104,
+      "training_steps": 262144,
+      "selection_steps": 318680,
+      "reference_charge": 320000,
+      "training_selection_seconds": 495.8432465000078,
+      "audit_steps": 107564
+    },
+    {
+      "method": "L0",
+      "seed": 106,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 226.83821000001626,
+      "audit_steps": 55319
+    },
+    {
+      "method": "L1",
+      "seed": 106,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 227.03511609998532,
+      "audit_steps": 52121
+    },
+    {
+      "method": "L3",
+      "seed": 105,
+      "training_steps": 262144,
+      "selection_steps": 191298,
+      "reference_charge": 191896,
+      "training_selection_seconds": 407.0923492000147,
+      "audit_steps": 107816
+    },
+    {
+      "method": "L2",
+      "seed": 106,
+      "training_steps": 262144,
+      "selection_steps": 64000,
+      "reference_charge": 64000,
+      "training_selection_seconds": 270.08953309999197,
+      "audit_steps": 105101
+    },
+    {
+      "method": "L4",
+      "seed": 105,
+      "training_steps": 262144,
+      "selection_steps": 319298,
+      "reference_charge": 319896,
+      "training_selection_seconds": 505.45787529999507,
+      "audit_steps": 107816
+    },
+    {
+      "method": "L0",
+      "seed": 107,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 229.45839590000105,
+      "audit_steps": 55023
+    },
+    {
+      "method": "L1",
+      "seed": 107,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 224.74774980000802,
+      "audit_steps": 52812
+    },
+    {
+      "method": "L3",
+      "seed": 106,
+      "training_steps": 262144,
+      "selection_steps": 191894,
+      "reference_charge": 191581,
+      "training_selection_seconds": 408.77108090001275,
+      "audit_steps": 109339
+    },
+    {
+      "method": "L2",
+      "seed": 107,
+      "training_steps": 262144,
+      "selection_steps": 64000,
+      "reference_charge": 64000,
+      "training_selection_seconds": 272.6606967000116,
+      "audit_steps": 108289
+    },
+    {
+      "method": "L4",
+      "seed": 106,
+      "training_steps": 262144,
+      "selection_steps": 319529,
+      "reference_charge": 319402,
+      "training_selection_seconds": 494.67593270001817,
+      "audit_steps": 108856
+    },
+    {
+      "method": "L0",
+      "seed": 108,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 229.23263719998067,
+      "audit_steps": 45687
+    },
+    {
+      "method": "L1",
+      "seed": 108,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 231.30176029997529,
+      "audit_steps": 41674
+    },
+    {
+      "method": "L2",
+      "seed": 108,
+      "training_steps": 262144,
+      "selection_steps": 63731,
+      "reference_charge": 64000,
+      "training_selection_seconds": 276.5911580999964,
+      "audit_steps": 85066
+    },
+    {
+      "method": "L3",
+      "seed": 107,
+      "training_steps": 262144,
+      "selection_steps": 192000,
+      "reference_charge": 191214,
+      "training_selection_seconds": 416.53314169999794,
+      "audit_steps": 109995
+    },
+    {
+      "method": "L0",
+      "seed": 109,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 223.94050349999452,
+      "audit_steps": 54436
+    },
+    {
+      "method": "L4",
+      "seed": 107,
+      "training_steps": 262144,
+      "selection_steps": 320000,
+      "reference_charge": 319214,
+      "training_selection_seconds": 501.34698319999734,
+      "audit_steps": 109548
+    },
+    {
+      "method": "L1",
+      "seed": 109,
+      "training_steps": 262144,
+      "selection_steps": 0,
+      "reference_charge": 0,
+      "training_selection_seconds": 229.12477709999075,
+      "audit_steps": 45316
+    },
+    {
+      "method": "L3",
+      "seed": 108,
+      "training_steps": 262144,
+      "selection_steps": 190642,
+      "reference_charge": 191754,
+      "training_selection_seconds": 419.3066924000159,
+      "audit_steps": 106011
+    },
+    {
+      "method": "L2",
+      "seed": 109,
+      "training_steps": 262144,
+      "selection_steps": 62275,
+      "reference_charge": 64000,
+      "training_selection_seconds": 269.3044432999741,
+      "audit_steps": 100832
+    },
+    {
+      "method": "L4",
+      "seed": 108,
+      "training_steps": 262144,
+      "selection_steps": 316470,
+      "reference_charge": 319532,
+      "training_selection_seconds": 465.902880300011,
+      "audit_steps": 106393
+    },
+    {
+      "method": "L3",
+      "seed": 109,
+      "training_steps": 262144,
+      "selection_steps": 183789,
+      "reference_charge": 191531,
+      "training_selection_seconds": 321.55842079999275,
+      "audit_steps": 107544
+    },
+    {
+      "method": "L4",
+      "seed": 109,
+      "training_steps": 262144,
+      "selection_steps": 302950,
+      "reference_charge": 317345,
+      "training_selection_seconds": 410.6508376999991,
+      "audit_steps": 107544
+    }
+  ],
+  "seconds": 3362.5741793999914,
+  "training_steps": 13107200,
+  "selection_steps": 5609394,
+  "shared_reference_steps": 3294332,
+  "audit_steps": 4593906,
+  "actual_total_steps": 26604832
+}

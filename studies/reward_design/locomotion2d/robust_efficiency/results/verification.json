@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "training_paths": 50,
+  "updates_per_path": 128,
+  "training_steps": 13107200,
+  "selection_steps": 5609394,
+  "shared_reference_steps": 3294332,
+  "audit_steps": 4593906,
+  "actual_total_steps": 26604832,
+  "qualified_sources": 10,
+  "full_source_states_verified": 50,
+  "first_candidates_identical_verified": true,
+  "actual_cuda_updates_verified": true,
+  "guard_decisions_recomputed": 400,
+  "rejected_full_states_verified": 126,
+  "raw_evaluation_episodes_verified": 28320,
+  "equal_budget_endpoints_verified": 50,
+  "independent_audit_panels_verified": true
+}
