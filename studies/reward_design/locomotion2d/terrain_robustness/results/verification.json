@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "terrain_conditions": 150,
+  "joint_conditions": 50,
+  "window_conditions": 60,
+  "total_terrain_episodes": 4000,
+  "new_terrain_episodes": 2400,
+  "joint_replay_episodes": 800,
+  "thresholds": 120,
+  "heldout_window_rows": 2880,
+  "calibration_leakage_detected": false,
+  "max_replay_error": 0.0,
+  "main_physics_steps": 1338892,
+  "new_training_steps": 0,
+  "definitions": {
+    "passed": true,
+    "common_phase_shift_allowed": true,
+    "time_reversal_rejected_despite_identical_state_set": true
+  }
+}

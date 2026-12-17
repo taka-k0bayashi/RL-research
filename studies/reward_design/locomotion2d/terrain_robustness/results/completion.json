@@ -1,0 +1,12 @@
+{
+  "complete": true,
+  "terrain_conditions": 250,
+  "new_terrain_conditions": 150,
+  "terrain_episodes": 4000,
+  "joint_conditions": 50,
+  "joint_replay_episodes": 800,
+  "window_thresholds": 120,
+  "window_episode_rows": 2880,
+  "new_physics_steps": 1358842,
+  "new_training_steps": 0
+}
