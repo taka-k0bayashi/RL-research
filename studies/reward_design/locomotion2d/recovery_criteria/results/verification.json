@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "saved_traces_verified": 3360,
+  "combined_flags_exactly_reproduced": 3360,
+  "episode_rows": 10080,
+  "seed_rows": 630,
+  "new_training_steps": 0,
+  "new_physical_steps": 0,
+  "seconds": 3.9215219999896362
+}
