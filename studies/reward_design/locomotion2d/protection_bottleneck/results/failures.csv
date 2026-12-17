@@ -1,0 +1,10 @@
+method,case,checks,goal_failed,fall_failed,both_failed,either_failed
+L2,flat,80,14,16,12,18
+L3,flat,80,3,5,2,6
+L3,rough1,80,4,7,3,8
+L3,rough3,80,46,38,34,50
+L4,backward06,80,5,4,3,6
+L4,flat,80,3,5,2,6
+L4,forward06,80,20,22,19,23
+L4,rough1,80,3,6,2,7
+L4,rough3,80,45,39,32,52

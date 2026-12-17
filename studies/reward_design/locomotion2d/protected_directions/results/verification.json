@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "paths": 60,
+  "decisions": 480,
+  "rejected_states_verified": 173,
+  "nonzero_accepted_blocks": 307,
+  "raw_episodes_verified": 36480,
+  "actual_device": "cuda:0",
+  "actual_total_steps": 30623053,
+  "audit_panels_disjoint": true,
+  "limitations": [
+    "10 reused exploratory seeds; no new independent-seed confirmation",
+    "M5 MC natural proposals are not PPO updates; primary comparison is charged experience",
+    "One-SE paired gate is heuristic; finite-sample constraints are not guarantees",
+    "Matched work rate conditions on speed/posture, not an intervention"
+  ]
+}

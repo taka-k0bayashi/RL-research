@@ -1,0 +1,242 @@
+{
+  "passed": true,
+  "actual_device": "cuda:0",
+  "workers": 8,
+  "seconds": 92.40322410000954,
+  "paths": 12,
+  "m5_numerical_checks": true,
+  "source_full_state_verified": true,
+  "rollback_states_verified": true,
+  "m2_matches_frozen_l3": true,
+  "scope": "Two-seed one-block CUDA trial only; main60path study not yet complete",
+  "methods": [
+    {
+      "method": "M1",
+      "seed": 100,
+      "seconds": 29.04165179998381,
+      "training_steps": 32768,
+      "selection_steps": 0,
+      "accepted": true,
+      "actor_delta_norm": 0.44182056188583374,
+      "proposal": {}
+    },
+    {
+      "method": "M1",
+      "seed": 106,
+      "seconds": 29.015944199985825,
+      "training_steps": 32768,
+      "selection_steps": 0,
+      "accepted": true,
+      "actor_delta_norm": 0.4854288399219513,
+      "proposal": {}
+    },
+    {
+      "method": "M5",
+      "seed": 100,
+      "seconds": 40.61277119998704,
+      "training_steps": 24000,
+      "selection_steps": 23765,
+      "accepted": true,
+      "actor_delta_norm": 0.07778839021921158,
+      "proposal": {
+        "rank": 4,
+        "cg_residuals": [
+          1.5745022210467141e-06,
+          2.0210120510455454e-06,
+          1.415903284396336e-06,
+          1.5328441804740578e-06
+        ],
+        "labels": [
+          "flat_goal",
+          "flat_nonfall",
+          "rough1_goal",
+          "rough1_nonfall",
+          "rough3_goal",
+          "rough3_nonfall"
+        ],
+        "bounds": [
+          -0.06028251843580368,
+          -0.1,
+          -0.058998267776111835,
+          -0.1,
+          -0.0905683535369809,
+          -0.1625
+        ],
+        "trust_delta": 0.005,
+        "damping": 1.0,
+        "numerical_checks": {
+          "fisher_symmetry_error": 7.450580596923828e-09,
+          "finite_difference": 3.551398272338413,
+          "analytic_derivative": 3.5514657497406006,
+          "finite_difference_relative_error": 1.899987412029176e-05,
+          "fisher_positive": true
+        },
+        "frozen_rms": true,
+        "optimizer_used": false,
+        "ppo_updates": 0,
+        "status": "proposed",
+        "fraction": 1.0,
+        "actual_kl": 0.0019687185995280743,
+        "predicted_cost_change": -0.855902400268813,
+        "linear_residuals": [
+          0.0,
+          0.1,
+          0.029874860861263286,
+          0.1,
+          0.07869975940557176,
+          0.1625
+        ],
+        "actor_delta_norm": 0.07778839021921158
+      }
+    },
+    {
+      "method": "M3",
+      "seed": 100,
+      "seconds": 46.346073399996385,
+      "training_steps": 32768,
+      "selection_steps": 23783,
+      "accepted": true,
+      "actor_delta_norm": 0.05814104154706001,
+      "proposal": {
+        "fraction": 0.125,
+        "actual_kl": 0.006167569197714329,
+        "status": "interpolated",
+        "adam_anchor_retained": true
+      }
+    },
+    {
+      "method": "M0",
+      "seed": 100,
+      "seconds": 46.48789270000998,
+      "training_steps": 32768,
+      "selection_steps": 23275,
+      "accepted": false,
+      "actor_delta_norm": 0.4511881172657013,
+      "proposal": {}
+    },
+    {
+      "method": "M2",
+      "seed": 100,
+      "seconds": 46.5293185999908,
+      "training_steps": 32768,
+      "selection_steps": 23474,
+      "accepted": false,
+      "actor_delta_norm": 0.4651283323764801,
+      "proposal": {}
+    },
+    {
+      "method": "M0",
+      "seed": 106,
+      "seconds": 47.28159389999928,
+      "training_steps": 32768,
+      "selection_steps": 24000,
+      "accepted": true,
+      "actor_delta_norm": 0.45600929856300354,
+      "proposal": {}
+    },
+    {
+      "method": "M4",
+      "seed": 100,
+      "seconds": 50.26488750000135,
+      "training_steps": 32768,
+      "selection_steps": 23836,
+      "accepted": false,
+      "actor_delta_norm": 0.3964114487171173,
+      "proposal": {}
+    },
+    {
+      "method": "M2",
+      "seed": 106,
+      "seconds": 40.91592970001511,
+      "training_steps": 32768,
+      "selection_steps": 24000,
+      "accepted": false,
+      "actor_delta_norm": 0.4847537577152252,
+      "proposal": {}
+    },
+    {
+      "method": "M3",
+      "seed": 106,
+      "seconds": 41.740428199991584,
+      "training_steps": 32768,
+      "selection_steps": 24000,
+      "accepted": true,
+      "actor_delta_norm": 0.060594215989112854,
+      "proposal": {
+        "fraction": 0.125,
+        "actual_kl": 0.0045629749074578285,
+        "status": "interpolated",
+        "adam_anchor_retained": true
+      }
+    },
+    {
+      "method": "M5",
+      "seed": 106,
+      "seconds": 40.14714429999003,
+      "training_steps": 24000,
+      "selection_steps": 24000,
+      "accepted": true,
+      "actor_delta_norm": 0.07699376344680786,
+      "proposal": {
+        "rank": 4,
+        "cg_residuals": [
+          7.155729235819308e-07,
+          7.30970441509271e-07,
+          6.279904027906014e-07,
+          6.602303983527236e-07
+        ],
+        "labels": [
+          "flat_goal",
+          "flat_nonfall",
+          "rough1_goal",
+          "rough1_nonfall",
+          "rough3_goal",
+          "rough3_nonfall"
+        ],
+        "bounds": [
+          -0.04007626576636403,
+          -0.1,
+          -0.04710488018730152,
+          -0.1,
+          -0.04174405075151466,
+          -0.1
+        ],
+        "trust_delta": 0.005,
+        "damping": 1.0,
+        "numerical_checks": {
+          "fisher_symmetry_error": 1.1175870895385742e-08,
+          "finite_difference": 2.952919775816021,
+          "analytic_derivative": 2.9529707431793213,
+          "finite_difference_relative_error": 1.7259691250982068e-05,
+          "fisher_positive": true
+        },
+        "frozen_rms": true,
+        "optimizer_used": false,
+        "ppo_updates": 0,
+        "status": "proposed",
+        "fraction": 1.0,
+        "actual_kl": 0.00203096866607666,
+        "predicted_cost_change": -0.6047727891552415,
+        "linear_residuals": [
+          0.06036880972728793,
+          0.1,
+          0.05564677015773559,
+          0.1,
+          0.030582888630885527,
+          0.1
+        ],
+        "actor_delta_norm": 0.07699376344680786
+      }
+    },
+    {
+      "method": "M4",
+      "seed": 106,
+      "seconds": 47.66648330001044,
+      "training_steps": 32768,
+      "selection_steps": 24000,
+      "accepted": true,
+      "actor_delta_norm": 0.4664890766143799,
+      "proposal": {}
+    }
+  ]
+}

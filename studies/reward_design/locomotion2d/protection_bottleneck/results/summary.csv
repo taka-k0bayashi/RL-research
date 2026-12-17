@@ -1,0 +1,11 @@
+method,endpoint,candidates,accepted,rejected,unchanged_policy_seeds,unchanged_full_learner_seeds,mean_attempted_updates,mean_accepted_updates,mean_final_confidence
+L0,final,80,80,0,0,0,128.0,128.0,1.0
+L0,budget,80,80,0,0,0,128.0,128.0,1.0
+L1,final,80,80,0,0,0,128.0,128.0,1.0
+L1,budget,80,80,0,0,0,128.0,128.0,1.0
+L2,final,80,62,18,0,0,128.0,99.2,0.5220761500000002
+L2,budget,60,45,15,0,0,96.0,72.0,0.549745
+L3,final,80,29,51,1,1,128.0,46.4,0.06426950000000001
+L3,budget,36,4,32,6,6,57.6,6.4,0.13875
+L4,final,80,23,57,1,1,128.0,36.8,0.047373125000000016
+L4,budget,21,0,21,10,10,33.6,0.0,0.2375

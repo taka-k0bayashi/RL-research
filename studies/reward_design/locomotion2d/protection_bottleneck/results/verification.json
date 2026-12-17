@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "decisions_checked": 400,
+  "learner_endpoints_checked": 100,
+  "L4_budget_source_equal_full_states": 10,
+  "new_training_steps": 0,
+  "new_physical_steps": 0,
+  "NN_inference_calls": 0,
+  "seconds": 0.6024634999921545
+}
