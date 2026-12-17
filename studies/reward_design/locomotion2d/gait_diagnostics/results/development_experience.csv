@@ -1,0 +1,6 @@
+suite,method,seconds,physical_steps,max_replay_error,inference_calls,allocated_bytes
+two-episode-pilot,H0,2.509615799994208,3000,0.0,500,10625536
+two-episode-pilot,H2,2.2554435999918496,3000,0.0,500,10625536
+full-batch-pilot,H2,18.628650800004834,24000,,,
+parallel-pilot,H0,26.790194299988798,24000,,500,
+parallel-pilot,H2,26.8345210999978,24000,,500,

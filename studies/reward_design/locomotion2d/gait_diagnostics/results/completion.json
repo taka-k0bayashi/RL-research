@@ -1,0 +1,13 @@
+{
+  "complete": true,
+  "deliverables_verified": true,
+  "conditions": 60,
+  "episodes": 2880,
+  "training_steps": 0,
+  "physical_steps": 1427039,
+  "development_physical_steps": 78000,
+  "max_replay_error": 0.0,
+  "actual_device": "cuda:0",
+  "workers": 2,
+  "seconds": 835.5724891999998
+}
