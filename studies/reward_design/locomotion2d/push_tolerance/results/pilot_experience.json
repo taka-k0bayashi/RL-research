@@ -1,0 +1,118 @@
+{
+  "records": [
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\J1-seed100-deterministic\\result.json",
+      "sha256": "3bc6945a5ddd496341e9401527b1f14a6fbe1fed98b2892d0450a1ae5397ea93",
+      "seconds": 10.75429609999992,
+      "physical_steps": 17000,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\J1-seed100-learned\\result.json",
+      "sha256": "fbae8e3f43db491e5c1d8d69ca447dbcf2ae06bf40fc381e7115e830b5999806",
+      "seconds": 10.753653100022348,
+      "physical_steps": 16548,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\J1-seed106-deterministic\\result.json",
+      "sha256": "7ee9044fd13e54165f36390366596fd2ca7c5c80803fd459ce2b07cc06acf4d2",
+      "seconds": 10.895517500001006,
+      "physical_steps": 17000,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\J1-seed106-learned\\result.json",
+      "sha256": "2b212900ff86a1c304f94ae4f349d2f1b6edb60823766f84714d4d8c548e0da9",
+      "seconds": 10.458282600011444,
+      "physical_steps": 16638,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\K0-seed100-deterministic\\result.json",
+      "sha256": "732d6a9d083d71fa823aa2084ac55bc2651f468fd47da018710479f51d9effa7",
+      "seconds": 10.856991999986349,
+      "physical_steps": 17000,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\K0-seed100-learned\\result.json",
+      "sha256": "31d389df21010f1d25961314e244a7ec683e246eb02f9b181b874a641c0127c2",
+      "seconds": 10.305399799981387,
+      "physical_steps": 17000,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\K0-seed106-deterministic\\result.json",
+      "sha256": "18df0a009b7638e5438b7ccb74716d860aed9d04493c7f8b2865095609f5915e",
+      "seconds": 10.70934179998585,
+      "physical_steps": 17000,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot\\K0-seed106-learned\\result.json",
+      "sha256": "6dcdbf2d8b957f313fad4b07e3efa7379963f319af919e96309f3a0a9e8c4ae2",
+      "seconds": 10.42020200000843,
+      "physical_steps": 17000,
+      "unique_episodes": 34
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\J1-seed100-deterministic\\result.json",
+      "sha256": "b1e0df3b4645fc59b7d3f5ab12fba38d166f336b0e521abd8c4a5bc3d23675e5",
+      "seconds": 11.366620099986903,
+      "physical_steps": 19000,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\J1-seed100-learned\\result.json",
+      "sha256": "41572c30a658cd283d3ba5ba5e2bbf1e74031360ecec6ea0f4ca7db42efc76e6",
+      "seconds": 11.99331560000428,
+      "physical_steps": 18548,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\J1-seed106-deterministic\\result.json",
+      "sha256": "3a7187647e121ad6a32f23d9503576a01aca0fa5d151e0652e158a7714c94b48",
+      "seconds": 11.223778600018704,
+      "physical_steps": 19000,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\J1-seed106-learned\\result.json",
+      "sha256": "ba0d383cf945ef3bd41c63874d1e8942f1cbe627cfbecb32dacc5ba4aca92f64",
+      "seconds": 12.124482200015336,
+      "physical_steps": 18638,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\K0-seed100-deterministic\\result.json",
+      "sha256": "dda91a59d2fe160c3afec48e734d76ba0d677155f4f9c22383dde7f6433e0dcc",
+      "seconds": 11.869292099989252,
+      "physical_steps": 19000,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\K0-seed100-learned\\result.json",
+      "sha256": "26fdcb09dfd430108df90d4a8e1549fc49a358fb26be8a24654998097aaee9af",
+      "seconds": 12.06471489998512,
+      "physical_steps": 19000,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\K0-seed106-deterministic\\result.json",
+      "sha256": "1c4cfb0e79eea62fb1a7b5cc0e731e4ae1f914cefa87dab6e146e9f6e579e7a9",
+      "seconds": 10.819491800008109,
+      "physical_steps": 19000,
+      "unique_episodes": 38
+    },
+    {
+      "path": "runs\\locomotion2d-push-tolerance\\pilot-v2\\K0-seed106-learned\\result.json",
+      "sha256": "62478d0a1e998a840908666d7aaa4cc19c59a2c9d87a1351fea4b5644e198c8d",
+      "seconds": 12.256819300004281,
+      "physical_steps": 19000,
+      "unique_episodes": 38
+    }
+  ],
+  "physical_steps": 286372,
+  "training_steps": 0
+}

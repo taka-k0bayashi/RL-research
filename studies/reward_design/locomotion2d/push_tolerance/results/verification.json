@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "paths": 140,
+  "curve_episodes": 10080,
+  "shared_history_episodes": 560,
+  "unique_physics_episodes": 10640,
+  "physical_steps": 5221018,
+  "prefix_generation_steps": 278366,
+  "training_steps": 0,
+  "actual_cuda_verified": true,
+  "deterministic_before_stochastic_verified": true,
+  "exact_prefixes_verified": true,
+  "actual_impulse_events_verified": 10008,
+  "frozen_checkpoints_verified": 70,
+  "all_curve_endpoints_recomputed": 10080,
+  "B3_executed": false,
+  "L_training_executed": false
+}
