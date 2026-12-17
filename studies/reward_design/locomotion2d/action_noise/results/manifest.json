@@ -1,0 +1,12 @@
+{
+  "episodes.csv": "b164b0138dc4724b0cb6d026ef274c1438dc381691815482de48c7062e8506d3",
+  "experience.csv": "f5bfb49d8dce5c64de3d47811c8220b5e70a2d06c9a4ea635ac634ee170f43c0",
+  "paired_differences.csv": "f55ec31312d46909cfcd937d929cc4c5f1a08c80e4481e1c6e05bfc9f143c9b4",
+  "pilot_experience.json": "96c56d8fa1b216867744f3c0dcfe2fc81ad516c3d48c8d2988656e08cf13ddea",
+  "provenance.json": "2e80c718f7269b41b1ce78858d8be1b645644373ccabe18d0f067f53608623ab",
+  "RESULTS.md": "b074521b76141caa34d7562ef4e47755cc328932b28dab3ce7526097debee5cd",
+  "seed_metrics.csv": "f743459134ea637ddedb64c3e5c3af009e3c5f4abe062b22e8ef971afef3eb26",
+  "success.png": "202f7220d732d5549a2116fc1c01f2dc4f0b66a7747f253ca3c44951bd981365",
+  "summary.csv": "5f6b90efc14adeabbc6c045174ac12bf4b2cf4b24eaf73f07925b33adc0168ab",
+  "verification.json": "3dccbb9a471983dd4010a37e35bb064f5629d711048f9dde8c55be1a4c30a26f"
+}

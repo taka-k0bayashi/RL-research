@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "new_audits": 140,
+  "new_episodes": 2240,
+  "reused_episodes": 1120,
+  "new_physical_steps": 996011,
+  "training_steps": 0,
+  "actual_cuda_verified": true,
+  "sampling_modes_verified": true,
+  "common_H0_sigma_verified": true,
+  "paired_terrain_noise_verified": true,
+  "trace_endpoints_recomputed": 2240,
+  "frozen_checkpoints_verified": 70,
+  "B2_executed": false,
+  "B3_executed": false,
+  "C_executed": false
+}

@@ -1,0 +1,79 @@
+{
+  "records": [
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot\\H0-common\\result.json",
+      "sha256": "06fa6eb360073c1ba9be3bdfc0ef07c39b07beb2507e7b9a4fe50b2c79e38ade",
+      "method": "H0",
+      "mode": "common",
+      "episodes": 16,
+      "physical_steps": 8000,
+      "seconds": 6.576896699989447
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot\\H0-learned\\result.json",
+      "sha256": "01323d08db673cef1115340ec0929744eb3c7ed06479978d1a58e7f49bd9d22a",
+      "method": "H0",
+      "mode": "learned",
+      "episodes": 16,
+      "physical_steps": 7954,
+      "seconds": 5.197669899993343
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot\\J1-deterministic\\result.json",
+      "sha256": "e6ecf3a9bb4b05fd857f214aa7b50f9ed40b0c26ebd2a3ab1f64a1564bb68227",
+      "method": "J1",
+      "mode": "deterministic",
+      "episodes": 4,
+      "physical_steps": 1419,
+      "seconds": 3.0605964999995194
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot\\K0-learned\\result.json",
+      "sha256": "31cee8d6b8303d4c2cce5c0c29bdfd3fe5b5a7488cf884f51eb624a107610783",
+      "method": "K0",
+      "mode": "learned",
+      "episodes": 16,
+      "physical_steps": 7559,
+      "seconds": 4.169145299994852
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot-v2\\H0-common\\result.json",
+      "sha256": "e84edd363a83b50c02d1ebd2e65eacf9820750e43a46941d684601b50c4a1b7c",
+      "method": "H0",
+      "mode": "common",
+      "episodes": 16,
+      "physical_steps": 7954,
+      "seconds": 6.616846099990653
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot-v2\\H0-learned\\result.json",
+      "sha256": "7aee28d495413d5ffe98737834844c82d7acdd1711264f0b3707cfb9db2a56af",
+      "method": "H0",
+      "mode": "learned",
+      "episodes": 16,
+      "physical_steps": 7954,
+      "seconds": 4.548794499976793
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot-v2\\J1-deterministic\\result.json",
+      "sha256": "e5877dddbda57050e9924de873d8413ea0c80993eafc3ea2e55df4f9d3fe8887",
+      "method": "J1",
+      "mode": "deterministic",
+      "episodes": 4,
+      "physical_steps": 1419,
+      "seconds": 2.93235889999778
+    },
+    {
+      "path": "runs\\locomotion2d-action-noise\\pilot-v2\\K0-learned\\result.json",
+      "sha256": "26f62ad19ad919e6c55423bf3649c21318d6cc41092805a209b714f9f6f43e08",
+      "method": "K0",
+      "mode": "learned",
+      "episodes": 16,
+      "physical_steps": 7559,
+      "seconds": 3.9324335000128485
+    }
+  ],
+  "physical_steps": 49818,
+  "training_steps": 0,
+  "note": "Includes the failed initial CPU-exp/GPU-exp equality trial and the corrected CUDA-exp trial; excluded from main comparisons."
+}
