@@ -1,0 +1,16 @@
+{
+  "episodes.csv": "846e1b851e5c2f1f83fde4c744d461daa56cd4db91239ae93c39278cd6ddaa1c",
+  "experience.csv": "dbf9b6fad465b411c7cb9b66f906d082551b23262a711badea755c996c41e195",
+  "paired_differences.csv": "d5089ee690c066b24a15df9798eb4854cfdeb193954a0a9511ae106e32feba61",
+  "pilot_experience.json": "36ea1c8dce52acddc31424c855cd2a360207d1ad5b76aa2eb223201378793745",
+  "provenance.json": "290eb472d2943747e8a155a2f8f6fdbe0e78a592723a1033634e23aafc92a346",
+  "push_recovery.png": "db3bbdb0d53d243021e0dfdfae673d6713740b084e460f3fe54fb94ffda86fb5",
+  "RESULTS.md": "9635a4675617ece64db4c4bc22288dab95b41001e66aa4051788242a7d3bafa6",
+  "seed_metrics.csv": "4710da6664b2bc2eb9c99172cbc37f682069851b986644f71ec62a60e18be52f",
+  "summary.csv": "1383d80d3bd69b12c9e903c59753ca59f710f75b4cdaf48215cadf9ebb17767b",
+  "thresholds.json": "e84b1771c351d1b49e2ffe4c30ec65aaecee8e58af06de166afc2e17b9309214",
+  "verification.json": "c2081e504da1d5756c68d52ada64a292d8e2f20d7f5563d393fe2ee8e324b204",
+  "window_episodes.csv": "6ea4afbd75bc4e95eaa7e614824f96d1c38caf5ff4dfa58a110baa2238df5d90",
+  "window_seed_metrics.csv": "86d8c487ef531394502e0efa7f86662f6878b0a38e4441caeaa686737c8d2ca3",
+  "window_summary.csv": "2eb00a33a15282a29b11dd79c131e6ba99a91205e4baf14004e4c90186883ad8"
+}

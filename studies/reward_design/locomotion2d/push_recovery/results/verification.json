@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "paths": 70,
+  "baseline_replay_episodes": 1120,
+  "push_episodes": 2240,
+  "physical_steps": 1668349,
+  "baseline_replay_steps": 556518,
+  "push_steps": 1111831,
+  "training_steps": 0,
+  "actual_cuda_inference_verified": true,
+  "exact_replay_prefixes_verified": true,
+  "actual_impulses_verified": 2224,
+  "all_trace_endpoints_recomputed": 3360,
+  "window_outputs_recomputed": 70,
+  "frozen_checkpoints_verified": 70,
+  "B3_executed": false,
+  "C_executed": false
+}

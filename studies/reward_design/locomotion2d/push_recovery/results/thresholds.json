@@ -1,0 +1,2636 @@
+[
+  {
+    "method": "H0",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.21915969453774084,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.2399760220142782,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.18850530422894485,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.21924418025859088,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.19678312992196417,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.22873753858793675,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.20102676186548285,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.24077252829703685,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.17241596022070654,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.18559422669687417,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.18879297272476625,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.21564854798559813,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 100,
+    "length": 25,
+    "threshold": 0.18324675036418356,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 100,
+    "length": 50,
+    "threshold": 0.2287736061478444,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.3161793498566482,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "H0",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.46837832411925,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "K0",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.25599671318925177,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.3154155775835641,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.2543319035321818,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.3659891032851574,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.2269361243104876,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.2472889511763431,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.20418124023887096,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.24468361122862778,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.21435242905789473,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.26051722234087643,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 101,
+    "length": 25,
+    "threshold": 0.21234033095926905,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 101,
+    "length": 50,
+    "threshold": 0.24806340283981404,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.223510552441315,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.2434540402534852,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.2120785660652921,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.2603734785854884,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.22651868385324694,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.279296245603847,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.19172844090213867,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.2325021370498859,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.2376129796234261,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.2625681487424238,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.20423651502109783,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.2517796775096095,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 102,
+    "length": 25,
+    "threshold": 0.2135197901652727,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 102,
+    "length": 50,
+    "threshold": 0.24511491364319177,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.186056166398117,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.22370062267730928,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.19226800522024254,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.2014914716337957,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.17197397212819812,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.20107823581196366,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.20668558649210889,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.26944662267440456,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.16928967650987917,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.21033293917505547,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.23580232515548843,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.2800994578352229,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 103,
+    "length": 25,
+    "threshold": 0.17129726257170788,
+    "reference_episodes": [
+      0,
+      1,
+      2
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 103,
+    "length": 50,
+    "threshold": 0.19727540753449216,
+    "reference_episodes": [
+      0,
+      1,
+      2
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.22476367512376932,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.2980444427149058,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.22344394004631785,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.26154079883831227,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.1884731536039986,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.21754537462975784,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.23170322706763374,
+    "reference_episodes": [
+      0,
+      1,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.29150910389342605,
+    "reference_episodes": [
+      0,
+      1,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.19296797653807884,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.24213939133562204,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.20287755453439865,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.24949719708688728,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 104,
+    "length": 25,
+    "threshold": 0.1723442614030434,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 104,
+    "length": 50,
+    "threshold": 0.2213655845404583,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.3705168497681968,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.49476227618364627,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.22938258315753282,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.2685799597454855,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.24397507996087203,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.27125784255894564,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.23732548686351407,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.25399051320985905,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.208743319485775,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      7
+    ],
+    "calibration_windows": 452
+  },
+  {
+    "method": "J1",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.2442161512220271,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      7
+    ],
+    "calibration_windows": 402
+  },
+  {
+    "method": "J2",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.33971767836251165,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.48209253469472535,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 105,
+    "length": 25,
+    "threshold": 0.2236086809630474,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "J3",
+    "seed": 105,
+    "length": 50,
+    "threshold": 0.30281216123346255,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "H0",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.40683859274147605,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.6255823353536315,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.26560148911193104,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.37856170411018825,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.1975556164954908,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.22258004564528058,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.19586861281133774,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.22088851306705753,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.22361364623344665,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.26091033199168384,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.20438427851662994,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.30129268092840295,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 106,
+    "length": 25,
+    "threshold": 0.18231899604027266,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 106,
+    "length": 50,
+    "threshold": 0.22700348051498745,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.2068418361827076,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.23008080989346544,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.17850801884944592,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.19612825650646318,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.1868561337772501,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.2130506677839322,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.19307539696886622,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.2176635753878712,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.18102129133515832,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J1",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.2066787961958151,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J2",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.1997841915969426,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.2256899795754193,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 107,
+    "length": 25,
+    "threshold": 0.20727983430821206,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 107,
+    "length": 50,
+    "threshold": 0.24021909238906308,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.19999082411851885,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.21537238517180687,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.17374110403507512,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K0",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.20728381322122688,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K1",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.16567099301803806,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.19703540445720363,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.1774513509802602,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J0",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.2011406242810557,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J1",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.179623844668547,
+    "reference_episodes": [
+      0,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "J1",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.2052578826665607,
+    "reference_episodes": [
+      0,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "J2",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.18947641550208827,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J2",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.21334445689339251,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J3",
+    "seed": 108,
+    "length": 25,
+    "threshold": 0.20549728236196216,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "J3",
+    "seed": 108,
+    "length": 50,
+    "threshold": 0.2206310184326358,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "H0",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.1872749252642163,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "H0",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.21032042295344705,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "K0",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.1534187186056747,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "K0",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.16395729609405485,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "K1",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.15487148920353339,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 904
+  },
+  {
+    "method": "K1",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.1713568902573758,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 804
+  },
+  {
+    "method": "J0",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.1821232760445459,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "J0",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.2057745684594529,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      4,
+      5,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "J1",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.1968440749973783,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "J1",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.213773412608202,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "J2",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.1697706511438482,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "J2",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.19142946068983957,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 603
+  },
+  {
+    "method": "J3",
+    "seed": 109,
+    "length": 25,
+    "threshold": 0.19223283918098696,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 678
+  },
+  {
+    "method": "J3",
+    "seed": 109,
+    "length": 50,
+    "threshold": 0.20937451333393117,
+    "reference_episodes": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "calibration_episodes": [
+      5,
+      6,
+      7
+    ],
+    "calibration_windows": 603
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "path": "runs\\locomotion2d-push-recovery\\pilot\\J1-seed100\\result.json",
+      "sha256": "55293701090f377cf6feaab25d1cfb745f37b141b36b5dcf5e84a9df37bf46d4",
+      "physical_steps": 24000,
+      "baseline_replay_steps": 8000,
+      "push_steps": 16000,
+      "seconds": 10.753543400001945
+    },
+    {
+      "path": "runs\\locomotion2d-push-recovery\\pilot\\K0-seed100\\result.json",
+      "sha256": "ff0372a1ae6a0874d7fa793cba5143dd7babe906f5461bca706c7502e61e4d4f",
+      "physical_steps": 24000,
+      "baseline_replay_steps": 8000,
+      "push_steps": 16000,
+      "seconds": 9.560948300000746
+    }
+  ],
+  "physical_steps": 48000,
+  "training_steps": 0
+}
