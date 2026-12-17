@@ -1,0 +1,74 @@
+{
+  "passed": true,
+  "actual_device": "cuda:0",
+  "allocated_bytes": 17039360,
+  "flat_replay_max_error": 0.0,
+  "rough_ground_actual_shape_verified": true,
+  "warm_source_state_verified": true,
+  "checkpoint_loading_verified": true,
+  "seconds": 32.84046510000189,
+  "work_coefficient": 0.0007924458068710644,
+  "records": [
+    {
+      "method": "J0",
+      "cold": false,
+      "seconds": 2.3381400000071153,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J1",
+      "cold": false,
+      "seconds": 1.867138800007524,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J2",
+      "cold": false,
+      "seconds": 3.1205186000006506,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J3",
+      "cold": false,
+      "seconds": 3.979572800002643,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J0",
+      "cold": true,
+      "seconds": 4.824320600004285,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J1",
+      "cold": true,
+      "seconds": 2.41719049999665,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J2",
+      "cold": true,
+      "seconds": 5.5750445000012405,
+      "training_steps": 4096,
+      "actor_updates": 4
+    },
+    {
+      "method": "J3",
+      "cold": true,
+      "seconds": 5.706267400004435,
+      "training_steps": 4096,
+      "actor_updates": 4
+    }
+  ],
+  "scope": "Development checks only; no J performance comparison or independent performance audit",
+  "training_steps": 32768,
+  "validation_physics_steps": 1200,
+  "actor_updates": 32,
+  "seed": 100
+}

@@ -1,0 +1,11 @@
+{
+  "completion.json": "3e5e68b45a59087f160f53fb51c532ae380954882cb57fcee9f9b44ed2ec60f9",
+  "contact_seed_decomposition.csv": "bc087a253385f3059deb237a6c64dec8cc4760b375851a97cd4765070270bad9",
+  "gait_persistence.csv": "7d53f5ff2c5d8d979e279e5b8270dc2266f0d96aac3bdb38585c7cc2dc077f63",
+  "matched_contact_decomposition.csv": "8bb59856297fceb5569ab0864079c9e9dc6d4b12db122a6f1265af8fe60f1404",
+  "phase_episodes.csv": "7d99a7125abbc6309fbf4804626d7135e07bc6d03f594918ee5fd624b9cc3d81",
+  "phase_seed_metrics.csv": "9205f7037c480a26b0587b2917855d2971721ba54333c847a1aa4ce8860e04b9",
+  "phase_summary.csv": "849d0df5eb720702425273aabc2fcab08ef322a606800b22b87b1f0bac1a1565",
+  "provenance.json": "b5f6f753877b12b1ec4c4022abc982d73f4d9cceab9ac6338fbd9f04c40a2942",
+  "RESULTS.md": "01d6aa13155a16cb51d70340011557e3633843afd4179332069c5443bf4f131d"
+}

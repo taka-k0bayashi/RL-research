@@ -1,0 +1,78 @@
+{
+  "a3_coefficient": 0.3,
+  "work_coefficient": 0.0007924458068710644,
+  "units": "absolute mechanical work in J; coefficient reward/J",
+  "scope": "Calibration using existing H0 final-policy128episode audits; no new rollouts; not energy/electrical efficiency equivalence",
+  "sources": [
+    {
+      "seed": 100,
+      "steps": 64000,
+      "a3_sum": 1928.2911990231519,
+      "work_sum": 790247.5410423207,
+      "source_trace_sha256": "b44e88dd60146d8ac3e3a87a2280d93e1ca4e07ee6e07ecbf34397ecce5422d3"
+    },
+    {
+      "seed": 101,
+      "steps": 63837,
+      "a3_sum": 1853.3985838493254,
+      "work_sum": 641590.6771924509,
+      "source_trace_sha256": "b0465112a2b9f91cec281d351bfb630b9d057ef6e393ab0373e9ba898be6c3f2"
+    },
+    {
+      "seed": 102,
+      "steps": 64000,
+      "a3_sum": 1806.2887699454718,
+      "work_sum": 780011.4474570479,
+      "source_trace_sha256": "012120e919f0cbdd8d0a4cd791ad53a01ce524ab7bfee8890c4a006439a2a12b"
+    },
+    {
+      "seed": 103,
+      "steps": 64000,
+      "a3_sum": 2073.7985678609766,
+      "work_sum": 613173.6980739018,
+      "source_trace_sha256": "3fe057fba4e5748c93d6389741578df0fd536656b6e8ed4e7a783be6085813e3"
+    },
+    {
+      "seed": 104,
+      "steps": 64000,
+      "a3_sum": 1657.7689598024765,
+      "work_sum": 561883.1927696422,
+      "source_trace_sha256": "b14a7e8c8991799e15e8c8e2f14dafa67c03e2bb1422cffb33d9831bcc7061ee"
+    },
+    {
+      "seed": 105,
+      "steps": 64000,
+      "a3_sum": 2342.5466606688715,
+      "work_sum": 826793.8242028344,
+      "source_trace_sha256": "1d7914401c52e81b12efcfa7f3eb764de6a330720a9ab489db44fabb718e7f79"
+    },
+    {
+      "seed": 106,
+      "steps": 64000,
+      "a3_sum": 1975.094661146312,
+      "work_sum": 836489.5555060531,
+      "source_trace_sha256": "8b366be4ace2694a5688f28fffe2f6292ade02bb1ab1d81f6bba13312509e5e6"
+    },
+    {
+      "seed": 107,
+      "steps": 64000,
+      "a3_sum": 2074.5771356512255,
+      "work_sum": 868160.4870729612,
+      "source_trace_sha256": "23592716ee6a2fd013b8ba6943466e55b13b901a4e820d83177ce35864db6ea8"
+    },
+    {
+      "seed": 108,
+      "steps": 64000,
+      "a3_sum": 3437.7240325625917,
+      "work_sum": 1301986.257752934,
+      "source_trace_sha256": "5f39d2db22ee3e49259176251a53275a59bb9e154a1e8a2d73e58cff8365046a"
+    },
+    {
+      "seed": 109,
+      "steps": 64000,
+      "a3_sum": 2937.8731681791646,
+      "work_sum": 1141381.5136038181,
+      "source_trace_sha256": "e1e75fefaf7d70e9cf784e6653333b9ac0c65cfed7516793bfe07df0fb7996b9"
+    }
+  ]
+}

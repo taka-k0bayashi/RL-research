@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "matched_episodes": 156,
+  "phase_episode_rows": 2880,
+  "new_training_steps": 0,
+  "new_physics_steps": 0,
+  "seconds": 13.431737000006251,
+  "contact_identity_max_error": 1.942890293094024e-16,
+  "definitions": {
+    "passed": true,
+    "known_phase_shift_invariant": true,
+    "large_state_offset_rejected": true,
+    "contact_identity_verified": true
+  }
+}

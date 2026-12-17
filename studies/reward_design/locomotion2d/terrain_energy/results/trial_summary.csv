@@ -1,0 +1,9 @@
+method,start,seed,updates,training_steps,seconds,actual_device,environments,min_actor_delta_norm,raw_path
+J0,warm,100,4,4096,2.3381400000071153,cuda:0,16,0.05188191682100296,runs/locomotion2d-terrain-energy/development/J0-warm
+J1,warm,100,4,4096,1.867138800007524,cuda:0,16,0.0566813200712204,runs/locomotion2d-terrain-energy/development/J1-warm
+J2,warm,100,4,4096,3.1205186000006506,cuda:0,16,0.054702773690223694,runs/locomotion2d-terrain-energy/development/J2-warm
+J3,warm,100,4,4096,3.979572800002643,cuda:0,16,0.055077485740184784,runs/locomotion2d-terrain-energy/development/J3-warm
+J0,cold,100,4,4096,4.824320600004285,cuda:0,16,0.07325071841478348,runs/locomotion2d-terrain-energy/development/J0-cold
+J1,cold,100,4,4096,2.41719049999665,cuda:0,16,0.07452226430177689,runs/locomotion2d-terrain-energy/development/J1-cold
+J2,cold,100,4,4096,5.5750445000012405,cuda:0,16,0.07326424866914749,runs/locomotion2d-terrain-energy/development/J2-cold
+J3,cold,100,4,4096,5.706267400004435,cuda:0,16,0.07430113106966019,runs/locomotion2d-terrain-energy/development/J3-cold
