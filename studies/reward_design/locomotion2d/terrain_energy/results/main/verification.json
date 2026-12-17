@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "actual_source_states_verified": 40,
+  "paired_audits_verified": 100,
+  "independently_rederived_trace_endpoints": 100,
+  "training_paths": 40,
+  "audits": 100,
+  "episodes": 3200,
+  "training_steps": 10485760,
+  "audit_steps": 1590364,
+  "delegated_input_hashes_verified": true,
+  "output_manifest_verified": true
+}

@@ -1,6 +1,6 @@
-# J群：効率化コスト×浅い凹凸地形の実装試行
+# J群：効率化コスト×浅い凹凸地形の比較
 
-現在は実装と短い動作試行までです。J群の歩行性能・効率・歩容を比較する本学習と独立監査は未実施です。
+共通方策10seedからのJ0〜J3各128更新と、起点を含む平地・凹凸100監査を完了しました。[本比較の結果](results/RESULTS.md)と[計画](PROTOCOL.md)を参照してください。下記の動作試行記録は本比較と区別します。
 
 | 方式 | 効率化コスト | 地形 |
 | --- | --- | --- |
@@ -40,4 +40,14 @@ $env:PYTHONPATH='lab/src;.'
 lab/.venv/Scripts/python.exe -m studies.reward_design.locomotion2d.terrain_energy.run_experiment --method J0 --seed 100 --trial --calibration studies/reward_design/locomotion2d/terrain_energy/calibration.json --output runs/locomotion2d-terrain-energy/another-trial
 ```
 
-既存の出力先を上書きせず停止します。生のcheckpointと計測データは `runs/` に保存します。本比較には地形に対応した独立評価と歩容評価も必要です。元の平地専用評価器を凹凸評価にそのまま流用しません。
+既存の出力先を上書きせず停止します。生のcheckpointと計測データは `runs/` に保存します。本比較では`audit.py`の実地形に対応した独立評価と歩容計測を使用します。元の平地専用評価器を凹凸評価にそのまま流用しません。
+
+## 本比較の再実行
+
+```powershell
+$env:PYTHONPATH='lab/src;.'
+lab/.venv/Scripts/python.exe -m studies.reward_design.locomotion2d.terrain_energy.run_suite --output runs/locomotion2d-terrain-energy/another-main --workers 4
+lab/.venv/Scripts/python.exe -m studies.reward_design.locomotion2d.terrain_energy.analyze_main --raw runs/locomotion2d-terrain-energy/another-main --output runs/locomotion2d-terrain-energy/another-analysis
+```
+
+既定値は温開始40経路と100監査です。冷開始の本比較を含みません。`run_suite`は全経路と監査の整合・入力checkpoint・実際のCUDA更新・生のtraceのハッシュを検査してから完了記録を作成します。`verify_main`ではさらに実際の初期状態の引継ぎ、評価用seed・地形の対応、traceからの評価再計算と集計の整合を検査します。

@@ -1,0 +1,10 @@
+{
+  "complete": true,
+  "training_paths": 40,
+  "audits": 100,
+  "episodes": 3200,
+  "seed_metric_rows": 100,
+  "training_steps": 10485760,
+  "audit_steps": 1590364,
+  "raw_verified": true
+}

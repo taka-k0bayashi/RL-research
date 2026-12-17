@@ -1,0 +1,6 @@
+phase,scope,training_steps,audit_steps,validation_physics_steps,note
+previous_functional_trials,previously_committed,32768,0,1200,Excluded from main performance comparison
+failed_timing_trial,new_development,32768,6000,0,Failed timing trial preserved; excluded from final performance comparison
+successful_timing_trial,new_development,32768,10000,0,Excluded from main performance comparison
+passive_audit_replay,new_development,0,0,200,100 saved actions on flat and rough; no NN updates
+main_comparison,new_main,10485760,1590364,0,40 warm-start paths;20 source and80 final audits
