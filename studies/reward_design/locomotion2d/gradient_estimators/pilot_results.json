@@ -1,0 +1,190 @@
+{
+  "passed": true,
+  "actual_device": "cuda:0",
+  "workers": 4,
+  "seconds": 29.24478380000801,
+  "jackknife_matches_delete_one": true,
+  "scope": "Four-job bounded pilot, not full9job result",
+  "trials": [
+    {
+      "seed": 106,
+      "case": "flat",
+      "episodes": 16,
+      "seconds": 7.381149299995741,
+      "fit": {
+        "actual_device": "cuda:0",
+        "allocated_bytes": 35954176,
+        "epochs": 16,
+        "updates": 752,
+        "actual_parameter_delta": 3.6243467330932617,
+        "fit_episodes": 96,
+        "validation_episodes": 32,
+        "fit_steps": 48000,
+        "validation_steps": 16000,
+        "constant_heads": [
+          false,
+          true,
+          false
+        ],
+        "target_mean": [
+          0.4814748466014862,
+          0.0,
+          3311.504638671875
+        ],
+        "target_scale": [
+          0.277659147977829,
+          9.999999974752427e-07,
+          1904.2191162109375
+        ],
+        "fit_rmse": [
+          0.01774171181023121,
+          0.0,
+          136.26446533203125
+        ],
+        "validation_rmse": [
+          0.018678512424230576,
+          0.0,
+          136.017333984375
+        ],
+        "B_used_for_fit": false
+      },
+      "max_O2_O3_weight_error": 3.296918293926865e-12,
+      "directional_finite_difference_relative_error": 3.4762590018098545e-06
+    },
+    {
+      "seed": 106,
+      "case": "rough3",
+      "episodes": 16,
+      "seconds": 7.867625500017311,
+      "fit": {
+        "actual_device": "cuda:0",
+        "allocated_bytes": 35850752,
+        "epochs": 16,
+        "updates": 752,
+        "actual_parameter_delta": 3.6195476055145264,
+        "fit_episodes": 96,
+        "validation_episodes": 32,
+        "fit_steps": 47642,
+        "validation_steps": 16000,
+        "constant_heads": [
+          false,
+          false,
+          false
+        ],
+        "target_mean": [
+          0.42694205045700073,
+          0.002980563323944807,
+          3110.361328125
+        ],
+        "target_scale": [
+          0.24918048083782196,
+          0.0545131117105484,
+          1808.85546875
+        ],
+        "fit_rmse": [
+          0.04360376298427582,
+          0.05310480669140816,
+          292.87384033203125
+        ],
+        "validation_rmse": [
+          0.039164092391729355,
+          0.009299988858401775,
+          196.97532653808594
+        ],
+        "B_used_for_fit": false
+      },
+      "max_O2_O3_weight_error": 6.366462912410498e-12,
+      "directional_finite_difference_relative_error": 1.8872036691291574e-05
+    },
+    {
+      "seed": 100,
+      "case": "flat",
+      "episodes": 128,
+      "seconds": 22.755690699996194,
+      "fit": {
+        "actual_device": "cuda:0",
+        "allocated_bytes": 35954176,
+        "epochs": 16,
+        "updates": 752,
+        "actual_parameter_delta": 3.5685949325561523,
+        "fit_episodes": 96,
+        "validation_episodes": 32,
+        "fit_steps": 48000,
+        "validation_steps": 16000,
+        "constant_heads": [
+          false,
+          true,
+          false
+        ],
+        "target_mean": [
+          0.4848750829696655,
+          0.0,
+          3172.687255859375
+        ],
+        "target_scale": [
+          0.27807796001434326,
+          9.999999974752427e-07,
+          1821.375732421875
+        ],
+        "fit_rmse": [
+          0.015554020181298256,
+          0.0,
+          119.87611389160156
+        ],
+        "validation_rmse": [
+          0.01500128023326397,
+          0.0,
+          123.38731384277344
+        ],
+        "B_used_for_fit": false
+      },
+      "max_O2_O3_weight_error": 3.751665644813329e-12,
+      "directional_finite_difference_relative_error": 8.391113438382567e-06
+    },
+    {
+      "seed": 100,
+      "case": "rough3",
+      "episodes": 128,
+      "seconds": 25.718731300003128,
+      "fit": {
+        "actual_device": "cuda:0",
+        "allocated_bytes": 35272704,
+        "epochs": 16,
+        "updates": 720,
+        "actual_parameter_delta": 3.5172524452209473,
+        "fit_episodes": 96,
+        "validation_episodes": 32,
+        "fit_steps": 45927,
+        "validation_steps": 15721,
+        "constant_heads": [
+          false,
+          false,
+          false
+        ],
+        "target_mean": [
+          0.44616010785102844,
+          0.06373157352209091,
+          2951.578125
+        ],
+        "target_scale": [
+          0.26613885164260864,
+          0.24427413940429688,
+          1758.937744140625
+        ],
+        "fit_rmse": [
+          0.09105662256479263,
+          0.23030762374401093,
+          619.1612548828125
+        ],
+        "validation_rmse": [
+          0.06915214657783508,
+          0.2615870237350464,
+          459.0268859863281
+        ],
+        "B_used_for_fit": false
+      },
+      "max_O2_O3_weight_error": 7.275957614183426e-12,
+      "directional_finite_difference_relative_error": 2.2464495657481142e-06
+    }
+  ]
+}

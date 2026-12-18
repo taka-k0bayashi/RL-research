@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "actual_device": "cuda:0",
+  "workers": 4,
+  "seconds": 82.21900000001187,
+  "verification_seconds": 0.04871329999878071,
+  "first_candidates_exact": true,
+  "nonuniform_P2_updates_verified": true,
+  "weighted_blocks": 1,
+  "allocation_importance_gradient_identity": true,
+  "transition": "Initial assertion wrongly required everyseed to changecounts byblock2; unchangedq is valid. Require a real nonuniformblock plus exactchecks on everyobservedblock; no new training.",
+  "scope": "Five actualpilotpaths only, not full20pathresult",
+  "path_timings": [
+    {
+      "method": "P0",
+      "seed": 200,
+      "blocks": 1,
+      "seconds": 27.454806599998847
+    },
+    {
+      "method": "P1",
+      "seed": 200,
+      "blocks": 2,
+      "seconds": 52.95419699998456
+    },
+    {
+      "method": "P1",
+      "seed": 203,
+      "blocks": 2,
+      "seconds": 53.750836499995785
+    },
+    {
+      "method": "P2",
+      "seed": 200,
+      "blocks": 2,
+      "seconds": 53.38902750000125
+    },
+    {
+      "method": "P2",
+      "seed": 203,
+      "blocks": 2,
+      "seconds": 47.069616799999494
+    }
+  ]
+}

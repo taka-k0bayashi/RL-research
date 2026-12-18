@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "new_paths": 20,
+  "reused_P0_paths": 10,
+  "allocations_case_rows": 480,
+  "new_training_steps": 5242880,
+  "new_audit_steps": 1064732,
+  "actual_total_steps": 6307612,
+  "actual_device": "cuda:0",
+  "first_candidates_match_fixed_baseline": true,
+  "importance_actual_step_frequency_verified": true,
+  "episode_frequency_reported_separately": true,
+  "source_states_and_raw_audits_verified": true,
+  "caveat": "P2 corrects fixed collected-step mixture surrogate; not a proof of fixed episodic objective or nonlinear PPO equivalence"
+}

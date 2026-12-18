@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "jobs": 9,
+  "prediction_rows": 1215,
+  "similarity_rows": 405,
+  "critic_updates": 6592,
+  "all_critic_actual_device": "cuda:0",
+  "O2_O3_identity_verified": true,
+  "O0_historical_prediction_verified": true,
+  "source_actor_optimizer_RNG_unchanged": true,
+  "B_used_for_critic": false,
+  "new_physical_steps": 0,
+  "new_actor_updates": 0,
+  "raw_inputs_sha256_verified": true
+}
