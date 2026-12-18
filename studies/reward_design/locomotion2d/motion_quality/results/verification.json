@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "jobs": 60,
+  "episodes_per_condition": 4,
+  "conditions": 8,
+  "terrains": 2,
+  "saved_episodes": 1920,
+  "new_episodes": 3840,
+  "seed_rows": 960,
+  "actual_device": "cuda:0",
+  "source_states_restored": true,
+  "trace_metrics_recomputed": true,
+  "delay_and_torque_lag_verified": true,
+  "new_training_steps": 0,
+  "physical_steps": 1608610,
+  "summary_metric_keys_union_verified": true
+}

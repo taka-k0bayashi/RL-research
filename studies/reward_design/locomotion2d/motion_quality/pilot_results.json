@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "seconds": 12.323545499995816,
+  "trace_verification_seconds": 0.40285080001922324,
+  "workers": 4,
+  "actual_device": "cuda:0",
+  "passive_reproduction": true,
+  "delay_and_torque_lag_verified": true,
+  "new_training_steps": 0,
+  "physical_steps": 10000,
+  "verified_traces": 16,
+  "jobs": [
+    {
+      "method": "H0",
+      "seed": 200,
+      "seconds": 8.986129800003255,
+      "physical_steps": 4000,
+      "actual_device": "cuda:0"
+    },
+    {
+      "method": "P2",
+      "seed": 200,
+      "seconds": 8.841322399995988,
+      "physical_steps": 4000,
+      "actual_device": "cuda:0"
+    },
+    {
+      "method": "H0",
+      "seed": 200,
+      "physical_steps": 1000,
+      "max_feature_error": 0.0
+    },
+    {
+      "method": "P2",
+      "seed": 200,
+      "physical_steps": 1000,
+      "max_feature_error": 0.0
+    }
+  ],
+  "main_episodes_per_condition": 4,
+  "main_policy_seed_jobs": 60,
+  "main_new_episodes": 3840,
+  "resource_decision": "Pilot12.32s, twoevaluationjobs4conditions2episodes each~8.9s. Initial8episode design extrapolates~36minevaluation beforecontention/verification. Choose4episodes for initialdiagnostics across10seeds; user didnotrequire8. Explicitlyexploratorysuccessrates with40episodes/cell, preserve all10seeds andallconditions. No E/Ftraining."
+}
