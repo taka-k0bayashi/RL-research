@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "paths": 30,
+  "decisions": 240,
+  "source_states_verified": 10,
+  "rejected_states_verified": 0,
+  "nonzero_accepted_blocks": 240,
+  "raw_episodes_verified": 4480,
+  "actual_device": "cuda:0",
+  "qualification_verification": "Stored aggregate records, checkpoint hashes, stage/seed/panel, thresholds and cost consistency; per-episode qualification rows were not saved",
+  "actual_total_steps": 23201371,
+  "audit_panels_disjoint": true,
+  "limitations": [
+    "New10seeds200-209; source acquisition eligibility is conditional and fully reported",
+    "Fixed mixed-terrain PPO; fresh qualified H0 sources and acquisition costs reported separately",
+    "Source qualification stored aggregates only; admission and final audits have independently verified raw traces",
+    "Matched work rate conditions on speed/posture, not an intervention"
+  ]
+}

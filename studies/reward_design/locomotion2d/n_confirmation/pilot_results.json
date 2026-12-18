@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "actual_device": "cuda:0",
+  "workers": 8,
+  "seconds": 52.736121699999785,
+  "fresh_updates": 64,
+  "suffix_paths": 6,
+  "prior_candidates_exact": true,
+  "scope": "Bounded fresh32update trial and old-source N candidate reproduction; not confirmation results"
+}

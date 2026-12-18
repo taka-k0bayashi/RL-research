@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "reconstructed_proposals": 9,
+  "prediction_rows": 243,
+  "new_training_steps": 0,
+  "new_physical_steps": 0,
+  "actual_device": "cuda:0",
+  "seconds": 10.182460800016997,
+  "historical_norm_KL_tolerance": 1e-05,
+  "prediction_tolerance": "0.02 + 0.0002*abs(old_prediction)",
+  "source_states_restored": true
+}
