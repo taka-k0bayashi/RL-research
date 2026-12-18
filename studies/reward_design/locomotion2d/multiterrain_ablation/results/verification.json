@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "paths": 40,
+  "decisions": 320,
+  "rejected_states_verified": 10,
+  "nonzero_accepted_blocks": 310,
+  "raw_episodes_verified": 10560,
+  "actual_device": "cuda:0",
+  "actual_total_steps": 15570412,
+  "audit_panels_disjoint": true,
+  "limitations": [
+    "10 reused exploratory seeds; no new independent-seed confirmation",
+    "All N arms use the same mixed-terrain PPO; M4 comparator reuses prior study data",
+    "One-SE paired gate is heuristic; finite-sample constraints are not guarantees",
+    "Matched work rate conditions on speed/posture, not an intervention"
+  ]
+}

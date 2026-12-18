@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "seeds": [
+    100,
+    103,
+    106
+  ],
+  "panels": 2,
+  "episodes_per_case_panel": 256,
+  "verified_episodes": 5184,
+  "physical_steps": 2520427,
+  "actual_device": "cuda:0",
+  "source_states_restored": true
+}

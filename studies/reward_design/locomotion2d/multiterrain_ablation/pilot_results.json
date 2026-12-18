@@ -1,0 +1,84 @@
+{
+  "scope": "Bounded pilots only; not full N or gradient results",
+  "N_trial": {
+    "passed": true,
+    "actual_device": "cuda:0",
+    "seconds": 62.16649020000477,
+    "workers": 8,
+    "paths": 8,
+    "identical_N1_N3_candidates": true,
+    "retained_states_verified": true
+  },
+  "gradient_trial": {
+    "passed": true,
+    "seed": 100,
+    "episodes_per_panel_case": 16,
+    "independent_panels": 2,
+    "sizes": [
+      16
+    ],
+    "physical_steps": 142607,
+    "actual_device": "cuda:0",
+    "frozen_source_restored": true,
+    "seconds": 105.08159000001615
+  },
+  "initial_diagnostic_trial": "Stopped on duplicate damping metadata; corrected and repeated in separate raw folder; failed trial preserved",
+  "N_candidates": [
+    {
+      "method": "N0",
+      "seed": 100,
+      "seconds": 35.360767400008626,
+      "actor_delta_norm": 0.4620712995529175,
+      "accepted": true
+    },
+    {
+      "method": "N1",
+      "seed": 106,
+      "seconds": 35.37354369999957,
+      "actor_delta_norm": 0.4652406573295593,
+      "accepted": true
+    },
+    {
+      "method": "N1",
+      "seed": 100,
+      "seconds": 35.78054750000592,
+      "actor_delta_norm": 0.4337807297706604,
+      "accepted": true
+    },
+    {
+      "method": "N0",
+      "seed": 106,
+      "seconds": 35.81630750000477,
+      "actor_delta_norm": 0.46272024512290955,
+      "accepted": true
+    },
+    {
+      "method": "N2",
+      "seed": 100,
+      "seconds": 36.07611049999832,
+      "actor_delta_norm": 0.4209657311439514,
+      "accepted": true
+    },
+    {
+      "method": "N2",
+      "seed": 106,
+      "seconds": 36.25277759999153,
+      "actor_delta_norm": 0.487167090177536,
+      "accepted": true
+    },
+    {
+      "method": "N3",
+      "seed": 100,
+      "seconds": 57.762899900000775,
+      "actor_delta_norm": 0.4337807297706604,
+      "accepted": true
+    },
+    {
+      "method": "N3",
+      "seed": 106,
+      "seconds": 57.73971550000715,
+      "actor_delta_norm": 0.4652406573295593,
+      "accepted": true
+    }
+  ]
+}
