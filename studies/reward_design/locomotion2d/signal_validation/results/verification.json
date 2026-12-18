@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "baseline_jobs": 9,
+  "finite_jobs": 27,
+  "fixed_paths": 10,
+  "prediction_rows": 1458,
+  "finite_rows": 324,
+  "comparison_rows": 1944,
+  "actual_device": "cuda:0",
+  "baseline_fit_disjoint": true,
+  "common_random_numbers_verified": true,
+  "source_states_restored": true,
+  "new_training_steps": 2621440,
+  "new_audit_steps": 527825,
+  "finite_steps": 3353596,
+  "actual_total_steps": 6502861
+}

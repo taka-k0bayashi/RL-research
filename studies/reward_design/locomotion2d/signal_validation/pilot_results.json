@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "seconds": 56.332120799983386,
+  "workers": 4,
+  "actual_device": "cuda:0",
+  "P0_regression_exact": true,
+  "P3_actual_updates": 32,
+  "P3_counts_fixed": true,
+  "baseline_fit_disjoint": true,
+  "finite_CRN_verified": true,
+  "new_training_steps": 98304,
+  "new_evaluation_steps": 7921,
+  "jobs": [
+    {
+      "seed": 100,
+      "case": "rough3",
+      "episodes": 16,
+      "seconds": 4.816952899971511,
+      "actual_device": "cuda:0"
+    },
+    {
+      "seed": 100,
+      "case": "rough3",
+      "episodes": 8,
+      "seconds": 9.223376599984476,
+      "physical_steps": 7921,
+      "actual_device": "cuda:0"
+    },
+    {
+      "seed": 200,
+      "method": "P3",
+      "seconds": 53.22885980000137,
+      "training_steps": 65536,
+      "actual_device": "cuda:0"
+    },
+    {
+      "seed": 200,
+      "method": "P0",
+      "seconds": 29.963398000021698,
+      "training_steps": 32768,
+      "actual_device": "cuda:0"
+    }
+  ],
+  "limitations": "Pilot:one seed,one finite h8episodespersign,O5 16episodesperpanel,P3two blocks. Main:9 baselinejobs128episodes,27finitejobs4h32episodespersign,10P3paths8blocks plus7caseaudits. Fourworkers, CUDA measured; runtime depends on episode lengths, GPU/CPU contention, file verification. P0pilot candidate matches original exactly."
+}

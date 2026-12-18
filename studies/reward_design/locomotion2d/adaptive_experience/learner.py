@@ -14,8 +14,8 @@ from .sampling import AllocationCollector,allocate,MU,CASES
 from .update import update,observe
 from .paths import canonical_path
 
-METHODS=['P0','P1','P2']
-MULTIPLIERS={'P0':.1,'P1':.1,'P2':.1}
+METHODS=['P0','P1','P2','P3']
+MULTIPLIERS={'P0':.1,'P1':.1,'P2':.1,'P3':.1}
 
 
 def train(method,seed,out,source_root,blocks=8):
@@ -23,9 +23,10 @@ def train(method,seed,out,source_root,blocks=8):
     out=canonical_path(out);out.mkdir(parents=True,exist_ok=False);started=time.perf_counter()
     p,opt,cfg,parent,meta=create(seed,source_root)
     training_steps=0;selection_steps=0;reference_charge=meta['admission']['physical_steps']
-    ledger=[];decisions=[];diagnostics=[];accepted_nonzero=0;allocations=[];counts=np.array([6,5,5])
+    fixed_counts=np.array([5,5,6]) if method=='P3' else np.array([6,5,5])
+    ledger=[];decisions=[];diagnostics=[];accepted_nonzero=0;allocations=[];counts=fixed_counts.copy()
     startup=dict(method=method,seed=seed,actual_device=str(next(p.parameters()).device),allocated_bytes=torch.cuda.memory_allocated(),
-        source=str(parent.relative_to(ROOT)),source_sha256=sha(parent),mixed_envs=[6,5,5],blocks=blocks,
+        source=str(parent.relative_to(ROOT)),source_sha256=sha(parent),mixed_envs=fixed_counts.tolist(),blocks=blocks,
         coefficient=WORK_COEFFICIENT*MULTIPLIERS[method],fixed_coefficient=True,exact_physics_resume=False,
         source_qualification_charge=reference_charge)
     (out/'startup.json').write_text(json.dumps(startup,indent=2))
@@ -50,7 +51,7 @@ def train(method,seed,out,source_root,blocks=8):
             totals=np.array([sum(e['case']==i for e in events) for i in range(3)])
             successes=np.array([sum(e['case']==i and e['success'] for e in events) for i in range(3)])
             proposed,probability,desired=allocate(successes,totals)
-            next_counts=np.array([6,5,5]) if method=='P0' else proposed
+            next_counts=fixed_counts.copy() if method in ['P0','P3'] else proposed
             q=counts/16.;weights=MU/q if method=='P2' else np.ones(3)
             flat_penalty=collector.envs[0].coefficient
             effective=q[0]*weights[0]*flat_penalty

@@ -42,7 +42,7 @@ class AllocationCollector(Collector):
         self.counts=np.asarray(counts,dtype=int);assert self.counts.sum()==16 and np.all(self.counts>0)
         self.q=self.counts/16.;self.ids=np.repeat(np.arange(3),self.counts)
         self.envs=[RecordedA2(base.options(cfg),[0.,.01,.03][i],int(i)) for i in self.ids]
-        flat_mass=self.q[0] if method=='P1' else MU[0]
+        flat_mass=self.q[0] if method in ['P1','P3'] else MU[0]
         for env in self.envs:
             env.cost_kind='work';env.coefficient=coefficient/flat_mass if env.case_id==0 else 0.
         self.obs=np.stack([e.reset(seed*100000+i) for i,e in enumerate(self.envs)])
