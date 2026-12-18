@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "offline_jobs": 9,
+  "fixed_paths": 10,
+  "IS_prediction_rows": 2592,
+  "importance_rows": 864,
+  "equal_budget_rows": 243,
+  "actual_device": "cuda:0",
+  "same_256_episode_pool_verified": true,
+  "ordinary_unclipped_IS_verified": true,
+  "source_states_restored": true,
+  "all_P4_weights_and_updates_verified": true,
+  "new_training_steps": 2621440,
+  "new_audit_steps": 531205,
+  "new_offline_physical_steps": 0,
+  "actual_total_steps": 3152645
+}

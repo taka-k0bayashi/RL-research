@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "seconds": 45.23078899999382,
+  "workers": 4,
+  "actual_device": "cuda:0",
+  "P2_regression_exact": true,
+  "P4_actual_updates": 32,
+  "P4_ESS": 2002.1181262729124,
+  "new_training_steps": 98304,
+  "new_offline_physical_steps": 0,
+  "jobs": [
+    {
+      "seed": 100,
+      "case": "flat",
+      "episodes": 16,
+      "seconds": 3.046550400002161,
+      "small_h_relative_score_error": 0.00518815239392757,
+      "actual_device": "cuda:0"
+    },
+    {
+      "seed": 100,
+      "case": "rough3",
+      "episodes": 16,
+      "seconds": 3.0537568999861833,
+      "small_h_relative_score_error": 0.003766069421967209,
+      "actual_device": "cuda:0"
+    },
+    {
+      "seed": 200,
+      "method": "P4",
+      "seconds": 42.40061590002733,
+      "training_steps": 65536,
+      "actual_device": "cuda:0"
+    },
+    {
+      "seed": 200,
+      "method": "P2",
+      "seconds": 20.26982479999424,
+      "training_steps": 32768,
+      "actual_device": "cuda:0"
+    }
+  ],
+  "variance_reporting_identity_verified": true,
+  "limitations": "Pilot uses2cases at16IStrajectories each plusC128scores, P4two blocks/P2one block. Main256IStrajectories9cases,10P4paths8blocks plusindependent7caseaudits. Existing10seeds reused, noindependent confirmation."
+}

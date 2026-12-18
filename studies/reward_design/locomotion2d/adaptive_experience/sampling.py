@@ -49,8 +49,8 @@ class AllocationCollector(Collector):
         self.remaining=np.ones(16,dtype=np.float32)
         self.acc=[dict(steps=0,goal=0.,weighted=0.,squared_error=0.,distance=0.,danger_steps=0) for _ in self.envs]
         policy.observe(torch.as_tensor(self.obs,device='cuda'))
-        self.weights=(MU/self.q)[self.ids] if method=='P2' else np.ones(16)
-        if method=='P2':assert abs(float(self.weights.mean())-1.)<1e-12
+        self.weights=(MU/self.q)[self.ids] if method in ['P2','P4'] else np.ones(16)
+        if method in ['P2','P4']:assert abs(float(self.weights.mean())-1.)<1e-12
 
     def collect(self,method):
         batch,info=super().collect(method)
